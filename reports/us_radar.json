@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-01T06:13:01.153830+00:00",
-  "generated_rome": "2026-12-01T07:13:01.153841+01:00",
+  "generated_utc": "2026-12-01T06:20:29.962288+00:00",
+  "generated_rome": "2026-12-01T07:20:29.962301+01:00",
   "paper_only": true,
   "interpretation": "Il radar mostra il movimento del riferimento USA; non modifica né genera segnali TF/MR.",
   "quotes_count": 79,
@@ -44,8 +44,8 @@
         {
           "ticker": "PA=F",
           "date": "2026-12-01",
-          "close": 887.0,
-          "change_pct": 1.279,
+          "close": 885.0,
+          "change_pct": 1.05,
           "status": "OK"
         }
       ]
@@ -68,8 +68,8 @@
         {
           "ticker": "ES=F",
           "date": "2026-12-01",
-          "close": 7362.0,
-          "change_pct": 0.15,
+          "close": 7360.75,
+          "change_pct": 0.133,
           "status": "OK"
         }
       ]
@@ -102,8 +102,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -153,8 +153,8 @@
         {
           "ticker": "PA=F",
           "date": "2026-12-01",
-          "close": 887.0,
-          "change_pct": 1.279,
+          "close": 885.0,
+          "change_pct": 1.05,
           "status": "OK"
         }
       ]
@@ -177,8 +177,8 @@
         {
           "ticker": "NQ=F",
           "date": "2026-12-01",
-          "close": 27113.5,
-          "change_pct": 0.048,
+          "close": 27111.75,
+          "change_pct": 0.042,
           "status": "OK"
         }
       ]
@@ -313,8 +313,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -330,8 +330,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -596,8 +596,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -630,8 +630,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -647,8 +647,8 @@
         {
           "ticker": "HG=F",
           "date": "2026-12-01",
-          "close": 5.5865,
-          "change_pct": 2.279,
+          "close": 5.593,
+          "change_pct": 2.398,
           "status": "OK"
         }
       ]
@@ -664,8 +664,8 @@
         {
           "ticker": "HG=F",
           "date": "2026-12-01",
-          "close": 5.5865,
-          "change_pct": 2.279,
+          "close": 5.593,
+          "change_pct": 2.398,
           "status": "OK"
         }
       ]
@@ -1149,8 +1149,8 @@
         {
           "ticker": "NG=F",
           "date": "2026-12-01",
-          "close": 3.422,
-          "change_pct": 1.153,
+          "close": 3.424,
+          "change_pct": 1.212,
           "status": "OK"
         }
       ]
@@ -1200,8 +1200,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -1217,8 +1217,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -1345,8 +1345,8 @@
         {
           "ticker": "SI=F",
           "date": "2026-12-01",
-          "close": 43.639999,
-          "change_pct": 1.682,
+          "close": 43.705002,
+          "change_pct": 1.834,
           "status": "OK"
         }
       ]
@@ -1362,8 +1362,8 @@
         {
           "ticker": "SI=F",
           "date": "2026-12-01",
-          "close": 43.639999,
-          "change_pct": 1.682,
+          "close": 43.705002,
+          "change_pct": 1.834,
           "status": "OK"
         }
       ]
@@ -1616,8 +1616,8 @@
         {
           "ticker": "ZN=F",
           "date": "2026-12-01",
-          "close": 106.203125,
-          "change_pct": -0.381,
+          "close": 106.171875,
+          "change_pct": -0.41,
           "status": "OK"
         }
       ]
@@ -1683,8 +1683,8 @@
         {
           "ticker": "ES=F",
           "date": "2026-12-01",
-          "close": 7362.0,
-          "change_pct": 0.15,
+          "close": 7360.75,
+          "change_pct": 0.133,
           "status": "OK"
         }
       ]
@@ -1707,8 +1707,8 @@
         {
           "ticker": "ES=F",
           "date": "2026-12-01",
-          "close": 7362.0,
-          "change_pct": 0.15,
+          "close": 7360.75,
+          "change_pct": 0.133,
           "status": "OK"
         }
       ]
@@ -1724,8 +1724,8 @@
         {
           "ticker": "ZW=F",
           "date": "2026-12-01",
-          "close": 596.75,
-          "change_pct": 6.467,
+          "close": 597.5,
+          "change_pct": 6.601,
           "status": "OK"
         }
       ]
@@ -1843,8 +1843,8 @@
         {
           "ticker": "NQ=F",
           "date": "2026-12-01",
-          "close": 27113.5,
-          "change_pct": 0.048,
+          "close": 27111.75,
+          "change_pct": 0.042,
           "status": "OK"
         }
       ]
@@ -1885,8 +1885,8 @@
         {
           "ticker": "ZN=F",
           "date": "2026-12-01",
-          "close": 106.203125,
-          "change_pct": -0.381,
+          "close": 106.171875,
+          "change_pct": -0.41,
           "status": "OK"
         }
       ]
@@ -2097,15 +2097,15 @@
         {
           "ticker": "6A=F",
           "date": "2026-12-01",
-          "close": 0.66305,
-          "change_pct": 0.325,
+          "close": 0.66315,
+          "change_pct": 0.34,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -2155,8 +2155,8 @@
         {
           "ticker": "BZ=F",
           "date": "2026-12-01",
-          "close": 89.519997,
-          "change_pct": -6.419,
+          "close": 89.480003,
+          "change_pct": -6.46,
           "status": "OK"
         }
       ]
@@ -2181,8 +2181,8 @@
         {
           "ticker": "BZ=F",
           "date": "2026-12-01",
-          "close": 89.519997,
-          "change_pct": -6.419,
+          "close": 89.480003,
+          "change_pct": -6.46,
           "status": "OK"
         }
       ]
@@ -2198,8 +2198,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -2266,15 +2266,15 @@
         {
           "ticker": "6S=F",
           "date": "2026-12-01",
-          "close": 1.19055,
-          "change_pct": 0.004,
+          "close": 1.1908,
+          "change_pct": 0.025,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -2290,15 +2290,15 @@
         {
           "ticker": "6S=F",
           "date": "2026-12-01",
-          "close": 1.19055,
-          "change_pct": 0.004,
+          "close": 1.1908,
+          "change_pct": 0.025,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -2484,8 +2484,8 @@
         {
           "ticker": "HG=F",
           "date": "2026-12-01",
-          "close": 5.5865,
-          "change_pct": 2.279,
+          "close": 5.593,
+          "change_pct": 2.398,
           "status": "OK"
         }
       ]
@@ -2510,8 +2510,8 @@
         {
           "ticker": "HG=F",
           "date": "2026-12-01",
-          "close": 5.5865,
-          "change_pct": 2.279,
+          "close": 5.593,
+          "change_pct": 2.398,
           "status": "OK"
         }
       ]
@@ -2536,8 +2536,8 @@
         {
           "ticker": "ZC=F",
           "date": "2026-12-01",
-          "close": 459.75,
-          "change_pct": 4.37,
+          "close": 460.25,
+          "change_pct": 4.484,
           "status": "OK"
         }
       ]
@@ -2570,8 +2570,8 @@
         {
           "ticker": "HG=F",
           "date": "2026-12-01",
-          "close": 5.5865,
-          "change_pct": 2.279,
+          "close": 5.593,
+          "change_pct": 2.398,
           "status": "OK"
         }
       ]
@@ -2638,8 +2638,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -2698,8 +2698,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -2715,8 +2715,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -2749,15 +2749,15 @@
         {
           "ticker": "6S=F",
           "date": "2026-12-01",
-          "close": 1.19055,
-          "change_pct": 0.004,
+          "close": 1.1908,
+          "change_pct": 0.025,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -2790,8 +2790,8 @@
         {
           "ticker": "HG=F",
           "date": "2026-12-01",
-          "close": 5.5865,
-          "change_pct": 2.279,
+          "close": 5.593,
+          "change_pct": 2.398,
           "status": "OK"
         }
       ]
@@ -2807,8 +2807,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -2824,8 +2824,8 @@
         {
           "ticker": "ZC=F",
           "date": "2026-12-01",
-          "close": 459.75,
-          "change_pct": 4.37,
+          "close": 460.25,
+          "change_pct": 4.484,
           "status": "OK"
         }
       ]
@@ -2875,15 +2875,15 @@
         {
           "ticker": "6B=F",
           "date": "2026-12-01",
-          "close": 1.305,
-          "change_pct": 0.061,
+          "close": 1.3049,
+          "change_pct": 0.054,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -2915,8 +2915,8 @@
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -2949,8 +2949,8 @@
         {
           "ticker": "NG=F",
           "date": "2026-12-01",
-          "close": 3.422,
-          "change_pct": 1.153,
+          "close": 3.424,
+          "change_pct": 1.212,
           "status": "OK"
         }
       ]
@@ -2998,8 +2998,8 @@
         {
           "ticker": "ZS=F",
           "date": "2026-12-01",
-          "close": 1264.0,
-          "change_pct": 0.238,
+          "close": 1264.75,
+          "change_pct": 0.297,
           "status": "OK"
         }
       ]
@@ -3032,8 +3032,8 @@
         {
           "ticker": "SI=F",
           "date": "2026-12-01",
-          "close": 43.639999,
-          "change_pct": 1.682,
+          "close": 43.705002,
+          "change_pct": 1.834,
           "status": "OK"
         }
       ]
@@ -3066,15 +3066,15 @@
         {
           "ticker": "6A=F",
           "date": "2026-12-01",
-          "close": 0.66305,
-          "change_pct": 0.325,
+          "close": 0.66315,
+          "change_pct": 0.34,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3090,15 +3090,15 @@
         {
           "ticker": "6S=F",
           "date": "2026-12-01",
-          "close": 1.19055,
-          "change_pct": 0.004,
+          "close": 1.1908,
+          "change_pct": 0.025,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3114,15 +3114,15 @@
         {
           "ticker": "6B=F",
           "date": "2026-12-01",
-          "close": 1.305,
-          "change_pct": 0.061,
+          "close": 1.3049,
+          "change_pct": 0.054,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3145,8 +3145,8 @@
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3171,8 +3171,8 @@
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3188,8 +3188,8 @@
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3205,15 +3205,15 @@
         {
           "ticker": "6S=F",
           "date": "2026-12-01",
-          "close": 1.19055,
-          "change_pct": 0.004,
+          "close": 1.1908,
+          "change_pct": 0.025,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3229,8 +3229,8 @@
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3246,8 +3246,8 @@
         {
           "ticker": "ZW=F",
           "date": "2026-12-01",
-          "close": 596.75,
-          "change_pct": 6.467,
+          "close": 597.5,
+          "change_pct": 6.601,
           "status": "OK"
         }
       ]
@@ -3314,8 +3314,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -3340,15 +3340,15 @@
         {
           "ticker": "6B=F",
           "date": "2026-12-01",
-          "close": 1.305,
-          "change_pct": 0.061,
+          "close": 1.3049,
+          "change_pct": 0.054,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3364,15 +3364,15 @@
         {
           "ticker": "6B=F",
           "date": "2026-12-01",
-          "close": 1.305,
-          "change_pct": 0.061,
+          "close": 1.3049,
+          "change_pct": 0.054,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3388,8 +3388,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -3405,8 +3405,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -3422,8 +3422,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -3558,8 +3558,8 @@
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3582,8 +3582,8 @@
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -3642,8 +3642,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -3659,8 +3659,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -3710,8 +3710,8 @@
         {
           "ticker": "HG=F",
           "date": "2026-12-01",
-          "close": 5.5865,
-          "change_pct": 2.279,
+          "close": 5.593,
+          "change_pct": 2.398,
           "status": "OK"
         }
       ]
@@ -3727,8 +3727,8 @@
         {
           "ticker": "ZC=F",
           "date": "2026-12-01",
-          "close": 459.75,
-          "change_pct": 4.37,
+          "close": 460.25,
+          "change_pct": 4.484,
           "status": "OK"
         }
       ]
@@ -3753,8 +3753,8 @@
         {
           "ticker": "NG=F",
           "date": "2026-12-01",
-          "close": 3.422,
-          "change_pct": 1.153,
+          "close": 3.424,
+          "change_pct": 1.212,
           "status": "OK"
         }
       ]
@@ -3785,8 +3785,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -3819,8 +3819,8 @@
         {
           "ticker": "PL=F",
           "date": "2026-12-01",
-          "close": 1292.300049,
-          "change_pct": -0.6,
+          "close": 1294.199951,
+          "change_pct": -0.454,
           "status": "OK"
         }
       ]
@@ -3843,8 +3843,8 @@
         {
           "ticker": "NQ=F",
           "date": "2026-12-01",
-          "close": 27113.5,
-          "change_pct": 0.048,
+          "close": 27111.75,
+          "change_pct": 0.042,
           "status": "OK"
         }
       ]
@@ -3860,8 +3860,8 @@
         {
           "ticker": "SI=F",
           "date": "2026-12-01",
-          "close": 43.639999,
-          "change_pct": 1.682,
+          "close": 43.705002,
+          "change_pct": 1.834,
           "status": "OK"
         }
       ]
@@ -3918,8 +3918,8 @@
         {
           "ticker": "ZW=F",
           "date": "2026-12-01",
-          "close": 596.75,
-          "change_pct": 6.467,
+          "close": 597.5,
+          "change_pct": 6.601,
           "status": "OK"
         }
       ]
@@ -3978,8 +3978,8 @@
         {
           "ticker": "NG=F",
           "date": "2026-12-01",
-          "close": 3.422,
-          "change_pct": 1.153,
+          "close": 3.424,
+          "change_pct": 1.212,
           "status": "OK"
         }
       ]
@@ -4045,8 +4045,8 @@
         {
           "ticker": "SI=F",
           "date": "2026-12-01",
-          "close": 43.639999,
-          "change_pct": 1.682,
+          "close": 43.705002,
+          "change_pct": 1.834,
           "status": "OK"
         }
       ]
@@ -4062,8 +4062,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -4079,8 +4079,8 @@
         {
           "ticker": "PA=F",
           "date": "2026-12-01",
-          "close": 887.0,
-          "change_pct": 1.279,
+          "close": 885.0,
+          "change_pct": 1.05,
           "status": "OK"
         }
       ]
@@ -4105,8 +4105,8 @@
         {
           "ticker": "PL=F",
           "date": "2026-12-01",
-          "close": 1292.300049,
-          "change_pct": -0.6,
+          "close": 1294.199951,
+          "change_pct": -0.454,
           "status": "OK"
         }
       ]
@@ -4129,8 +4129,8 @@
         {
           "ticker": "NQ=F",
           "date": "2026-12-01",
-          "close": 27113.5,
-          "change_pct": 0.048,
+          "close": 27111.75,
+          "change_pct": 0.042,
           "status": "OK"
         }
       ]
@@ -4153,8 +4153,8 @@
         {
           "ticker": "NQ=F",
           "date": "2026-12-01",
-          "close": 27113.5,
-          "change_pct": 0.048,
+          "close": 27111.75,
+          "change_pct": 0.042,
           "status": "OK"
         }
       ]
@@ -4177,8 +4177,8 @@
         {
           "ticker": "NQ=F",
           "date": "2026-12-01",
-          "close": 27113.5,
-          "change_pct": 0.048,
+          "close": 27111.75,
+          "change_pct": 0.042,
           "status": "OK"
         }
       ]
@@ -4201,8 +4201,8 @@
         {
           "ticker": "NQ=F",
           "date": "2026-12-01",
-          "close": 27113.5,
-          "change_pct": 0.048,
+          "close": 27111.75,
+          "change_pct": 0.042,
           "status": "OK"
         }
       ]
@@ -4225,8 +4225,8 @@
         {
           "ticker": "NQ=F",
           "date": "2026-12-01",
-          "close": 27113.5,
-          "change_pct": 0.048,
+          "close": 27111.75,
+          "change_pct": 0.042,
           "status": "OK"
         }
       ]
@@ -4276,8 +4276,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -4293,8 +4293,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -4327,8 +4327,8 @@
         {
           "ticker": "HG=F",
           "date": "2026-12-01",
-          "close": 5.5865,
-          "change_pct": 2.279,
+          "close": 5.593,
+          "change_pct": 2.398,
           "status": "OK"
         }
       ]
@@ -4344,8 +4344,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -4368,8 +4368,8 @@
         {
           "ticker": "ES=F",
           "date": "2026-12-01",
-          "close": 7362.0,
-          "change_pct": 0.15,
+          "close": 7360.75,
+          "change_pct": 0.133,
           "status": "OK"
         }
       ]
@@ -4385,15 +4385,15 @@
         {
           "ticker": "6S=F",
           "date": "2026-12-01",
-          "close": 1.19055,
-          "change_pct": 0.004,
+          "close": 1.1908,
+          "change_pct": 0.025,
           "status": "OK"
         },
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -4409,8 +4409,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -4426,8 +4426,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -4443,8 +4443,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -4478,8 +4478,8 @@
         {
           "ticker": "SI=F",
           "date": "2026-12-01",
-          "close": 43.639999,
-          "change_pct": 1.682,
+          "close": 43.705002,
+          "change_pct": 1.834,
           "status": "OK"
         }
       ]
@@ -4570,8 +4570,8 @@
         {
           "ticker": "CL=F",
           "date": "2026-12-01",
-          "close": 83.879997,
-          "change_pct": 1.796,
+          "close": 83.860001,
+          "change_pct": 1.772,
           "status": "OK"
         }
       ]
@@ -4621,8 +4621,8 @@
         {
           "ticker": "ZS=F",
           "date": "2026-12-01",
-          "close": 1264.0,
-          "change_pct": 0.238,
+          "close": 1264.75,
+          "change_pct": 0.297,
           "status": "OK"
         }
       ]
@@ -4638,8 +4638,8 @@
         {
           "ticker": "ZL=F",
           "date": "2026-12-01",
-          "close": 59.27,
-          "change_pct": 1.403,
+          "close": 59.279999,
+          "change_pct": 1.42,
           "status": "OK"
         }
       ]
@@ -4662,8 +4662,8 @@
         {
           "ticker": "NQ=F",
           "date": "2026-12-01",
-          "close": 27113.5,
-          "change_pct": 0.048,
+          "close": 27111.75,
+          "change_pct": 0.042,
           "status": "OK"
         }
       ]
@@ -4679,8 +4679,8 @@
         {
           "ticker": "SI=F",
           "date": "2026-12-01",
-          "close": 43.639999,
-          "change_pct": 1.682,
+          "close": 43.705002,
+          "change_pct": 1.834,
           "status": "OK"
         }
       ]
@@ -4798,8 +4798,8 @@
         {
           "ticker": "ZN=F",
           "date": "2026-12-01",
-          "close": 106.203125,
-          "change_pct": -0.381,
+          "close": 106.171875,
+          "change_pct": -0.41,
           "status": "OK"
         }
       ]
@@ -4832,8 +4832,8 @@
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -4849,8 +4849,8 @@
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -4866,8 +4866,8 @@
         {
           "ticker": "6E=F",
           "date": "2026-12-01",
-          "close": 1.0894,
-          "change_pct": -0.009,
+          "close": 1.08945,
+          "change_pct": -0.005,
           "status": "OK"
         }
       ]
@@ -5009,8 +5009,8 @@
         {
           "ticker": "ZW=F",
           "date": "2026-12-01",
-          "close": 596.75,
-          "change_pct": 6.467,
+          "close": 597.5,
+          "change_pct": 6.601,
           "status": "OK"
         }
       ]
@@ -5035,8 +5035,8 @@
         {
           "ticker": "GC=F",
           "date": "2026-12-01",
-          "close": 3652.800049,
-          "change_pct": -0.355,
+          "close": 3658.600098,
+          "change_pct": -0.196,
           "status": "OK"
         }
       ]
@@ -5052,8 +5052,8 @@
         {
           "ticker": "SI=F",
           "date": "2026-12-01",
-          "close": 43.639999,
-          "change_pct": 1.682,
+          "close": 43.705002,
+          "change_pct": 1.834,
           "status": "OK"
         }
       ]
@@ -5159,8 +5159,8 @@
         {
           "ticker": "NQ=F",
           "date": "2026-12-01",
-          "close": 27113.5,
-          "change_pct": 0.048,
+          "close": 27111.75,
+          "change_pct": 0.042,
           "status": "OK"
         }
       ]
@@ -5183,8 +5183,8 @@
         {
           "ticker": "ES=F",
           "date": "2026-12-01",
-          "close": 7362.0,
-          "change_pct": 0.15,
+          "close": 7360.75,
+          "change_pct": 0.133,
           "status": "OK"
         }
       ]
