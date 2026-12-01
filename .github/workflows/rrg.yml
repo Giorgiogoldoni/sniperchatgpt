@@ -8,7 +8,8 @@ on:
       - 'reports/market_data.json'
       - '.github/workflows/rrg.yml'
   schedule:
-    - cron: '0 10 * * 1-5' # 11:00 Europe/Rome in winter; 12:00 in summer
+    - cron: '0 9 * * 1-5' # circa 11:00 estate / 10:00 inverno
+    - cron: '45 16 * * 1-5' # post-chiusura Europa
   workflow_dispatch:
 concurrency:
   group: sniper-rrg-refresh
@@ -34,6 +35,6 @@ jobs:
           git config user.name "sniperchatgpt-bot"
           git config user.email "sniperchatgpt-bot@users.noreply.github.com"
           git add reports/sniper_rrg.json reports/sniper_rrg_summary.json
-          git diff --cached --quiet || git commit -m "data: refresh Sniper RRG weekly rotation"
+          git diff --cached --quiet || git commit -m "data: refresh Sniper RRG rotation"
           git pull --rebase origin main
           git push
