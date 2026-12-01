@@ -14,6 +14,8 @@ on:
       - 'requirements.txt'
       - '.github/workflows/backtest.yml'
   workflow_dispatch:
+  schedule:
+    - cron: '5 10 * * 1-5' # 11:05 Europe/Rome in winter; 12:05 in summer; GitHub delays accepted
 concurrency:
   group: sniperchatgpt-historical-backtest
   cancel-in-progress: true
