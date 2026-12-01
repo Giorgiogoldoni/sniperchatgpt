@@ -8,8 +8,7 @@ on:
       - 'reports/market_data.json'
       - '.github/workflows/rrg.yml'
   schedule:
-    - cron: '0 10 * * *'
-    - cron: '0 22 * * *'
+    - cron: '0 10 * * 1-5' # 11:00 Europe/Rome in winter; 12:00 in summer
   workflow_dispatch:
 concurrency:
   group: sniper-rrg-refresh
