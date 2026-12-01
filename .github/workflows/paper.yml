@@ -14,7 +14,7 @@ on:
       - '.github/workflows/paper.yml'
   workflow_dispatch:
   schedule:
-    - cron: '0 9 * * 1-5' # circa 11:00 estate / 10:00 inverno
+    - cron: '0 10 * * 1-5' # 11:00 Europe/Rome inverno / 12:00 estate
     - cron: '45 16 * * 1-5' # post-chiusura Europa
 
 concurrency:
