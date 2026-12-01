@@ -15,7 +15,7 @@ on:
       - '.github/workflows/backtest.yml'
   workflow_dispatch:
   schedule:
-    - cron: '0 9 * * 1-5' # circa 11:00 in estate / 10:00 in inverno; GitHub UTC
+    - cron: '0 10 * * 1-5' # 11:00 Europe/Rome in inverno / 12:00 in estate; UTC schedule
     - cron: '45 16 * * 1-5' # post-chiusura Europa: 17:45 inverno / 18:45 estate
 concurrency:
   group: sniperchatgpt-historical-backtest
