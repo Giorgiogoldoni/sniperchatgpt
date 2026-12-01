@@ -1,7 +1,8 @@
 name: SNIPER USA Radar — evening reference
 on:
   schedule:
-    - cron: '0 10 * * 1-5' # 11:00 Europe/Rome in winter; 12:00 in summer; delayed runs accepted
+    - cron: '0 9 * * 1-5' # circa 11:00 estate / 10:00 inverno
+    - cron: '45 16 * * 1-5' # post-chiusura Europa
   push:
     branches: [main]
     paths:
