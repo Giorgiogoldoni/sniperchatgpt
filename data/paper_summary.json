@@ -1,11 +1,77 @@
 {
   "paper_only": true,
   "positions_open": 0,
-  "pending_entries": 0,
+  "pending_entries": 5,
   "pending_exits": 0,
   "closed_trades": 0,
-  "signals_total": 0,
-  "latest_signals": [],
+  "signals_total": 5,
+  "latest_signals": [
+    {
+      "symbol": "AIGG.MI",
+      "name": "WisdomTree Grains",
+      "category": "MATERIE_PRIME_1X",
+      "signal_date": "2026-11-30",
+      "close": 3.17549992,
+      "donchian20": 3.15050006,
+      "walking": true,
+      "atr14": 0.03325214,
+      "stop_reference_close_estimate": 3.10899563,
+      "action": "BUY_PAPER_NEXT_OPEN",
+      "reason": "Close 3.1755 sopra Donchian20 3.1505; Walking attivo (almeno 2 delle ultime 3 sedute); ATR14 0.0333."
+    },
+    {
+      "symbol": "COTN.MI",
+      "name": "WisdomTree Cotton",
+      "category": "MATERIE_PRIME_1X",
+      "signal_date": "2026-11-30",
+      "close": 2.3275001,
+      "donchian20": 2.31900001,
+      "walking": true,
+      "atr14": 0.02927026,
+      "stop_reference_close_estimate": 2.26895958,
+      "action": "BUY_PAPER_NEXT_OPEN",
+      "reason": "Close 2.3275 sopra Donchian20 2.3190; Walking attivo (almeno 2 delle ultime 3 sedute); ATR14 0.0293."
+    },
+    {
+      "symbol": "EUUS.MI",
+      "name": "WisdomTree Long USD Short EUR",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-11-30",
+      "close": 61.33000183,
+      "donchian20": 60.95000076,
+      "walking": true,
+      "atr14": 0.17701618,
+      "stop_reference_close_estimate": 60.97596946,
+      "action": "BUY_PAPER_NEXT_OPEN",
+      "reason": "Close 61.3300 sopra Donchian20 60.9500; Walking attivo (almeno 2 delle ultime 3 sedute); ATR14 0.1770."
+    },
+    {
+      "symbol": "SOYB.MI",
+      "name": "WisdomTree Soybeans",
+      "category": "MATERIE_PRIME_1X",
+      "signal_date": "2026-11-30",
+      "close": 27.55500031,
+      "donchian20": 27.47999954,
+      "walking": true,
+      "atr14": 0.2991226,
+      "stop_reference_close_estimate": 26.95675511,
+      "action": "BUY_PAPER_NEXT_OPEN",
+      "reason": "Close 27.5550 sopra Donchian20 27.4800; Walking attivo (almeno 2 delle ultime 3 sedute); ATR14 0.2991."
+    },
+    {
+      "symbol": "XBJF.DE",
+      "name": "WisdomTree Short CNY Long USD",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-11-30",
+      "close": 35.84400177,
+      "donchian20": 35.68199921,
+      "walking": true,
+      "atr14": 0.15930166,
+      "stop_reference_close_estimate": 35.52539846,
+      "action": "BUY_PAPER_NEXT_OPEN",
+      "reason": "Close 35.8440 sopra Donchian20 35.6820; Walking attivo (almeno 2 delle ultime 3 sedute); ATR14 0.1593."
+    }
+  ],
   "open_positions": {},
-  "updated_at_utc": "2026-11-23T08:20:00Z"
+  "updated_at_utc": "2026-12-02T07:47:34.984379+00:00"
 }
