@@ -1,6 +1,6 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-02T07:47:34.984379+00:00",
+  "run_at_utc": "2026-12-03T12:26:29.642808+00:00",
   "universe_total": 311,
   "status_counts": {
     "OK": 284,
@@ -21,26 +21,26 @@
       "ok": 76,
       "skipped": 10,
       "errors": 0,
-      "signals_cumulative": 2,
+      "signals_cumulative": 4,
       "pending_entries": 2,
-      "open_positions": 0
+      "open_positions": 2
     },
     "MATERIE_PRIME_1X": {
       "universe": 108,
       "ok": 107,
       "skipped": 1,
       "errors": 0,
-      "signals_cumulative": 3,
-      "pending_entries": 3,
-      "open_positions": 0
+      "signals_cumulative": 7,
+      "pending_entries": 1,
+      "open_positions": 6
     },
     "MATERIE_PRIME_LEVA": {
       "universe": 26,
       "ok": 25,
       "skipped": 1,
       "errors": 0,
-      "signals_cumulative": 0,
-      "pending_entries": 0,
+      "signals_cumulative": 1,
+      "pending_entries": 1,
       "open_positions": 0
     },
     "MATERIE_PRIME_SHORT": {
@@ -54,14 +54,22 @@
     }
   },
   "signals_pending": [
+    "ECRN.MI",
+    "EUGB.MI",
+    "LCOR.MI",
+    "SEEU.MI"
+  ],
+  "last_completed_market_date": "2026-12-02",
+  "open_positions": [
     "AIGG.MI",
+    "CORN.MI",
     "COTN.MI",
+    "ECTN.MI",
     "EUUS.MI",
+    "LEAD.MI",
     "SOYB.MI",
     "XBJF.DE"
   ],
-  "last_completed_market_date": "2026-11-30",
-  "open_positions": [],
   "skipped_or_errors": [
     {
       "symbol": "2BUL.MI",
