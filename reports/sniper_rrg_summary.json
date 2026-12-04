@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T18:32:11.492381+00:00",
+  "generated_utc": "2026-12-04T18:44:45.105572+00:00",
   "instruments": 284,
   "category_counts": {
     "LEVA_SHORT": 76,
@@ -11,23 +11,23 @@
   "benchmark_stats": {
     "SPY": {
       "instruments_with_points": 284,
-      "points": 21100,
-      "latest": "2026-11-27"
+      "points": 21318,
+      "latest": "2026-12-04"
     },
     "QQQ": {
       "instruments_with_points": 284,
-      "points": 21100,
-      "latest": "2026-11-27"
+      "points": 21318,
+      "latest": "2026-12-04"
     },
     "DBC": {
       "instruments_with_points": 284,
-      "points": 21100,
-      "latest": "2026-11-27"
+      "points": 21318,
+      "latest": "2026-12-04"
     },
     "GLD": {
       "instruments_with_points": 284,
-      "points": 21100,
-      "latest": "2026-11-27"
+      "points": 21318,
+      "latest": "2026-12-04"
     }
   },
   "fetch_status": {
