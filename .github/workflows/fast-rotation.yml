@@ -1,0 +1,41 @@
+name: Fast Rotation Research
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'fast_rotation.py'
+      - 'tests/test_fast_rotation.py'
+      - '.github/workflows/fast-rotation.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '15 10 * * 1-5'
+    - cron: '15 22 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: fast-rotation-research
+  cancel-in-progress: true
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m unittest tests.test_fast_rotation -v
+      - name: Run daily and 4-hour research
+        run: python fast_rotation.py
+      - name: Commit research reports
+        run: |
+          git config user.name "sniperchatgpt-bot"
+          git config user.email "sniperchatgpt-bot@users.noreply.github.com"
+          git add reports/fast_rotation_backtest.json reports/fast_rotation_signals.csv reports/fast_rotation_data_audit.csv
+          git diff --cached --quiet || git commit -m "research: refresh fast rotation models"
+          git pull --rebase origin main
+          git push
