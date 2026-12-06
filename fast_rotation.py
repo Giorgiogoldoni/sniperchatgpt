@@ -109,9 +109,12 @@ def _simulate(df: pd.DataFrame, mode: str, cost_bps: int=COST_BPS) -> dict:
                 if position["bars"]>=MAX_HOLD:
                     exit_price=cl; reason="MAX_HOLD"
             if exit_price is not None:
+                # Equity is marked to today's open above; add only open-to-exit
+                # movement and deduct the round-trip cost once.
+                equity*=exit_price/op
+                equity*=1-cost_bps/10000
                 gross=exit_price/position["entry"]-1
                 net=gross-cost_bps/10000
-                equity*=1+net
                 trades.append({"entry_date":position["date"],"exit_date":str(dt),"gross_pct":round(gross*100,4),"net_pct":round(net*100,4),"reason":reason})
                 position=None; pending=None
             else:
@@ -134,8 +137,7 @@ def _simulate(df: pd.DataFrame, mode: str, cost_bps: int=COST_BPS) -> dict:
         trades.append({"entry_date":position["date"],"exit_date":str(df.index[-1]),"gross_pct":round(gross*100,4),"net_pct":round(net*100,4),"reason":"END_OF_DATA"})
     n=len(trades); vals=[x["net_pct"] for x in trades]
     wins=[x for x in vals if x>0]; losses=[x for x in vals if x<0]
-    elapsed=max(1,len(df))
-    years=elapsed/(252 if isinstance(df.index,pd.DatetimeIndex) and len(df)>1 and (df.index[-1]-df.index[0]).days>500 else 63)
+    years=max((df.index[-1]-df.index[0]).total_seconds()/(365.25*24*3600),1/365.25)
     total=(equity-1)*100
     cagr=((equity**(1/years))-1)*100 if equity>0 else -100
     gross_profit=sum(wins); gross_loss=abs(sum(losses))
