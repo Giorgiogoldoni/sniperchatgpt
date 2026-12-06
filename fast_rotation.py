@@ -150,6 +150,9 @@ def _simulate(df: pd.DataFrame, mode: str, cost_bps: int=COST_BPS) -> dict:
 def _download(symbol: str, interval: str):
     if interval=="1d":
         raw=yf.download(symbol,period="max",interval="1d",auto_adjust=True,progress=False,threads=False)
+        if raw is not None and not raw.empty:
+            # At the scheduled morning run, today's daily candle is still forming.
+            raw=raw[[pd.Timestamp(x).date() < pd.Timestamp.now(tz="Europe/Rome").date() for x in raw.index]]
         return raw
     raw=yf.download(symbol,period="730d",interval="60m",auto_adjust=True,progress=False,threads=False)
     if raw is None or raw.empty: return raw
@@ -159,6 +162,9 @@ def _download(symbol: str, interval: str):
     raw.index=raw.index.tz_convert("Europe/Rome")
     bars=raw.resample("4h",origin="start_day",offset="1h",label="right",closed="right").agg(
         {"Open":"first","High":"max","Low":"min","Close":"last","Volume":"sum"}).dropna(subset=["Open","High","Low","Close"])
+    # Do not evaluate a still-forming 4-hour candle.
+    now=pd.Timestamp.now(tz="Europe/Rome")
+    bars=bars[bars.index<=now]
     return bars
 
 def main():
