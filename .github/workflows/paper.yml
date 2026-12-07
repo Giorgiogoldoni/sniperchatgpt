@@ -60,10 +60,26 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Run PAPER engine
         if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
-        run: python run.py
+        env:
+          GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$GITHUB_EVENT_SCHEDULE" != "45 16 * * 1-5" ]; then
+            seconds=$(python -c 'from datetime import datetime; from zoneinfo import ZoneInfo; n=datetime.now(ZoneInfo("Europe/Rome")); d=n.replace(hour=13,minute=0,second=0,microsecond=0); print(max(1,int((d-n).total_seconds())))')
+            timeout --signal=TERM --kill-after=10s "${seconds}s" python run.py
+          else
+            python run.py
+          fi
       - name: Commit paper results
         if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
+        env:
+          GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$GITHUB_EVENT_SCHEDULE" != "45 16 * * 1-5" ] && [ "$(TZ=Europe/Rome date +'%H')" -ge 13 ]; then
+            echo "13:00 Europe/Rome deadline reached; not publishing a late noon result."
+            exit 0
+          fi
           git config user.name "sniperchatgpt-bot"
           git config user.email "sniperchatgpt-bot@users.noreply.github.com"
           git add data/paper_state.json data/paper_trades.csv data/paper_summary.json data/last_scan_report.json
