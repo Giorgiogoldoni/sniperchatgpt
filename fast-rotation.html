@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SNIPERCHATGPT — Fast Rotation (5 strumenti)</title>
+<style>
+:root{color-scheme:light;--bg:#f4f6f9;--panel:#fff;--line:#d7dee8;--muted:#657386;--txt:#182230;--blue:#1769aa;--green:#13865c;--red:#c43e50;--amber:#a96a00}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:18px max(14px,calc((100% - 1180px)/2))}main{max-width:1180px;margin:auto;padding:16px 14px 40px}
+h1{font-size:22px;margin:0}h2{font-size:17px;margin:20px 0 8px}.muted{color:var(--muted);font-size:12px}
+a{color:var(--blue)}.top{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:4px 9px;font-size:11px;color:#315b80;margin:8px 5px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:12px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:12px;min-width:0}
+.k{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}.v{font-size:21px;font-weight:750;margin:3px 0;overflow-wrap:anywhere}
+.good{color:var(--green)}.bad{color:var(--red)}.warn{color:var(--amber)}
+.notice{border:1px solid #e6c77e;background:#fff8e8;border-radius:10px;padding:12px;margin:12px 0}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:720px}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line);font-size:12px;white-space:nowrap}th{background:#edf1f6;color:#26384d}
+.instrument{margin:14px 0}.instrument h3{margin:0 0 4px;font-size:15px}.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:9px 0}
+.stat{background:#f7f9fc;border-radius:8px;padding:8px}.back{display:inline-block;margin-bottom:8px}
+footer{font-size:11px;color:var(--muted);margin-top:22px}
+</style></head><body>
+<header><div class="top"><div><h1>FAST ROTATION — 5 STRUMENTI</h1><div class="muted">Motore sperimentale indipendente · nessuna modifica alle strategie Sniper preesistenti</div></div><a href="index.html">← Torna alla dashboard Sniper</a></div>
+<span class="pill">PAPER ONLY</span><span class="pill">SOLO QQQ3 · 3EML · 3EUL · 3USL · XEON</span><span class="pill">NO ORDINI REALI</span></header>
+<main>
+<div class="notice"><b>Stato della validazione:</b> i test automatici del motore sono superati, ma i risultati non sono ancora utilizzabili come strategia. Il backtest 4h mostra performance negative e drawdown elevati; il timeframe giornaliero non ha restituito dati. 3EUL ha inoltre dati 4h non aggiornati. Non usare questi segnali per operare.</div>
+<div class="grid" id="summary"><div class="card">Caricamento report…</div></div>
+<h2>Segnali e indicatori — timeframe 4 ore</h2><p class="muted" id="stamp">Lettura report…</p>
+<div class="tablewrap"><table><thead><tr><th>Strumento</th><th>Ultima barra</th><th>Close</th><th>CMO 5</th><th>MACD hist</th><th>Williams %R 5</th><th>QQE trend</th><th>Score</th><th>Segnale</th></tr></thead><tbody id="signals"><tr><td colspan="9">Caricamento…</td></tr></tbody></table></div>
+<h2>Confronto dei modelli — backtest 4 ore</h2><p class="muted">Rendimenti netti dopo 30 bps di costo round-trip. Ogni modello è testato separatamente, non sono rendimenti cumulati tra strumenti.</p>
+<div id="models"></div>
+<h2>Controllo qualità dei dati</h2><div class="tablewrap"><table><thead><tr><th>Timeframe</th><th>Strumento</th><th>Stato</th><th>Barre</th></tr></thead><tbody id="audit"></tbody></table></div>
+<footer>Ultimo report disponibile: <span id="generated">—</span>. CMO5, MACD(3,10,16), Williams %R(5), QQE rapido (proxy RSI6/EMA3); combinato 3/4; stop ATR14 × 2; esecuzione alla barra successiva. XEON è solo riferimento difensivo e non viene trattato come ETP a leva. Fonte dati: Yahoo Finance. Il QQE è una proxy di ricerca, non replica certificata di ogni script QQE pubblicato.</footer>
+</main>
+<script>
+const BASE='reports/';
+const fmt=(x,d=2)=>x==null||!Number.isFinite(Number(x))?'—':Number(x).toFixed(d);
+const pct=x=>x==null?'—':fmt(x)+'%';
+const labels={'QQQ3.MI':'QQQ3','3EML.MI':'3EML','3EUL.MI':'3EUL','3USL.MI':'3USL','XEON.MI':'XEON'};
+async function load(){
+ const [r,a,s]=await Promise.all([
+ fetch(BASE+'fast_rotation_backtest.json').then(x=>{if(!x.ok)throw Error('report');return x.json()}),
+ fetch(BASE+'fast_rotation_data_audit.csv').then(x=>x.text()),
+ fetch(BASE+'fast_rotation_signals.csv').then(x=>x.text())
+ ]);
+ document.getElementById('generated').textContent=r.generated_utc||'—';
+ const tf=r.timeframes||{}, daily=tf['1d']||{}, h4=tf['4h']||{};
+ const usable=Object.keys(h4).filter(k=>h4[k].role==='LEVERAGED').length;
+ document.getElementById('summary').innerHTML=
+  '<div class="card"><div class="k">Universo</div><div class="v">5</div><div class="muted">4 ETP a leva + XEON</div></div>'+
+  '<div class="card"><div class="k">Dati 4 ore</div><div class="v">'+usable+'/4</div><div class="muted">strumenti a leva con dati</div></div>'+
+  '<div class="card"><div class="k">Dati giornalieri</div><div class="v bad">'+Object.keys(daily).length+'/5</div><div class="muted">nessuno strumento disponibile</div></div>'+
+  '<div class="card"><div class="k">Segnali combinati</div><div class="v">'+Object.values(h4).filter(x=>x.current_combo_signal).length+'</div><div class="muted">candidati attivi nel report</div></div>';
+ document.getElementById('stamp').textContent='Generato (UTC): '+(r.generated_utc||'—')+' · ultimo dato disponibile per singolo strumento indicato nella tabella.';
+ document.getElementById('signals').innerHTML=Object.entries(r.universe||{}).map(([sym,u])=>{
+  const x=h4[sym], ok=x&&x.last_date;
+  return '<tr><td><b>'+u.ticker+'</b></td><td>'+(ok?x.last_date:'Dati assenti')+'</td><td>'+(ok?fmt(x.last_close):'—')+'</td><td>'+(ok?fmt(x.cmo5):'—')+'</td><td>'+(ok?fmt(x.macd_hist,4):'—')+'</td><td>'+(ok?fmt(x.willr5):'—')+'</td><td>'+(ok?x.qqe_trend:'—')+'</td><td>'+(ok?x.fast_score:'—')+'</td><td class="'+(x&&x.current_combo_signal?'good':'warn')+'">'+(ok?(x.current_combo_signal?'LONG candidate':'CASH / WAIT'):'NON VALUTABILE')+'</td></tr>';
+ }).join('');
+ const names=['CMO','MACD','QQE','COMBO'];
+ document.getElementById('models').innerHTML=Object.entries(h4).filter(([k,v])=>v.role==='LEVERAGED').map(([sym,x])=>{
+  const rows=names.map(n=>{const z=(x.variants||{})[n]||{};return '<tr><td>'+n+'</td><td>'+fmt(z.trades,0)+'</td><td>'+pct(z.win_rate_pct)+'</td><td>'+fmt(z.profit_factor,3)+'</td><td class="'+(z.total_return_pct>=0?'good':'bad')+'">'+pct(z.total_return_pct)+'</td><td class="bad">'+pct(z.max_drawdown_pct)+'</td></tr>'}).join('');
+  return '<section class="card instrument"><h3>'+labels[sym]+' — '+x.last_date+'</h3><div class="muted">Close '+fmt(x.last_close)+' · '+x.bars+' barre 4h</div><div class="tablewrap"><table><thead><tr><th>Modello</th><th>Operazioni</th><th>Win rate</th><th>Profit factor</th><th>Rendimento netto</th><th>Max drawdown</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
+ }).join('');
+ const parse=txt=>txt.trim().split(/\r?\n/).slice(1).map(line=>line.split(','));
+ document.getElementById('audit').innerHTML=parse(a).map(v=>'<tr><td>'+v[0]+'</td><td>'+labels[v[1]]+'</td><td class="'+(v[2]==='OK'?'good':'bad')+'">'+v[2]+'</td><td>'+v[3]+'</td></tr>').join('');
+}
+load().catch(e=>{document.getElementById('summary').innerHTML='<div class="card bad">Report non disponibile: '+e.message+'</div>';});
+</script></body></html>
