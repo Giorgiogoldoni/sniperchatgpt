@@ -14,7 +14,10 @@ on:
       - '.github/workflows/paper.yml'
   workflow_dispatch:
   schedule:
-    - cron: '0 10 * * 1-5' # 11:00 Europe/Rome inverno / 12:00 estate
+    # I due trigger UTC sono filtrati in base all'ora Europe/Rome:
+    # uno solo dei due corrisponde alle 12:00 locali, sia in estate sia in inverno.
+    - cron: '0 10 * * 1-5'
+    - cron: '0 11 * * 1-5'
     - cron: '45 16 * * 1-5' # post-chiusura Europa
 
 concurrency:
@@ -30,19 +33,33 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Gate scheduled run to 12:00 Europe/Rome
+        id: rome_noon
+        if: ${{ github.event_name == 'schedule' }}
+        run: |
+          hour="$(TZ=Europe/Rome date +'%H')"
+          if [ "$hour" = "12" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "This UTC trigger is not the 12:00 Europe/Rome slot; skipping."
+          fi
       - uses: actions/setup-python@v5
+        if: ${{ github.event_name != 'schedule' || steps.rome_noon.outputs.run == 'true' }}
         with:
           python-version: "3.11"
           cache: "pip"
       - name: Install dependencies
+        if: ${{ github.event_name != 'schedule' || steps.rome_noon.outputs.run == 'true' }}
         run: pip install -r requirements.txt
       - name: Unit tests
+        if: ${{ github.event_name != 'schedule' || steps.rome_noon.outputs.run == 'true' }}
         run: python -m unittest discover -s tests -v
-      - name: Run PAPER engine (scheduled daily or manual)
-        if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
+      - name: Run PAPER engine
+        if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
         run: python run.py
       - name: Commit paper results
-        if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
+        if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
         run: |
           git config user.name "sniperchatgpt-bot"
           git config user.email "sniperchatgpt-bot@users.noreply.github.com"
