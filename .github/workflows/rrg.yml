@@ -28,9 +28,12 @@ jobs:
       - name: Gate scheduled run to 12:00 Europe/Rome
         id: rome_noon
         if: ${{ github.event_name == 'schedule' }}
+        env:
+          GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
         run: |
           hour="$(TZ=Europe/Rome date +'%H')"
-          if [ "$hour" = "12" ]; then
+          # Keep the separate post-Europe-close refresh; gate only the two noon candidates.
+          if [ "$GITHUB_EVENT_SCHEDULE" = "45 16 * * 1-5" ] || [ "$hour" = "12" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
             echo "run=false" >> "$GITHUB_OUTPUT"
