@@ -1,0 +1,3658 @@
+{
+  "generated_utc": "2026-12-08T06:47:45.058379+00:00",
+  "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
+  "cost_bps_round_trip": 30,
+  "execution": "signal at close t; entry next session open; exit close t+h",
+  "method": "5 standalone early-warning events plus 2-of-5 composite; 60/40 chronological split; ETF OHLCV signals with independent underlying-proxy context; forward horizons 1/2/3/5 sessions",
+  "universe": {
+    "QQQ3.MI": {
+      "status": "OK",
+      "name": "QQQ3",
+      "underlying": "QQQ",
+      "proxy_description": "Nasdaq-100 ETF",
+      "bars": 3149,
+      "first_date": "2014-04-23",
+      "last_date": "2026-12-04",
+      "last_close": 268.87,
+      "latest_predictor_score": 0,
+      "latest_signals": {
+        "Squeeze release": false,
+        "RSI(2) rebound": false,
+        "Williams %R rebound": false,
+        "CMF positive and rising": false,
+        "RSI bullish divergence": false,
+        "Two-of-five composite": false,
+        "Two-of-five + underlying trend": false
+      },
+      "proxy_roc5_pct": 0.53,
+      "proxy_roc20_pct": 1.14,
+      "split_date": "2021-12-20",
+      "horizons": {
+        "1": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 77,
+                "hit_rate_pct": 45.45,
+                "avg_net_return_pct": -0.594,
+                "median_gross_return_pct": -0.066,
+                "unconditional_avg_gross_pct": 0.035,
+                "excess_vs_unconditional_pp": -0.329
+              },
+              {
+                "sample": "in_sample",
+                "events": 12,
+                "hit_rate_pct": 58.33,
+                "avg_net_return_pct": 0.394,
+                "median_gross_return_pct": 0.571,
+                "unconditional_avg_gross_pct": 0.057,
+                "excess_vs_unconditional_pp": 0.637
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 65,
+                "hit_rate_pct": 43.08,
+                "avg_net_return_pct": -0.777,
+                "median_gross_return_pct": -0.165,
+                "unconditional_avg_gross_pct": 0.001,
+                "excess_vs_unconditional_pp": -0.478
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 178,
+                "hit_rate_pct": 55.06,
+                "avg_net_return_pct": -0.642,
+                "median_gross_return_pct": 0.191,
+                "unconditional_avg_gross_pct": 0.035,
+                "excess_vs_unconditional_pp": -0.377
+              },
+              {
+                "sample": "in_sample",
+                "events": 93,
+                "hit_rate_pct": 59.14,
+                "avg_net_return_pct": -0.636,
+                "median_gross_return_pct": 0.265,
+                "unconditional_avg_gross_pct": 0.057,
+                "excess_vs_unconditional_pp": -0.394
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 85,
+                "hit_rate_pct": 50.59,
+                "avg_net_return_pct": -0.649,
+                "median_gross_return_pct": 0.078,
+                "unconditional_avg_gross_pct": 0.001,
+                "excess_vs_unconditional_pp": -0.35
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 222,
+                "hit_rate_pct": 52.7,
+                "avg_net_return_pct": -0.387,
+                "median_gross_return_pct": 0.098,
+                "unconditional_avg_gross_pct": 0.035,
+                "excess_vs_unconditional_pp": -0.122
+              },
+              {
+                "sample": "in_sample",
+                "events": 131,
+                "hit_rate_pct": 55.73,
+                "avg_net_return_pct": -0.21,
+                "median_gross_return_pct": 0.158,
+                "unconditional_avg_gross_pct": 0.057,
+                "excess_vs_unconditional_pp": 0.033
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 91,
+                "hit_rate_pct": 48.35,
+                "avg_net_return_pct": -0.642,
+                "median_gross_return_pct": -0.072,
+                "unconditional_avg_gross_pct": 0.001,
+                "excess_vs_unconditional_pp": -0.343
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1191,
+                "hit_rate_pct": 50.88,
+                "avg_net_return_pct": -0.325,
+                "median_gross_return_pct": 0.056,
+                "unconditional_avg_gross_pct": 0.035,
+                "excess_vs_unconditional_pp": -0.06
+              },
+              {
+                "sample": "in_sample",
+                "events": 708,
+                "hit_rate_pct": 51.27,
+                "avg_net_return_pct": -0.325,
+                "median_gross_return_pct": 0.067,
+                "unconditional_avg_gross_pct": 0.057,
+                "excess_vs_unconditional_pp": -0.083
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 483,
+                "hit_rate_pct": 50.31,
+                "avg_net_return_pct": -0.325,
+                "median_gross_return_pct": 0.05,
+                "unconditional_avg_gross_pct": 0.001,
+                "excess_vs_unconditional_pp": -0.027
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 193,
+                "hit_rate_pct": 51.3,
+                "avg_net_return_pct": -0.274,
+                "median_gross_return_pct": 0.149,
+                "unconditional_avg_gross_pct": 0.035,
+                "excess_vs_unconditional_pp": -0.009
+              },
+              {
+                "sample": "in_sample",
+                "events": 90,
+                "hit_rate_pct": 54.44,
+                "avg_net_return_pct": -0.109,
+                "median_gross_return_pct": 0.217,
+                "unconditional_avg_gross_pct": 0.057,
+                "excess_vs_unconditional_pp": 0.133
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 103,
+                "hit_rate_pct": 48.54,
+                "avg_net_return_pct": -0.418,
+                "median_gross_return_pct": -0.043,
+                "unconditional_avg_gross_pct": 0.001,
+                "excess_vs_unconditional_pp": -0.119
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 269,
+                "hit_rate_pct": 49.07,
+                "avg_net_return_pct": -0.509,
+                "median_gross_return_pct": -0.026,
+                "unconditional_avg_gross_pct": 0.035,
+                "excess_vs_unconditional_pp": -0.244
+              },
+              {
+                "sample": "in_sample",
+                "events": 121,
+                "hit_rate_pct": 49.59,
+                "avg_net_return_pct": -0.584,
+                "median_gross_return_pct": -0.008,
+                "unconditional_avg_gross_pct": 0.057,
+                "excess_vs_unconditional_pp": -0.341
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 148,
+                "hit_rate_pct": 48.65,
+                "avg_net_return_pct": -0.448,
+                "median_gross_return_pct": -0.035,
+                "unconditional_avg_gross_pct": 0.001,
+                "excess_vs_unconditional_pp": -0.149
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 63,
+                "hit_rate_pct": 47.62,
+                "avg_net_return_pct": -0.116,
+                "median_gross_return_pct": -0.066,
+                "unconditional_avg_gross_pct": 0.035,
+                "excess_vs_unconditional_pp": 0.149
+              },
+              {
+                "sample": "in_sample",
+                "events": 26,
+                "hit_rate_pct": 53.85,
+                "avg_net_return_pct": 0.002,
+                "median_gross_return_pct": 0.233,
+                "unconditional_avg_gross_pct": 0.057,
+                "excess_vs_unconditional_pp": 0.244
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 37,
+                "hit_rate_pct": 43.24,
+                "avg_net_return_pct": -0.198,
+                "median_gross_return_pct": -0.165,
+                "unconditional_avg_gross_pct": 0.001,
+                "excess_vs_unconditional_pp": 0.101
+              }
+            ]
+          }
+        },
+        "2": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 77,
+                "hit_rate_pct": 53.25,
+                "avg_net_return_pct": -0.457,
+                "median_gross_return_pct": 0.193,
+                "unconditional_avg_gross_pct": 0.236,
+                "excess_vs_unconditional_pp": -0.394
+              },
+              {
+                "sample": "in_sample",
+                "events": 12,
+                "hit_rate_pct": 83.33,
+                "avg_net_return_pct": 1.149,
+                "median_gross_return_pct": 1.321,
+                "unconditional_avg_gross_pct": 0.317,
+                "excess_vs_unconditional_pp": 1.131
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 65,
+                "hit_rate_pct": 47.69,
+                "avg_net_return_pct": -0.754,
+                "median_gross_return_pct": -0.307,
+                "unconditional_avg_gross_pct": 0.115,
+                "excess_vs_unconditional_pp": -0.569
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 178,
+                "hit_rate_pct": 53.37,
+                "avg_net_return_pct": -0.609,
+                "median_gross_return_pct": 0.271,
+                "unconditional_avg_gross_pct": 0.236,
+                "excess_vs_unconditional_pp": -0.545
+              },
+              {
+                "sample": "in_sample",
+                "events": 93,
+                "hit_rate_pct": 54.84,
+                "avg_net_return_pct": -0.429,
+                "median_gross_return_pct": 0.486,
+                "unconditional_avg_gross_pct": 0.317,
+                "excess_vs_unconditional_pp": -0.446
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 85,
+                "hit_rate_pct": 51.76,
+                "avg_net_return_pct": -0.805,
+                "median_gross_return_pct": 0.211,
+                "unconditional_avg_gross_pct": 0.115,
+                "excess_vs_unconditional_pp": -0.62
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 222,
+                "hit_rate_pct": 54.5,
+                "avg_net_return_pct": -0.243,
+                "median_gross_return_pct": 0.313,
+                "unconditional_avg_gross_pct": 0.236,
+                "excess_vs_unconditional_pp": -0.179
+              },
+              {
+                "sample": "in_sample",
+                "events": 131,
+                "hit_rate_pct": 57.25,
+                "avg_net_return_pct": -0.306,
+                "median_gross_return_pct": 0.471,
+                "unconditional_avg_gross_pct": 0.317,
+                "excess_vs_unconditional_pp": -0.324
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 91,
+                "hit_rate_pct": 50.55,
+                "avg_net_return_pct": -0.15,
+                "median_gross_return_pct": 0.165,
+                "unconditional_avg_gross_pct": 0.115,
+                "excess_vs_unconditional_pp": 0.035
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1190,
+                "hit_rate_pct": 54.29,
+                "avg_net_return_pct": -0.211,
+                "median_gross_return_pct": 0.394,
+                "unconditional_avg_gross_pct": 0.236,
+                "excess_vs_unconditional_pp": -0.148
+              },
+              {
+                "sample": "in_sample",
+                "events": 708,
+                "hit_rate_pct": 55.93,
+                "avg_net_return_pct": -0.133,
+                "median_gross_return_pct": 0.407,
+                "unconditional_avg_gross_pct": 0.317,
+                "excess_vs_unconditional_pp": -0.15
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 482,
+                "hit_rate_pct": 51.87,
+                "avg_net_return_pct": -0.327,
+                "median_gross_return_pct": 0.34,
+                "unconditional_avg_gross_pct": 0.115,
+                "excess_vs_unconditional_pp": -0.142
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 193,
+                "hit_rate_pct": 54.92,
+                "avg_net_return_pct": 0.008,
+                "median_gross_return_pct": 0.295,
+                "unconditional_avg_gross_pct": 0.236,
+                "excess_vs_unconditional_pp": 0.071
+              },
+              {
+                "sample": "in_sample",
+                "events": 90,
+                "hit_rate_pct": 57.78,
+                "avg_net_return_pct": 0.063,
+                "median_gross_return_pct": 0.489,
+                "unconditional_avg_gross_pct": 0.317,
+                "excess_vs_unconditional_pp": 0.046
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 103,
+                "hit_rate_pct": 52.43,
+                "avg_net_return_pct": -0.04,
+                "median_gross_return_pct": 0.211,
+                "unconditional_avg_gross_pct": 0.115,
+                "excess_vs_unconditional_pp": 0.145
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 269,
+                "hit_rate_pct": 54.28,
+                "avg_net_return_pct": -0.246,
+                "median_gross_return_pct": 0.295,
+                "unconditional_avg_gross_pct": 0.236,
+                "excess_vs_unconditional_pp": -0.182
+              },
+              {
+                "sample": "in_sample",
+                "events": 121,
+                "hit_rate_pct": 55.37,
+                "avg_net_return_pct": -0.588,
+                "median_gross_return_pct": 0.191,
+                "unconditional_avg_gross_pct": 0.317,
+                "excess_vs_unconditional_pp": -0.606
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 148,
+                "hit_rate_pct": 53.38,
+                "avg_net_return_pct": 0.034,
+                "median_gross_return_pct": 0.327,
+                "unconditional_avg_gross_pct": 0.115,
+                "excess_vs_unconditional_pp": 0.219
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 63,
+                "hit_rate_pct": 57.14,
+                "avg_net_return_pct": 0.186,
+                "median_gross_return_pct": 0.486,
+                "unconditional_avg_gross_pct": 0.236,
+                "excess_vs_unconditional_pp": 0.249
+              },
+              {
+                "sample": "in_sample",
+                "events": 26,
+                "hit_rate_pct": 61.54,
+                "avg_net_return_pct": 0.026,
+                "median_gross_return_pct": 0.339,
+                "unconditional_avg_gross_pct": 0.317,
+                "excess_vs_unconditional_pp": 0.009
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 37,
+                "hit_rate_pct": 54.05,
+                "avg_net_return_pct": 0.298,
+                "median_gross_return_pct": 0.643,
+                "unconditional_avg_gross_pct": 0.115,
+                "excess_vs_unconditional_pp": 0.483
+              }
+            ]
+          }
+        },
+        "3": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 77,
+                "hit_rate_pct": 49.35,
+                "avg_net_return_pct": -0.554,
+                "median_gross_return_pct": -0.082,
+                "unconditional_avg_gross_pct": 0.434,
+                "excess_vs_unconditional_pp": -0.688
+              },
+              {
+                "sample": "in_sample",
+                "events": 12,
+                "hit_rate_pct": 66.67,
+                "avg_net_return_pct": 2.178,
+                "median_gross_return_pct": 4.067,
+                "unconditional_avg_gross_pct": 0.576,
+                "excess_vs_unconditional_pp": 1.902
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 65,
+                "hit_rate_pct": 46.15,
+                "avg_net_return_pct": -1.059,
+                "median_gross_return_pct": -0.395,
+                "unconditional_avg_gross_pct": 0.219,
+                "excess_vs_unconditional_pp": -0.978
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 178,
+                "hit_rate_pct": 51.69,
+                "avg_net_return_pct": -0.234,
+                "median_gross_return_pct": 0.197,
+                "unconditional_avg_gross_pct": 0.434,
+                "excess_vs_unconditional_pp": -0.368
+              },
+              {
+                "sample": "in_sample",
+                "events": 93,
+                "hit_rate_pct": 52.69,
+                "avg_net_return_pct": 0.142,
+                "median_gross_return_pct": 0.398,
+                "unconditional_avg_gross_pct": 0.576,
+                "excess_vs_unconditional_pp": -0.135
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 85,
+                "hit_rate_pct": 50.59,
+                "avg_net_return_pct": -0.646,
+                "median_gross_return_pct": 0.008,
+                "unconditional_avg_gross_pct": 0.219,
+                "excess_vs_unconditional_pp": -0.565
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 222,
+                "hit_rate_pct": 53.15,
+                "avg_net_return_pct": 0.233,
+                "median_gross_return_pct": 0.542,
+                "unconditional_avg_gross_pct": 0.434,
+                "excess_vs_unconditional_pp": 0.099
+              },
+              {
+                "sample": "in_sample",
+                "events": 131,
+                "hit_rate_pct": 52.67,
+                "avg_net_return_pct": -0.198,
+                "median_gross_return_pct": 0.128,
+                "unconditional_avg_gross_pct": 0.576,
+                "excess_vs_unconditional_pp": -0.474
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 91,
+                "hit_rate_pct": 53.85,
+                "avg_net_return_pct": 0.852,
+                "median_gross_return_pct": 1.08,
+                "unconditional_avg_gross_pct": 0.219,
+                "excess_vs_unconditional_pp": 0.934
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1190,
+                "hit_rate_pct": 54.62,
+                "avg_net_return_pct": -0.099,
+                "median_gross_return_pct": 0.526,
+                "unconditional_avg_gross_pct": 0.434,
+                "excess_vs_unconditional_pp": -0.233
+              },
+              {
+                "sample": "in_sample",
+                "events": 708,
+                "hit_rate_pct": 56.78,
+                "avg_net_return_pct": 0.058,
+                "median_gross_return_pct": 0.733,
+                "unconditional_avg_gross_pct": 0.576,
+                "excess_vs_unconditional_pp": -0.218
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 482,
+                "hit_rate_pct": 51.45,
+                "avg_net_return_pct": -0.33,
+                "median_gross_return_pct": 0.201,
+                "unconditional_avg_gross_pct": 0.219,
+                "excess_vs_unconditional_pp": -0.249
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 193,
+                "hit_rate_pct": 51.81,
+                "avg_net_return_pct": 0.029,
+                "median_gross_return_pct": 0.134,
+                "unconditional_avg_gross_pct": 0.434,
+                "excess_vs_unconditional_pp": -0.105
+              },
+              {
+                "sample": "in_sample",
+                "events": 90,
+                "hit_rate_pct": 58.89,
+                "avg_net_return_pct": 0.367,
+                "median_gross_return_pct": 0.924,
+                "unconditional_avg_gross_pct": 0.576,
+                "excess_vs_unconditional_pp": 0.091
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 103,
+                "hit_rate_pct": 45.63,
+                "avg_net_return_pct": -0.267,
+                "median_gross_return_pct": -1.054,
+                "unconditional_avg_gross_pct": 0.219,
+                "excess_vs_unconditional_pp": -0.186
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 269,
+                "hit_rate_pct": 52.79,
+                "avg_net_return_pct": 0.075,
+                "median_gross_return_pct": 0.329,
+                "unconditional_avg_gross_pct": 0.434,
+                "excess_vs_unconditional_pp": -0.059
+              },
+              {
+                "sample": "in_sample",
+                "events": 121,
+                "hit_rate_pct": 53.72,
+                "avg_net_return_pct": -0.041,
+                "median_gross_return_pct": 0.348,
+                "unconditional_avg_gross_pct": 0.576,
+                "excess_vs_unconditional_pp": -0.317
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 148,
+                "hit_rate_pct": 52.03,
+                "avg_net_return_pct": 0.17,
+                "median_gross_return_pct": 0.271,
+                "unconditional_avg_gross_pct": 0.219,
+                "excess_vs_unconditional_pp": 0.251
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 63,
+                "hit_rate_pct": 53.97,
+                "avg_net_return_pct": 0.627,
+                "median_gross_return_pct": 0.7,
+                "unconditional_avg_gross_pct": 0.434,
+                "excess_vs_unconditional_pp": 0.494
+              },
+              {
+                "sample": "in_sample",
+                "events": 26,
+                "hit_rate_pct": 57.69,
+                "avg_net_return_pct": 0.688,
+                "median_gross_return_pct": 1.082,
+                "unconditional_avg_gross_pct": 0.576,
+                "excess_vs_unconditional_pp": 0.411
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 37,
+                "hit_rate_pct": 51.35,
+                "avg_net_return_pct": 0.585,
+                "median_gross_return_pct": 0.13,
+                "unconditional_avg_gross_pct": 0.219,
+                "excess_vs_unconditional_pp": 0.666
+              }
+            ]
+          }
+        },
+        "5": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 77,
+                "hit_rate_pct": 49.35,
+                "avg_net_return_pct": -1.066,
+                "median_gross_return_pct": -0.084,
+                "unconditional_avg_gross_pct": 0.832,
+                "excess_vs_unconditional_pp": -1.597
+              },
+              {
+                "sample": "in_sample",
+                "events": 12,
+                "hit_rate_pct": 91.67,
+                "avg_net_return_pct": 3.309,
+                "median_gross_return_pct": 3.362,
+                "unconditional_avg_gross_pct": 1.104,
+                "excess_vs_unconditional_pp": 2.504
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 65,
+                "hit_rate_pct": 41.54,
+                "avg_net_return_pct": -1.873,
+                "median_gross_return_pct": -1.357,
+                "unconditional_avg_gross_pct": 0.421,
+                "excess_vs_unconditional_pp": -1.994
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 178,
+                "hit_rate_pct": 58.43,
+                "avg_net_return_pct": 0.539,
+                "median_gross_return_pct": 1.518,
+                "unconditional_avg_gross_pct": 0.832,
+                "excess_vs_unconditional_pp": 0.008
+              },
+              {
+                "sample": "in_sample",
+                "events": 93,
+                "hit_rate_pct": 60.22,
+                "avg_net_return_pct": 0.937,
+                "median_gross_return_pct": 1.524,
+                "unconditional_avg_gross_pct": 1.104,
+                "excess_vs_unconditional_pp": 0.133
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 85,
+                "hit_rate_pct": 56.47,
+                "avg_net_return_pct": 0.105,
+                "median_gross_return_pct": 1.447,
+                "unconditional_avg_gross_pct": 0.421,
+                "excess_vs_unconditional_pp": -0.016
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 222,
+                "hit_rate_pct": 62.61,
+                "avg_net_return_pct": 1.18,
+                "median_gross_return_pct": 1.914,
+                "unconditional_avg_gross_pct": 0.832,
+                "excess_vs_unconditional_pp": 0.648
+              },
+              {
+                "sample": "in_sample",
+                "events": 131,
+                "hit_rate_pct": 61.07,
+                "avg_net_return_pct": 0.499,
+                "median_gross_return_pct": 1.39,
+                "unconditional_avg_gross_pct": 1.104,
+                "excess_vs_unconditional_pp": -0.306
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 91,
+                "hit_rate_pct": 64.84,
+                "avg_net_return_pct": 2.16,
+                "median_gross_return_pct": 2.708,
+                "unconditional_avg_gross_pct": 0.421,
+                "excess_vs_unconditional_pp": 2.039
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1190,
+                "hit_rate_pct": 56.97,
+                "avg_net_return_pct": 0.246,
+                "median_gross_return_pct": 1.068,
+                "unconditional_avg_gross_pct": 0.832,
+                "excess_vs_unconditional_pp": -0.286
+              },
+              {
+                "sample": "in_sample",
+                "events": 708,
+                "hit_rate_pct": 60.59,
+                "avg_net_return_pct": 0.649,
+                "median_gross_return_pct": 1.394,
+                "unconditional_avg_gross_pct": 1.104,
+                "excess_vs_unconditional_pp": -0.156
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 482,
+                "hit_rate_pct": 51.66,
+                "avg_net_return_pct": -0.346,
+                "median_gross_return_pct": 0.41,
+                "unconditional_avg_gross_pct": 0.421,
+                "excess_vs_unconditional_pp": -0.467
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 193,
+                "hit_rate_pct": 56.99,
+                "avg_net_return_pct": 1.496,
+                "median_gross_return_pct": 1.557,
+                "unconditional_avg_gross_pct": 0.832,
+                "excess_vs_unconditional_pp": 0.964
+              },
+              {
+                "sample": "in_sample",
+                "events": 90,
+                "hit_rate_pct": 62.22,
+                "avg_net_return_pct": 2.313,
+                "median_gross_return_pct": 2.546,
+                "unconditional_avg_gross_pct": 1.104,
+                "excess_vs_unconditional_pp": 1.509
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 103,
+                "hit_rate_pct": 52.43,
+                "avg_net_return_pct": 0.781,
+                "median_gross_return_pct": 1.338,
+                "unconditional_avg_gross_pct": 0.421,
+                "excess_vs_unconditional_pp": 0.661
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 269,
+                "hit_rate_pct": 60.22,
+                "avg_net_return_pct": 1.324,
+                "median_gross_return_pct": 1.746,
+                "unconditional_avg_gross_pct": 0.832,
+                "excess_vs_unconditional_pp": 0.793
+              },
+              {
+                "sample": "in_sample",
+                "events": 121,
+                "hit_rate_pct": 65.29,
+                "avg_net_return_pct": 1.64,
+                "median_gross_return_pct": 2.362,
+                "unconditional_avg_gross_pct": 1.104,
+                "excess_vs_unconditional_pp": 0.836
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 148,
+                "hit_rate_pct": 56.08,
+                "avg_net_return_pct": 1.066,
+                "median_gross_return_pct": 1.612,
+                "unconditional_avg_gross_pct": 0.421,
+                "excess_vs_unconditional_pp": 0.945
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 63,
+                "hit_rate_pct": 60.32,
+                "avg_net_return_pct": 1.504,
+                "median_gross_return_pct": 1.79,
+                "unconditional_avg_gross_pct": 0.832,
+                "excess_vs_unconditional_pp": 0.972
+              },
+              {
+                "sample": "in_sample",
+                "events": 26,
+                "hit_rate_pct": 73.08,
+                "avg_net_return_pct": 2.24,
+                "median_gross_return_pct": 3.029,
+                "unconditional_avg_gross_pct": 1.104,
+                "excess_vs_unconditional_pp": 1.436
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 37,
+                "hit_rate_pct": 51.35,
+                "avg_net_return_pct": 0.987,
+                "median_gross_return_pct": 0.375,
+                "unconditional_avg_gross_pct": 0.421,
+                "excess_vs_unconditional_pp": 0.866
+              }
+            ]
+          }
+        }
+      }
+    },
+    "3EML.MI": {
+      "status": "OK",
+      "name": "3EML",
+      "underlying": "EEM",
+      "proxy_description": "MSCI Emerging Markets ETF",
+      "bars": 2723,
+      "first_date": "2016-03-14",
+      "last_date": "2026-12-04",
+      "last_close": 103.32,
+      "latest_predictor_score": 0,
+      "latest_signals": {
+        "Squeeze release": false,
+        "RSI(2) rebound": false,
+        "Williams %R rebound": false,
+        "CMF positive and rising": false,
+        "RSI bullish divergence": false,
+        "Two-of-five composite": false,
+        "Two-of-five + underlying trend": false
+      },
+      "proxy_roc5_pct": 1.77,
+      "proxy_roc20_pct": 1.86,
+      "split_date": "2022-08-22",
+      "horizons": {
+        "1": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 116,
+                "hit_rate_pct": 49.14,
+                "avg_net_return_pct": -0.326,
+                "median_gross_return_pct": -0.025,
+                "unconditional_avg_gross_pct": -0.116,
+                "excess_vs_unconditional_pp": 0.09
+              },
+              {
+                "sample": "in_sample",
+                "events": 91,
+                "hit_rate_pct": 46.15,
+                "avg_net_return_pct": -0.406,
+                "median_gross_return_pct": -0.074,
+                "unconditional_avg_gross_pct": -0.207,
+                "excess_vs_unconditional_pp": 0.101
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 25,
+                "hit_rate_pct": 60.0,
+                "avg_net_return_pct": -0.036,
+                "median_gross_return_pct": 0.614,
+                "unconditional_avg_gross_pct": 0.02,
+                "excess_vs_unconditional_pp": 0.244
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 156,
+                "hit_rate_pct": 48.72,
+                "avg_net_return_pct": -0.731,
+                "median_gross_return_pct": 0.0,
+                "unconditional_avg_gross_pct": -0.116,
+                "excess_vs_unconditional_pp": -0.316
+              },
+              {
+                "sample": "in_sample",
+                "events": 93,
+                "hit_rate_pct": 45.16,
+                "avg_net_return_pct": -1.005,
+                "median_gross_return_pct": -0.051,
+                "unconditional_avg_gross_pct": -0.207,
+                "excess_vs_unconditional_pp": -0.498
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 63,
+                "hit_rate_pct": 53.97,
+                "avg_net_return_pct": -0.328,
+                "median_gross_return_pct": 0.196,
+                "unconditional_avg_gross_pct": 0.02,
+                "excess_vs_unconditional_pp": -0.049
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 239,
+                "hit_rate_pct": 46.03,
+                "avg_net_return_pct": -0.574,
+                "median_gross_return_pct": 0.0,
+                "unconditional_avg_gross_pct": -0.116,
+                "excess_vs_unconditional_pp": -0.158
+              },
+              {
+                "sample": "in_sample",
+                "events": 141,
+                "hit_rate_pct": 43.97,
+                "avg_net_return_pct": -0.67,
+                "median_gross_return_pct": 0.0,
+                "unconditional_avg_gross_pct": -0.207,
+                "excess_vs_unconditional_pp": -0.163
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 98,
+                "hit_rate_pct": 48.98,
+                "avg_net_return_pct": -0.435,
+                "median_gross_return_pct": -0.071,
+                "unconditional_avg_gross_pct": 0.02,
+                "excess_vs_unconditional_pp": -0.155
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 761,
+                "hit_rate_pct": 48.88,
+                "avg_net_return_pct": -0.372,
+                "median_gross_return_pct": 0.0,
+                "unconditional_avg_gross_pct": -0.116,
+                "excess_vs_unconditional_pp": 0.044
+              },
+              {
+                "sample": "in_sample",
+                "events": 438,
+                "hit_rate_pct": 46.35,
+                "avg_net_return_pct": -0.547,
+                "median_gross_return_pct": 0.0,
+                "unconditional_avg_gross_pct": -0.207,
+                "excess_vs_unconditional_pp": -0.04
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 323,
+                "hit_rate_pct": 52.32,
+                "avg_net_return_pct": -0.135,
+                "median_gross_return_pct": 0.098,
+                "unconditional_avg_gross_pct": 0.02,
+                "excess_vs_unconditional_pp": 0.144
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 157,
+                "hit_rate_pct": 43.31,
+                "avg_net_return_pct": -0.624,
+                "median_gross_return_pct": -0.172,
+                "unconditional_avg_gross_pct": -0.116,
+                "excess_vs_unconditional_pp": -0.208
+              },
+              {
+                "sample": "in_sample",
+                "events": 91,
+                "hit_rate_pct": 38.46,
+                "avg_net_return_pct": -1.026,
+                "median_gross_return_pct": -0.429,
+                "unconditional_avg_gross_pct": -0.207,
+                "excess_vs_unconditional_pp": -0.52
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 66,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": -0.07,
+                "median_gross_return_pct": 0.051,
+                "unconditional_avg_gross_pct": 0.02,
+                "excess_vs_unconditional_pp": 0.21
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 240,
+                "hit_rate_pct": 47.92,
+                "avg_net_return_pct": -0.623,
+                "median_gross_return_pct": 0.0,
+                "unconditional_avg_gross_pct": -0.116,
+                "excess_vs_unconditional_pp": -0.208
+              },
+              {
+                "sample": "in_sample",
+                "events": 147,
+                "hit_rate_pct": 44.9,
+                "avg_net_return_pct": -0.884,
+                "median_gross_return_pct": -0.012,
+                "unconditional_avg_gross_pct": -0.207,
+                "excess_vs_unconditional_pp": -0.378
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 93,
+                "hit_rate_pct": 52.69,
+                "avg_net_return_pct": -0.211,
+                "median_gross_return_pct": 0.196,
+                "unconditional_avg_gross_pct": 0.02,
+                "excess_vs_unconditional_pp": 0.069
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 41,
+                "hit_rate_pct": 43.9,
+                "avg_net_return_pct": -0.559,
+                "median_gross_return_pct": -0.235,
+                "unconditional_avg_gross_pct": -0.116,
+                "excess_vs_unconditional_pp": -0.143
+              },
+              {
+                "sample": "in_sample",
+                "events": 27,
+                "hit_rate_pct": 40.74,
+                "avg_net_return_pct": -0.59,
+                "median_gross_return_pct": -0.346,
+                "unconditional_avg_gross_pct": -0.207,
+                "excess_vs_unconditional_pp": -0.084
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 14,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": -0.499,
+                "median_gross_return_pct": -0.002,
+                "unconditional_avg_gross_pct": 0.02,
+                "excess_vs_unconditional_pp": -0.219
+              }
+            ]
+          }
+        },
+        "2": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 116,
+                "hit_rate_pct": 50.86,
+                "avg_net_return_pct": -0.111,
+                "median_gross_return_pct": 0.089,
+                "unconditional_avg_gross_pct": -0.036,
+                "excess_vs_unconditional_pp": 0.224
+              },
+              {
+                "sample": "in_sample",
+                "events": 91,
+                "hit_rate_pct": 48.35,
+                "avg_net_return_pct": -0.472,
+                "median_gross_return_pct": -0.038,
+                "unconditional_avg_gross_pct": -0.134,
+                "excess_vs_unconditional_pp": -0.039
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 25,
+                "hit_rate_pct": 60.0,
+                "avg_net_return_pct": 1.202,
+                "median_gross_return_pct": 2.226,
+                "unconditional_avg_gross_pct": 0.111,
+                "excess_vs_unconditional_pp": 1.391
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 156,
+                "hit_rate_pct": 51.28,
+                "avg_net_return_pct": -0.406,
+                "median_gross_return_pct": 0.154,
+                "unconditional_avg_gross_pct": -0.036,
+                "excess_vs_unconditional_pp": -0.07
+              },
+              {
+                "sample": "in_sample",
+                "events": 93,
+                "hit_rate_pct": 47.31,
+                "avg_net_return_pct": -0.875,
+                "median_gross_return_pct": -0.676,
+                "unconditional_avg_gross_pct": -0.134,
+                "excess_vs_unconditional_pp": -0.441
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 63,
+                "hit_rate_pct": 57.14,
+                "avg_net_return_pct": 0.286,
+                "median_gross_return_pct": 0.808,
+                "unconditional_avg_gross_pct": 0.111,
+                "excess_vs_unconditional_pp": 0.475
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 239,
+                "hit_rate_pct": 52.72,
+                "avg_net_return_pct": 0.153,
+                "median_gross_return_pct": 0.527,
+                "unconditional_avg_gross_pct": -0.036,
+                "excess_vs_unconditional_pp": 0.489
+              },
+              {
+                "sample": "in_sample",
+                "events": 141,
+                "hit_rate_pct": 52.48,
+                "avg_net_return_pct": 0.128,
+                "median_gross_return_pct": 0.594,
+                "unconditional_avg_gross_pct": -0.134,
+                "excess_vs_unconditional_pp": 0.562
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 98,
+                "hit_rate_pct": 53.06,
+                "avg_net_return_pct": 0.189,
+                "median_gross_return_pct": 0.426,
+                "unconditional_avg_gross_pct": 0.111,
+                "excess_vs_unconditional_pp": 0.378
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 761,
+                "hit_rate_pct": 52.3,
+                "avg_net_return_pct": -0.291,
+                "median_gross_return_pct": 0.146,
+                "unconditional_avg_gross_pct": -0.036,
+                "excess_vs_unconditional_pp": 0.045
+              },
+              {
+                "sample": "in_sample",
+                "events": 438,
+                "hit_rate_pct": 52.28,
+                "avg_net_return_pct": -0.454,
+                "median_gross_return_pct": 0.178,
+                "unconditional_avg_gross_pct": -0.134,
+                "excess_vs_unconditional_pp": -0.02
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 323,
+                "hit_rate_pct": 52.32,
+                "avg_net_return_pct": -0.069,
+                "median_gross_return_pct": 0.113,
+                "unconditional_avg_gross_pct": 0.111,
+                "excess_vs_unconditional_pp": 0.12
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 157,
+                "hit_rate_pct": 54.14,
+                "avg_net_return_pct": -0.626,
+                "median_gross_return_pct": 0.287,
+                "unconditional_avg_gross_pct": -0.036,
+                "excess_vs_unconditional_pp": -0.29
+              },
+              {
+                "sample": "in_sample",
+                "events": 91,
+                "hit_rate_pct": 57.14,
+                "avg_net_return_pct": -0.926,
+                "median_gross_return_pct": 0.339,
+                "unconditional_avg_gross_pct": -0.134,
+                "excess_vs_unconditional_pp": -0.492
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 66,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": -0.212,
+                "median_gross_return_pct": 0.103,
+                "unconditional_avg_gross_pct": 0.111,
+                "excess_vs_unconditional_pp": -0.023
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 240,
+                "hit_rate_pct": 52.92,
+                "avg_net_return_pct": -0.242,
+                "median_gross_return_pct": 0.331,
+                "unconditional_avg_gross_pct": -0.036,
+                "excess_vs_unconditional_pp": 0.093
+              },
+              {
+                "sample": "in_sample",
+                "events": 147,
+                "hit_rate_pct": 53.06,
+                "avg_net_return_pct": -0.487,
+                "median_gross_return_pct": 0.279,
+                "unconditional_avg_gross_pct": -0.134,
+                "excess_vs_unconditional_pp": -0.053
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 93,
+                "hit_rate_pct": 52.69,
+                "avg_net_return_pct": 0.143,
+                "median_gross_return_pct": 0.527,
+                "unconditional_avg_gross_pct": 0.111,
+                "excess_vs_unconditional_pp": 0.333
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 41,
+                "hit_rate_pct": 51.22,
+                "avg_net_return_pct": -0.4,
+                "median_gross_return_pct": 0.685,
+                "unconditional_avg_gross_pct": -0.036,
+                "excess_vs_unconditional_pp": -0.064
+              },
+              {
+                "sample": "in_sample",
+                "events": 27,
+                "hit_rate_pct": 55.56,
+                "avg_net_return_pct": -0.221,
+                "median_gross_return_pct": 0.852,
+                "unconditional_avg_gross_pct": -0.134,
+                "excess_vs_unconditional_pp": 0.212
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 14,
+                "hit_rate_pct": 42.86,
+                "avg_net_return_pct": -0.744,
+                "median_gross_return_pct": -0.093,
+                "unconditional_avg_gross_pct": 0.111,
+                "excess_vs_unconditional_pp": -0.555
+              }
+            ]
+          }
+        },
+        "3": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 116,
+                "hit_rate_pct": 52.59,
+                "avg_net_return_pct": -0.441,
+                "median_gross_return_pct": 0.276,
+                "unconditional_avg_gross_pct": 0.031,
+                "excess_vs_unconditional_pp": -0.172
+              },
+              {
+                "sample": "in_sample",
+                "events": 91,
+                "hit_rate_pct": 49.45,
+                "avg_net_return_pct": -0.818,
+                "median_gross_return_pct": -0.178,
+                "unconditional_avg_gross_pct": -0.082,
+                "excess_vs_unconditional_pp": -0.436
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 25,
+                "hit_rate_pct": 64.0,
+                "avg_net_return_pct": 0.93,
+                "median_gross_return_pct": 2.834,
+                "unconditional_avg_gross_pct": 0.201,
+                "excess_vs_unconditional_pp": 1.029
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 156,
+                "hit_rate_pct": 50.64,
+                "avg_net_return_pct": -0.371,
+                "median_gross_return_pct": 0.046,
+                "unconditional_avg_gross_pct": 0.031,
+                "excess_vs_unconditional_pp": -0.102
+              },
+              {
+                "sample": "in_sample",
+                "events": 93,
+                "hit_rate_pct": 49.46,
+                "avg_net_return_pct": -0.835,
+                "median_gross_return_pct": -0.031,
+                "unconditional_avg_gross_pct": -0.082,
+                "excess_vs_unconditional_pp": -0.453
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 63,
+                "hit_rate_pct": 52.38,
+                "avg_net_return_pct": 0.315,
+                "median_gross_return_pct": 0.205,
+                "unconditional_avg_gross_pct": 0.201,
+                "excess_vs_unconditional_pp": 0.414
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 239,
+                "hit_rate_pct": 52.3,
+                "avg_net_return_pct": -0.086,
+                "median_gross_return_pct": 0.355,
+                "unconditional_avg_gross_pct": 0.031,
+                "excess_vs_unconditional_pp": 0.183
+              },
+              {
+                "sample": "in_sample",
+                "events": 141,
+                "hit_rate_pct": 53.9,
+                "avg_net_return_pct": -0.16,
+                "median_gross_return_pct": 0.355,
+                "unconditional_avg_gross_pct": -0.082,
+                "excess_vs_unconditional_pp": 0.221
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 98,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": 0.021,
+                "median_gross_return_pct": 0.195,
+                "unconditional_avg_gross_pct": 0.201,
+                "excess_vs_unconditional_pp": 0.12
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 761,
+                "hit_rate_pct": 51.91,
+                "avg_net_return_pct": -0.161,
+                "median_gross_return_pct": 0.262,
+                "unconditional_avg_gross_pct": 0.031,
+                "excess_vs_unconditional_pp": 0.108
+              },
+              {
+                "sample": "in_sample",
+                "events": 438,
+                "hit_rate_pct": 50.91,
+                "avg_net_return_pct": -0.332,
+                "median_gross_return_pct": 0.161,
+                "unconditional_avg_gross_pct": -0.082,
+                "excess_vs_unconditional_pp": 0.05
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 323,
+                "hit_rate_pct": 53.25,
+                "avg_net_return_pct": 0.072,
+                "median_gross_return_pct": 0.398,
+                "unconditional_avg_gross_pct": 0.201,
+                "excess_vs_unconditional_pp": 0.171
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 157,
+                "hit_rate_pct": 56.05,
+                "avg_net_return_pct": 0.387,
+                "median_gross_return_pct": 0.733,
+                "unconditional_avg_gross_pct": 0.031,
+                "excess_vs_unconditional_pp": 0.656
+              },
+              {
+                "sample": "in_sample",
+                "events": 91,
+                "hit_rate_pct": 61.54,
+                "avg_net_return_pct": 0.626,
+                "median_gross_return_pct": 1.712,
+                "unconditional_avg_gross_pct": -0.082,
+                "excess_vs_unconditional_pp": 1.008
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 66,
+                "hit_rate_pct": 48.48,
+                "avg_net_return_pct": 0.056,
+                "median_gross_return_pct": -0.244,
+                "unconditional_avg_gross_pct": 0.201,
+                "excess_vs_unconditional_pp": 0.155
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 240,
+                "hit_rate_pct": 53.33,
+                "avg_net_return_pct": -0.05,
+                "median_gross_return_pct": 0.392,
+                "unconditional_avg_gross_pct": 0.031,
+                "excess_vs_unconditional_pp": 0.219
+              },
+              {
+                "sample": "in_sample",
+                "events": 147,
+                "hit_rate_pct": 53.74,
+                "avg_net_return_pct": -0.228,
+                "median_gross_return_pct": 0.385,
+                "unconditional_avg_gross_pct": -0.082,
+                "excess_vs_unconditional_pp": 0.154
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 93,
+                "hit_rate_pct": 52.69,
+                "avg_net_return_pct": 0.232,
+                "median_gross_return_pct": 0.398,
+                "unconditional_avg_gross_pct": 0.201,
+                "excess_vs_unconditional_pp": 0.331
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 41,
+                "hit_rate_pct": 60.98,
+                "avg_net_return_pct": -0.29,
+                "median_gross_return_pct": 1.546,
+                "unconditional_avg_gross_pct": 0.031,
+                "excess_vs_unconditional_pp": -0.021
+              },
+              {
+                "sample": "in_sample",
+                "events": 27,
+                "hit_rate_pct": 66.67,
+                "avg_net_return_pct": 0.365,
+                "median_gross_return_pct": 1.681,
+                "unconditional_avg_gross_pct": -0.082,
+                "excess_vs_unconditional_pp": 0.746
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 14,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": -1.553,
+                "median_gross_return_pct": -0.17,
+                "unconditional_avg_gross_pct": 0.201,
+                "excess_vs_unconditional_pp": -1.454
+              }
+            ]
+          }
+        },
+        "5": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 116,
+                "hit_rate_pct": 48.28,
+                "avg_net_return_pct": -0.688,
+                "median_gross_return_pct": -0.456,
+                "unconditional_avg_gross_pct": 0.162,
+                "excess_vs_unconditional_pp": -0.55
+              },
+              {
+                "sample": "in_sample",
+                "events": 91,
+                "hit_rate_pct": 42.86,
+                "avg_net_return_pct": -0.867,
+                "median_gross_return_pct": -0.906,
+                "unconditional_avg_gross_pct": 0.01,
+                "excess_vs_unconditional_pp": -0.576
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 25,
+                "hit_rate_pct": 68.0,
+                "avg_net_return_pct": -0.039,
+                "median_gross_return_pct": 3.649,
+                "unconditional_avg_gross_pct": 0.39,
+                "excess_vs_unconditional_pp": -0.13
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 156,
+                "hit_rate_pct": 54.49,
+                "avg_net_return_pct": 0.015,
+                "median_gross_return_pct": 1.814,
+                "unconditional_avg_gross_pct": 0.162,
+                "excess_vs_unconditional_pp": 0.154
+              },
+              {
+                "sample": "in_sample",
+                "events": 93,
+                "hit_rate_pct": 53.76,
+                "avg_net_return_pct": -0.659,
+                "median_gross_return_pct": 1.45,
+                "unconditional_avg_gross_pct": 0.01,
+                "excess_vs_unconditional_pp": -0.369
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 63,
+                "hit_rate_pct": 55.56,
+                "avg_net_return_pct": 1.011,
+                "median_gross_return_pct": 2.076,
+                "unconditional_avg_gross_pct": 0.39,
+                "excess_vs_unconditional_pp": 0.921
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 239,
+                "hit_rate_pct": 51.88,
+                "avg_net_return_pct": 0.23,
+                "median_gross_return_pct": 0.767,
+                "unconditional_avg_gross_pct": 0.162,
+                "excess_vs_unconditional_pp": 0.369
+              },
+              {
+                "sample": "in_sample",
+                "events": 141,
+                "hit_rate_pct": 48.23,
+                "avg_net_return_pct": -0.335,
+                "median_gross_return_pct": -0.185,
+                "unconditional_avg_gross_pct": 0.01,
+                "excess_vs_unconditional_pp": -0.045
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 98,
+                "hit_rate_pct": 57.14,
+                "avg_net_return_pct": 1.044,
+                "median_gross_return_pct": 1.259,
+                "unconditional_avg_gross_pct": 0.39,
+                "excess_vs_unconditional_pp": 0.954
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 761,
+                "hit_rate_pct": 51.12,
+                "avg_net_return_pct": -0.08,
+                "median_gross_return_pct": 0.173,
+                "unconditional_avg_gross_pct": 0.162,
+                "excess_vs_unconditional_pp": 0.059
+              },
+              {
+                "sample": "in_sample",
+                "events": 438,
+                "hit_rate_pct": 50.91,
+                "avg_net_return_pct": -0.131,
+                "median_gross_return_pct": 0.146,
+                "unconditional_avg_gross_pct": 0.01,
+                "excess_vs_unconditional_pp": 0.16
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 323,
+                "hit_rate_pct": 51.39,
+                "avg_net_return_pct": -0.011,
+                "median_gross_return_pct": 0.226,
+                "unconditional_avg_gross_pct": 0.39,
+                "excess_vs_unconditional_pp": -0.101
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 157,
+                "hit_rate_pct": 53.5,
+                "avg_net_return_pct": 0.76,
+                "median_gross_return_pct": 0.653,
+                "unconditional_avg_gross_pct": 0.162,
+                "excess_vs_unconditional_pp": 0.898
+              },
+              {
+                "sample": "in_sample",
+                "events": 91,
+                "hit_rate_pct": 57.14,
+                "avg_net_return_pct": 1.092,
+                "median_gross_return_pct": 2.221,
+                "unconditional_avg_gross_pct": 0.01,
+                "excess_vs_unconditional_pp": 1.382
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 66,
+                "hit_rate_pct": 48.48,
+                "avg_net_return_pct": 0.302,
+                "median_gross_return_pct": -0.349,
+                "unconditional_avg_gross_pct": 0.39,
+                "excess_vs_unconditional_pp": 0.211
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 240,
+                "hit_rate_pct": 51.67,
+                "avg_net_return_pct": -0.199,
+                "median_gross_return_pct": 0.627,
+                "unconditional_avg_gross_pct": 0.162,
+                "excess_vs_unconditional_pp": -0.061
+              },
+              {
+                "sample": "in_sample",
+                "events": 147,
+                "hit_rate_pct": 48.3,
+                "avg_net_return_pct": -0.716,
+                "median_gross_return_pct": -0.107,
+                "unconditional_avg_gross_pct": 0.01,
+                "excess_vs_unconditional_pp": -0.426
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 93,
+                "hit_rate_pct": 56.99,
+                "avg_net_return_pct": 0.617,
+                "median_gross_return_pct": 1.748,
+                "unconditional_avg_gross_pct": 0.39,
+                "excess_vs_unconditional_pp": 0.527
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 41,
+                "hit_rate_pct": 60.98,
+                "avg_net_return_pct": -1.368,
+                "median_gross_return_pct": 2.058,
+                "unconditional_avg_gross_pct": 0.162,
+                "excess_vs_unconditional_pp": -1.23
+              },
+              {
+                "sample": "in_sample",
+                "events": 27,
+                "hit_rate_pct": 62.96,
+                "avg_net_return_pct": -0.378,
+                "median_gross_return_pct": 2.058,
+                "unconditional_avg_gross_pct": 0.01,
+                "excess_vs_unconditional_pp": -0.088
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 14,
+                "hit_rate_pct": 57.14,
+                "avg_net_return_pct": -3.277,
+                "median_gross_return_pct": 1.477,
+                "unconditional_avg_gross_pct": 0.39,
+                "excess_vs_unconditional_pp": -3.367
+              }
+            ]
+          }
+        }
+      }
+    },
+    "3EUL.MI": {
+      "status": "OK",
+      "name": "3EUL",
+      "underlying": "^STOXX50E",
+      "proxy_description": "EURO STOXX 50 index",
+      "bars": 3258,
+      "first_date": "2013-11-04",
+      "last_date": "2026-12-04",
+      "last_close": 27.2,
+      "latest_predictor_score": 0,
+      "latest_signals": {
+        "Squeeze release": false,
+        "RSI(2) rebound": false,
+        "Williams %R rebound": false,
+        "CMF positive and rising": false,
+        "RSI bullish divergence": false,
+        "Two-of-five composite": false,
+        "Two-of-five + underlying trend": false
+      },
+      "proxy_roc5_pct": 1.84,
+      "proxy_roc20_pct": 0.5,
+      "split_date": "2021-10-18",
+      "horizons": {
+        "1": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 175,
+                "hit_rate_pct": 52.57,
+                "avg_net_return_pct": -0.112,
+                "median_gross_return_pct": 0.293,
+                "unconditional_avg_gross_pct": -0.052,
+                "excess_vs_unconditional_pp": 0.24
+              },
+              {
+                "sample": "in_sample",
+                "events": 98,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": -0.048,
+                "median_gross_return_pct": 0.071,
+                "unconditional_avg_gross_pct": -0.078,
+                "excess_vs_unconditional_pp": 0.33
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 77,
+                "hit_rate_pct": 55.84,
+                "avg_net_return_pct": -0.193,
+                "median_gross_return_pct": 0.419,
+                "unconditional_avg_gross_pct": -0.013,
+                "excess_vs_unconditional_pp": 0.119
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 179,
+                "hit_rate_pct": 48.04,
+                "avg_net_return_pct": -0.609,
+                "median_gross_return_pct": -0.089,
+                "unconditional_avg_gross_pct": -0.052,
+                "excess_vs_unconditional_pp": -0.257
+              },
+              {
+                "sample": "in_sample",
+                "events": 105,
+                "hit_rate_pct": 46.67,
+                "avg_net_return_pct": -0.504,
+                "median_gross_return_pct": -0.309,
+                "unconditional_avg_gross_pct": -0.078,
+                "excess_vs_unconditional_pp": -0.126
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 74,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": -0.758,
+                "median_gross_return_pct": 0.001,
+                "unconditional_avg_gross_pct": -0.013,
+                "excess_vs_unconditional_pp": -0.445
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 246,
+                "hit_rate_pct": 50.81,
+                "avg_net_return_pct": -0.379,
+                "median_gross_return_pct": 0.052,
+                "unconditional_avg_gross_pct": -0.052,
+                "excess_vs_unconditional_pp": -0.027
+              },
+              {
+                "sample": "in_sample",
+                "events": 152,
+                "hit_rate_pct": 52.63,
+                "avg_net_return_pct": -0.332,
+                "median_gross_return_pct": 0.168,
+                "unconditional_avg_gross_pct": -0.078,
+                "excess_vs_unconditional_pp": 0.046
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 94,
+                "hit_rate_pct": 47.87,
+                "avg_net_return_pct": -0.455,
+                "median_gross_return_pct": -0.07,
+                "unconditional_avg_gross_pct": -0.013,
+                "excess_vs_unconditional_pp": -0.142
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1064,
+                "hit_rate_pct": 52.54,
+                "avg_net_return_pct": -0.305,
+                "median_gross_return_pct": 0.101,
+                "unconditional_avg_gross_pct": -0.052,
+                "excess_vs_unconditional_pp": 0.047
+              },
+              {
+                "sample": "in_sample",
+                "events": 623,
+                "hit_rate_pct": 53.77,
+                "avg_net_return_pct": -0.259,
+                "median_gross_return_pct": 0.129,
+                "unconditional_avg_gross_pct": -0.078,
+                "excess_vs_unconditional_pp": 0.119
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 441,
+                "hit_rate_pct": 50.79,
+                "avg_net_return_pct": -0.369,
+                "median_gross_return_pct": 0.037,
+                "unconditional_avg_gross_pct": -0.013,
+                "excess_vs_unconditional_pp": -0.057
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 215,
+                "hit_rate_pct": 52.09,
+                "avg_net_return_pct": -0.433,
+                "median_gross_return_pct": 0.133,
+                "unconditional_avg_gross_pct": -0.052,
+                "excess_vs_unconditional_pp": -0.081
+              },
+              {
+                "sample": "in_sample",
+                "events": 126,
+                "hit_rate_pct": 51.59,
+                "avg_net_return_pct": -0.519,
+                "median_gross_return_pct": 0.111,
+                "unconditional_avg_gross_pct": -0.078,
+                "excess_vs_unconditional_pp": -0.141
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 89,
+                "hit_rate_pct": 52.81,
+                "avg_net_return_pct": -0.31,
+                "median_gross_return_pct": 0.284,
+                "unconditional_avg_gross_pct": -0.013,
+                "excess_vs_unconditional_pp": 0.003
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 312,
+                "hit_rate_pct": 53.21,
+                "avg_net_return_pct": -0.164,
+                "median_gross_return_pct": 0.16,
+                "unconditional_avg_gross_pct": -0.052,
+                "excess_vs_unconditional_pp": 0.188
+              },
+              {
+                "sample": "in_sample",
+                "events": 190,
+                "hit_rate_pct": 55.26,
+                "avg_net_return_pct": -0.058,
+                "median_gross_return_pct": 0.285,
+                "unconditional_avg_gross_pct": -0.078,
+                "excess_vs_unconditional_pp": 0.321
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 122,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": -0.329,
+                "median_gross_return_pct": 0.001,
+                "unconditional_avg_gross_pct": -0.013,
+                "excess_vs_unconditional_pp": -0.016
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 52,
+                "hit_rate_pct": 46.15,
+                "avg_net_return_pct": -0.147,
+                "median_gross_return_pct": -0.02,
+                "unconditional_avg_gross_pct": -0.052,
+                "excess_vs_unconditional_pp": 0.206
+              },
+              {
+                "sample": "in_sample",
+                "events": 35,
+                "hit_rate_pct": 54.29,
+                "avg_net_return_pct": 0.044,
+                "median_gross_return_pct": 0.631,
+                "unconditional_avg_gross_pct": -0.078,
+                "excess_vs_unconditional_pp": 0.423
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 17,
+                "hit_rate_pct": 29.41,
+                "avg_net_return_pct": -0.54,
+                "median_gross_return_pct": -0.577,
+                "unconditional_avg_gross_pct": -0.013,
+                "excess_vs_unconditional_pp": -0.227
+              }
+            ]
+          }
+        },
+        "2": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 175,
+                "hit_rate_pct": 56.0,
+                "avg_net_return_pct": 0.383,
+                "median_gross_return_pct": 0.466,
+                "unconditional_avg_gross_pct": 0.029,
+                "excess_vs_unconditional_pp": 0.655
+              },
+              {
+                "sample": "in_sample",
+                "events": 98,
+                "hit_rate_pct": 58.16,
+                "avg_net_return_pct": 0.646,
+                "median_gross_return_pct": 0.417,
+                "unconditional_avg_gross_pct": 0.026,
+                "excess_vs_unconditional_pp": 0.92
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 77,
+                "hit_rate_pct": 53.25,
+                "avg_net_return_pct": 0.049,
+                "median_gross_return_pct": 0.706,
+                "unconditional_avg_gross_pct": 0.032,
+                "excess_vs_unconditional_pp": 0.317
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 179,
+                "hit_rate_pct": 54.75,
+                "avg_net_return_pct": 0.171,
+                "median_gross_return_pct": 0.62,
+                "unconditional_avg_gross_pct": 0.029,
+                "excess_vs_unconditional_pp": 0.442
+              },
+              {
+                "sample": "in_sample",
+                "events": 105,
+                "hit_rate_pct": 54.29,
+                "avg_net_return_pct": 0.095,
+                "median_gross_return_pct": 0.521,
+                "unconditional_avg_gross_pct": 0.026,
+                "excess_vs_unconditional_pp": 0.369
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 74,
+                "hit_rate_pct": 55.41,
+                "avg_net_return_pct": 0.278,
+                "median_gross_return_pct": 0.68,
+                "unconditional_avg_gross_pct": 0.032,
+                "excess_vs_unconditional_pp": 0.546
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 246,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": -0.26,
+                "median_gross_return_pct": -0.008,
+                "unconditional_avg_gross_pct": 0.029,
+                "excess_vs_unconditional_pp": 0.011
+              },
+              {
+                "sample": "in_sample",
+                "events": 152,
+                "hit_rate_pct": 48.68,
+                "avg_net_return_pct": -0.401,
+                "median_gross_return_pct": -0.189,
+                "unconditional_avg_gross_pct": 0.026,
+                "excess_vs_unconditional_pp": -0.128
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 94,
+                "hit_rate_pct": 52.13,
+                "avg_net_return_pct": -0.033,
+                "median_gross_return_pct": 0.193,
+                "unconditional_avg_gross_pct": 0.032,
+                "excess_vs_unconditional_pp": 0.236
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1063,
+                "hit_rate_pct": 53.62,
+                "avg_net_return_pct": -0.219,
+                "median_gross_return_pct": 0.257,
+                "unconditional_avg_gross_pct": 0.029,
+                "excess_vs_unconditional_pp": 0.053
+              },
+              {
+                "sample": "in_sample",
+                "events": 623,
+                "hit_rate_pct": 53.93,
+                "avg_net_return_pct": -0.188,
+                "median_gross_return_pct": 0.327,
+                "unconditional_avg_gross_pct": 0.026,
+                "excess_vs_unconditional_pp": 0.085
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 440,
+                "hit_rate_pct": 53.18,
+                "avg_net_return_pct": -0.261,
+                "median_gross_return_pct": 0.173,
+                "unconditional_avg_gross_pct": 0.032,
+                "excess_vs_unconditional_pp": 0.007
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 215,
+                "hit_rate_pct": 53.95,
+                "avg_net_return_pct": -0.201,
+                "median_gross_return_pct": 0.341,
+                "unconditional_avg_gross_pct": 0.029,
+                "excess_vs_unconditional_pp": 0.07
+              },
+              {
+                "sample": "in_sample",
+                "events": 126,
+                "hit_rate_pct": 50.79,
+                "avg_net_return_pct": -0.334,
+                "median_gross_return_pct": 0.023,
+                "unconditional_avg_gross_pct": 0.026,
+                "excess_vs_unconditional_pp": -0.06
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 89,
+                "hit_rate_pct": 58.43,
+                "avg_net_return_pct": -0.014,
+                "median_gross_return_pct": 0.717,
+                "unconditional_avg_gross_pct": 0.032,
+                "excess_vs_unconditional_pp": 0.254
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 312,
+                "hit_rate_pct": 56.09,
+                "avg_net_return_pct": 0.314,
+                "median_gross_return_pct": 0.652,
+                "unconditional_avg_gross_pct": 0.029,
+                "excess_vs_unconditional_pp": 0.586
+              },
+              {
+                "sample": "in_sample",
+                "events": 190,
+                "hit_rate_pct": 54.74,
+                "avg_net_return_pct": 0.289,
+                "median_gross_return_pct": 0.439,
+                "unconditional_avg_gross_pct": 0.026,
+                "excess_vs_unconditional_pp": 0.563
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 122,
+                "hit_rate_pct": 58.2,
+                "avg_net_return_pct": 0.354,
+                "median_gross_return_pct": 0.736,
+                "unconditional_avg_gross_pct": 0.032,
+                "excess_vs_unconditional_pp": 0.622
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 52,
+                "hit_rate_pct": 55.77,
+                "avg_net_return_pct": 0.097,
+                "median_gross_return_pct": 0.459,
+                "unconditional_avg_gross_pct": 0.029,
+                "excess_vs_unconditional_pp": 0.369
+              },
+              {
+                "sample": "in_sample",
+                "events": 35,
+                "hit_rate_pct": 57.14,
+                "avg_net_return_pct": 0.199,
+                "median_gross_return_pct": 0.561,
+                "unconditional_avg_gross_pct": 0.026,
+                "excess_vs_unconditional_pp": 0.473
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 17,
+                "hit_rate_pct": 52.94,
+                "avg_net_return_pct": -0.113,
+                "median_gross_return_pct": 0.266,
+                "unconditional_avg_gross_pct": 0.032,
+                "excess_vs_unconditional_pp": 0.155
+              }
+            ]
+          }
+        },
+        "3": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 175,
+                "hit_rate_pct": 54.86,
+                "avg_net_return_pct": 0.516,
+                "median_gross_return_pct": 0.553,
+                "unconditional_avg_gross_pct": 0.107,
+                "excess_vs_unconditional_pp": 0.709
+              },
+              {
+                "sample": "in_sample",
+                "events": 98,
+                "hit_rate_pct": 58.16,
+                "avg_net_return_pct": 1.057,
+                "median_gross_return_pct": 0.958,
+                "unconditional_avg_gross_pct": 0.128,
+                "excess_vs_unconditional_pp": 1.229
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 77,
+                "hit_rate_pct": 50.65,
+                "avg_net_return_pct": -0.173,
+                "median_gross_return_pct": 0.037,
+                "unconditional_avg_gross_pct": 0.077,
+                "excess_vs_unconditional_pp": 0.05
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 179,
+                "hit_rate_pct": 55.31,
+                "avg_net_return_pct": 0.364,
+                "median_gross_return_pct": 0.531,
+                "unconditional_avg_gross_pct": 0.107,
+                "excess_vs_unconditional_pp": 0.556
+              },
+              {
+                "sample": "in_sample",
+                "events": 105,
+                "hit_rate_pct": 59.05,
+                "avg_net_return_pct": 0.718,
+                "median_gross_return_pct": 1.043,
+                "unconditional_avg_gross_pct": 0.128,
+                "excess_vs_unconditional_pp": 0.89
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 74,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": -0.139,
+                "median_gross_return_pct": -0.067,
+                "unconditional_avg_gross_pct": 0.077,
+                "excess_vs_unconditional_pp": 0.084
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 246,
+                "hit_rate_pct": 53.66,
+                "avg_net_return_pct": 0.078,
+                "median_gross_return_pct": 0.398,
+                "unconditional_avg_gross_pct": 0.107,
+                "excess_vs_unconditional_pp": 0.271
+              },
+              {
+                "sample": "in_sample",
+                "events": 152,
+                "hit_rate_pct": 54.61,
+                "avg_net_return_pct": 0.454,
+                "median_gross_return_pct": 0.982,
+                "unconditional_avg_gross_pct": 0.128,
+                "excess_vs_unconditional_pp": 0.626
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 94,
+                "hit_rate_pct": 52.13,
+                "avg_net_return_pct": -0.53,
+                "median_gross_return_pct": 0.095,
+                "unconditional_avg_gross_pct": 0.077,
+                "excess_vs_unconditional_pp": -0.307
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1063,
+                "hit_rate_pct": 53.81,
+                "avg_net_return_pct": -0.064,
+                "median_gross_return_pct": 0.48,
+                "unconditional_avg_gross_pct": 0.107,
+                "excess_vs_unconditional_pp": 0.128
+              },
+              {
+                "sample": "in_sample",
+                "events": 623,
+                "hit_rate_pct": 54.74,
+                "avg_net_return_pct": 0.052,
+                "median_gross_return_pct": 0.557,
+                "unconditional_avg_gross_pct": 0.128,
+                "excess_vs_unconditional_pp": 0.224
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 440,
+                "hit_rate_pct": 52.5,
+                "avg_net_return_pct": -0.228,
+                "median_gross_return_pct": 0.292,
+                "unconditional_avg_gross_pct": 0.077,
+                "excess_vs_unconditional_pp": -0.005
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 215,
+                "hit_rate_pct": 49.77,
+                "avg_net_return_pct": -0.447,
+                "median_gross_return_pct": -0.003,
+                "unconditional_avg_gross_pct": 0.107,
+                "excess_vs_unconditional_pp": -0.254
+              },
+              {
+                "sample": "in_sample",
+                "events": 126,
+                "hit_rate_pct": 48.41,
+                "avg_net_return_pct": -0.463,
+                "median_gross_return_pct": -0.232,
+                "unconditional_avg_gross_pct": 0.128,
+                "excess_vs_unconditional_pp": -0.291
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 89,
+                "hit_rate_pct": 51.69,
+                "avg_net_return_pct": -0.423,
+                "median_gross_return_pct": 0.122,
+                "unconditional_avg_gross_pct": 0.077,
+                "excess_vs_unconditional_pp": -0.199
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 312,
+                "hit_rate_pct": 55.77,
+                "avg_net_return_pct": 0.576,
+                "median_gross_return_pct": 0.893,
+                "unconditional_avg_gross_pct": 0.107,
+                "excess_vs_unconditional_pp": 0.768
+              },
+              {
+                "sample": "in_sample",
+                "events": 190,
+                "hit_rate_pct": 58.95,
+                "avg_net_return_pct": 1.003,
+                "median_gross_return_pct": 1.499,
+                "unconditional_avg_gross_pct": 0.128,
+                "excess_vs_unconditional_pp": 1.175
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 122,
+                "hit_rate_pct": 50.82,
+                "avg_net_return_pct": -0.089,
+                "median_gross_return_pct": 0.043,
+                "unconditional_avg_gross_pct": 0.077,
+                "excess_vs_unconditional_pp": 0.134
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 52,
+                "hit_rate_pct": 55.77,
+                "avg_net_return_pct": 0.618,
+                "median_gross_return_pct": 1.441,
+                "unconditional_avg_gross_pct": 0.107,
+                "excess_vs_unconditional_pp": 0.811
+              },
+              {
+                "sample": "in_sample",
+                "events": 35,
+                "hit_rate_pct": 60.0,
+                "avg_net_return_pct": 1.141,
+                "median_gross_return_pct": 1.551,
+                "unconditional_avg_gross_pct": 0.128,
+                "excess_vs_unconditional_pp": 1.313
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 17,
+                "hit_rate_pct": 47.06,
+                "avg_net_return_pct": -0.458,
+                "median_gross_return_pct": -0.052,
+                "unconditional_avg_gross_pct": 0.077,
+                "excess_vs_unconditional_pp": -0.234
+              }
+            ]
+          }
+        },
+        "5": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 175,
+                "hit_rate_pct": 55.43,
+                "avg_net_return_pct": 0.664,
+                "median_gross_return_pct": 0.701,
+                "unconditional_avg_gross_pct": 0.265,
+                "excess_vs_unconditional_pp": 0.699
+              },
+              {
+                "sample": "in_sample",
+                "events": 98,
+                "hit_rate_pct": 63.27,
+                "avg_net_return_pct": 1.982,
+                "median_gross_return_pct": 1.796,
+                "unconditional_avg_gross_pct": 0.346,
+                "excess_vs_unconditional_pp": 1.937
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 77,
+                "hit_rate_pct": 45.45,
+                "avg_net_return_pct": -1.014,
+                "median_gross_return_pct": -0.454,
+                "unconditional_avg_gross_pct": 0.144,
+                "excess_vs_unconditional_pp": -0.857
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 179,
+                "hit_rate_pct": 55.31,
+                "avg_net_return_pct": 0.512,
+                "median_gross_return_pct": 0.7,
+                "unconditional_avg_gross_pct": 0.265,
+                "excess_vs_unconditional_pp": 0.547
+              },
+              {
+                "sample": "in_sample",
+                "events": 105,
+                "hit_rate_pct": 55.24,
+                "avg_net_return_pct": 0.6,
+                "median_gross_return_pct": 0.874,
+                "unconditional_avg_gross_pct": 0.346,
+                "excess_vs_unconditional_pp": 0.554
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 74,
+                "hit_rate_pct": 55.41,
+                "avg_net_return_pct": 0.388,
+                "median_gross_return_pct": 0.551,
+                "unconditional_avg_gross_pct": 0.144,
+                "excess_vs_unconditional_pp": 0.544
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 246,
+                "hit_rate_pct": 57.72,
+                "avg_net_return_pct": 0.571,
+                "median_gross_return_pct": 0.938,
+                "unconditional_avg_gross_pct": 0.265,
+                "excess_vs_unconditional_pp": 0.606
+              },
+              {
+                "sample": "in_sample",
+                "events": 152,
+                "hit_rate_pct": 60.53,
+                "avg_net_return_pct": 1.023,
+                "median_gross_return_pct": 1.686,
+                "unconditional_avg_gross_pct": 0.346,
+                "excess_vs_unconditional_pp": 0.978
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 94,
+                "hit_rate_pct": 53.19,
+                "avg_net_return_pct": -0.159,
+                "median_gross_return_pct": 0.336,
+                "unconditional_avg_gross_pct": 0.144,
+                "excess_vs_unconditional_pp": -0.003
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1063,
+                "hit_rate_pct": 57.2,
+                "avg_net_return_pct": -0.085,
+                "median_gross_return_pct": 0.798,
+                "unconditional_avg_gross_pct": 0.265,
+                "excess_vs_unconditional_pp": -0.05
+              },
+              {
+                "sample": "in_sample",
+                "events": 623,
+                "hit_rate_pct": 58.27,
+                "avg_net_return_pct": 0.205,
+                "median_gross_return_pct": 0.953,
+                "unconditional_avg_gross_pct": 0.346,
+                "excess_vs_unconditional_pp": 0.159
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 440,
+                "hit_rate_pct": 55.68,
+                "avg_net_return_pct": -0.497,
+                "median_gross_return_pct": 0.628,
+                "unconditional_avg_gross_pct": 0.144,
+                "excess_vs_unconditional_pp": -0.34
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 215,
+                "hit_rate_pct": 56.74,
+                "avg_net_return_pct": 0.321,
+                "median_gross_return_pct": 1.053,
+                "unconditional_avg_gross_pct": 0.265,
+                "excess_vs_unconditional_pp": 0.355
+              },
+              {
+                "sample": "in_sample",
+                "events": 126,
+                "hit_rate_pct": 60.32,
+                "avg_net_return_pct": 1.082,
+                "median_gross_return_pct": 1.722,
+                "unconditional_avg_gross_pct": 0.346,
+                "excess_vs_unconditional_pp": 1.036
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 89,
+                "hit_rate_pct": 51.69,
+                "avg_net_return_pct": -0.757,
+                "median_gross_return_pct": 0.236,
+                "unconditional_avg_gross_pct": 0.144,
+                "excess_vs_unconditional_pp": -0.601
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 312,
+                "hit_rate_pct": 59.94,
+                "avg_net_return_pct": 0.849,
+                "median_gross_return_pct": 1.595,
+                "unconditional_avg_gross_pct": 0.265,
+                "excess_vs_unconditional_pp": 0.884
+              },
+              {
+                "sample": "in_sample",
+                "events": 190,
+                "hit_rate_pct": 62.63,
+                "avg_net_return_pct": 1.523,
+                "median_gross_return_pct": 1.75,
+                "unconditional_avg_gross_pct": 0.346,
+                "excess_vs_unconditional_pp": 1.478
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 122,
+                "hit_rate_pct": 55.74,
+                "avg_net_return_pct": -0.201,
+                "median_gross_return_pct": 0.551,
+                "unconditional_avg_gross_pct": 0.144,
+                "excess_vs_unconditional_pp": -0.044
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 52,
+                "hit_rate_pct": 63.46,
+                "avg_net_return_pct": -0.405,
+                "median_gross_return_pct": 1.8,
+                "unconditional_avg_gross_pct": 0.265,
+                "excess_vs_unconditional_pp": -0.37
+              },
+              {
+                "sample": "in_sample",
+                "events": 35,
+                "hit_rate_pct": 65.71,
+                "avg_net_return_pct": 2.148,
+                "median_gross_return_pct": 1.819,
+                "unconditional_avg_gross_pct": 0.346,
+                "excess_vs_unconditional_pp": 2.103
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 17,
+                "hit_rate_pct": 58.82,
+                "avg_net_return_pct": -5.663,
+                "median_gross_return_pct": 1.61,
+                "unconditional_avg_gross_pct": 0.144,
+                "excess_vs_unconditional_pp": -5.507
+              }
+            ]
+          }
+        }
+      }
+    },
+    "3USL.MI": {
+      "status": "OK",
+      "name": "3USL",
+      "underlying": "SPY",
+      "proxy_description": "S&P 500 ETF",
+      "bars": 3026,
+      "first_date": "2014-05-02",
+      "last_date": "2026-12-04",
+      "last_close": 142.53,
+      "latest_predictor_score": 0,
+      "latest_signals": {
+        "Squeeze release": false,
+        "RSI(2) rebound": false,
+        "Williams %R rebound": false,
+        "CMF positive and rising": false,
+        "RSI bullish divergence": false,
+        "Two-of-five composite": false,
+        "Two-of-five + underlying trend": false
+      },
+      "proxy_roc5_pct": -0.03,
+      "proxy_roc20_pct": -0.67,
+      "split_date": "2022-03-01",
+      "horizons": {
+        "1": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 144,
+                "hit_rate_pct": 52.78,
+                "avg_net_return_pct": -0.298,
+                "median_gross_return_pct": 0.077,
+                "unconditional_avg_gross_pct": 0.059,
+                "excess_vs_unconditional_pp": -0.056
+              },
+              {
+                "sample": "in_sample",
+                "events": 73,
+                "hit_rate_pct": 57.53,
+                "avg_net_return_pct": -0.121,
+                "median_gross_return_pct": 0.143,
+                "unconditional_avg_gross_pct": 0.09,
+                "excess_vs_unconditional_pp": 0.089
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 71,
+                "hit_rate_pct": 47.89,
+                "avg_net_return_pct": -0.479,
+                "median_gross_return_pct": -0.031,
+                "unconditional_avg_gross_pct": 0.011,
+                "excess_vs_unconditional_pp": -0.19
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 165,
+                "hit_rate_pct": 52.73,
+                "avg_net_return_pct": -0.434,
+                "median_gross_return_pct": 0.09,
+                "unconditional_avg_gross_pct": 0.059,
+                "excess_vs_unconditional_pp": -0.193
+              },
+              {
+                "sample": "in_sample",
+                "events": 89,
+                "hit_rate_pct": 56.18,
+                "avg_net_return_pct": -0.447,
+                "median_gross_return_pct": 0.255,
+                "unconditional_avg_gross_pct": 0.09,
+                "excess_vs_unconditional_pp": -0.238
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 76,
+                "hit_rate_pct": 48.68,
+                "avg_net_return_pct": -0.419,
+                "median_gross_return_pct": -0.054,
+                "unconditional_avg_gross_pct": 0.011,
+                "excess_vs_unconditional_pp": -0.13
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 210,
+                "hit_rate_pct": 53.81,
+                "avg_net_return_pct": -0.419,
+                "median_gross_return_pct": 0.118,
+                "unconditional_avg_gross_pct": 0.059,
+                "excess_vs_unconditional_pp": -0.177
+              },
+              {
+                "sample": "in_sample",
+                "events": 130,
+                "hit_rate_pct": 63.08,
+                "avg_net_return_pct": -0.323,
+                "median_gross_return_pct": 0.369,
+                "unconditional_avg_gross_pct": 0.09,
+                "excess_vs_unconditional_pp": -0.114
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 80,
+                "hit_rate_pct": 38.75,
+                "avg_net_return_pct": -0.574,
+                "median_gross_return_pct": -0.261,
+                "unconditional_avg_gross_pct": 0.011,
+                "excess_vs_unconditional_pp": -0.285
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1122,
+                "hit_rate_pct": 54.99,
+                "avg_net_return_pct": -0.247,
+                "median_gross_return_pct": 0.148,
+                "unconditional_avg_gross_pct": 0.059,
+                "excess_vs_unconditional_pp": -0.005
+              },
+              {
+                "sample": "in_sample",
+                "events": 688,
+                "hit_rate_pct": 55.09,
+                "avg_net_return_pct": -0.23,
+                "median_gross_return_pct": 0.165,
+                "unconditional_avg_gross_pct": 0.09,
+                "excess_vs_unconditional_pp": -0.02
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 434,
+                "hit_rate_pct": 54.84,
+                "avg_net_return_pct": -0.274,
+                "median_gross_return_pct": 0.121,
+                "unconditional_avg_gross_pct": 0.011,
+                "excess_vs_unconditional_pp": 0.016
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 186,
+                "hit_rate_pct": 59.14,
+                "avg_net_return_pct": -0.273,
+                "median_gross_return_pct": 0.418,
+                "unconditional_avg_gross_pct": 0.059,
+                "excess_vs_unconditional_pp": -0.032
+              },
+              {
+                "sample": "in_sample",
+                "events": 89,
+                "hit_rate_pct": 60.67,
+                "avg_net_return_pct": -0.326,
+                "median_gross_return_pct": 0.393,
+                "unconditional_avg_gross_pct": 0.09,
+                "excess_vs_unconditional_pp": -0.117
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 97,
+                "hit_rate_pct": 57.73,
+                "avg_net_return_pct": -0.225,
+                "median_gross_return_pct": 0.501,
+                "unconditional_avg_gross_pct": 0.011,
+                "excess_vs_unconditional_pp": 0.065
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 275,
+                "hit_rate_pct": 51.27,
+                "avg_net_return_pct": -0.423,
+                "median_gross_return_pct": 0.074,
+                "unconditional_avg_gross_pct": 0.059,
+                "excess_vs_unconditional_pp": -0.181
+              },
+              {
+                "sample": "in_sample",
+                "events": 144,
+                "hit_rate_pct": 53.47,
+                "avg_net_return_pct": -0.536,
+                "median_gross_return_pct": 0.124,
+                "unconditional_avg_gross_pct": 0.09,
+                "excess_vs_unconditional_pp": -0.326
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 131,
+                "hit_rate_pct": 48.85,
+                "avg_net_return_pct": -0.298,
+                "median_gross_return_pct": 0.0,
+                "unconditional_avg_gross_pct": 0.011,
+                "excess_vs_unconditional_pp": -0.009
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 65,
+                "hit_rate_pct": 47.69,
+                "avg_net_return_pct": -0.239,
+                "median_gross_return_pct": -0.05,
+                "unconditional_avg_gross_pct": 0.059,
+                "excess_vs_unconditional_pp": 0.003
+              },
+              {
+                "sample": "in_sample",
+                "events": 37,
+                "hit_rate_pct": 48.65,
+                "avg_net_return_pct": -0.19,
+                "median_gross_return_pct": -0.014,
+                "unconditional_avg_gross_pct": 0.09,
+                "excess_vs_unconditional_pp": 0.02
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 28,
+                "hit_rate_pct": 46.43,
+                "avg_net_return_pct": -0.303,
+                "median_gross_return_pct": -0.323,
+                "unconditional_avg_gross_pct": 0.011,
+                "excess_vs_unconditional_pp": -0.014
+              }
+            ]
+          }
+        },
+        "2": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 144,
+                "hit_rate_pct": 57.64,
+                "avg_net_return_pct": -0.139,
+                "median_gross_return_pct": 0.33,
+                "unconditional_avg_gross_pct": 0.173,
+                "excess_vs_unconditional_pp": -0.012
+              },
+              {
+                "sample": "in_sample",
+                "events": 73,
+                "hit_rate_pct": 64.38,
+                "avg_net_return_pct": 0.105,
+                "median_gross_return_pct": 0.537,
+                "unconditional_avg_gross_pct": 0.257,
+                "excess_vs_unconditional_pp": 0.149
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 71,
+                "hit_rate_pct": 50.7,
+                "avg_net_return_pct": -0.39,
+                "median_gross_return_pct": 0.008,
+                "unconditional_avg_gross_pct": 0.048,
+                "excess_vs_unconditional_pp": -0.138
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 165,
+                "hit_rate_pct": 53.33,
+                "avg_net_return_pct": -0.332,
+                "median_gross_return_pct": 0.288,
+                "unconditional_avg_gross_pct": 0.173,
+                "excess_vs_unconditional_pp": -0.205
+              },
+              {
+                "sample": "in_sample",
+                "events": 89,
+                "hit_rate_pct": 55.06,
+                "avg_net_return_pct": -0.499,
+                "median_gross_return_pct": 0.541,
+                "unconditional_avg_gross_pct": 0.257,
+                "excess_vs_unconditional_pp": -0.456
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 76,
+                "hit_rate_pct": 51.32,
+                "avg_net_return_pct": -0.136,
+                "median_gross_return_pct": 0.143,
+                "unconditional_avg_gross_pct": 0.048,
+                "excess_vs_unconditional_pp": 0.117
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 210,
+                "hit_rate_pct": 54.76,
+                "avg_net_return_pct": -0.26,
+                "median_gross_return_pct": 0.366,
+                "unconditional_avg_gross_pct": 0.173,
+                "excess_vs_unconditional_pp": -0.133
+              },
+              {
+                "sample": "in_sample",
+                "events": 130,
+                "hit_rate_pct": 55.38,
+                "avg_net_return_pct": -0.463,
+                "median_gross_return_pct": 0.413,
+                "unconditional_avg_gross_pct": 0.257,
+                "excess_vs_unconditional_pp": -0.42
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 80,
+                "hit_rate_pct": 53.75,
+                "avg_net_return_pct": 0.07,
+                "median_gross_return_pct": 0.35,
+                "unconditional_avg_gross_pct": 0.048,
+                "excess_vs_unconditional_pp": 0.322
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1121,
+                "hit_rate_pct": 56.29,
+                "avg_net_return_pct": -0.16,
+                "median_gross_return_pct": 0.369,
+                "unconditional_avg_gross_pct": 0.173,
+                "excess_vs_unconditional_pp": -0.034
+              },
+              {
+                "sample": "in_sample",
+                "events": 688,
+                "hit_rate_pct": 57.56,
+                "avg_net_return_pct": -0.134,
+                "median_gross_return_pct": 0.403,
+                "unconditional_avg_gross_pct": 0.257,
+                "excess_vs_unconditional_pp": -0.091
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 433,
+                "hit_rate_pct": 54.27,
+                "avg_net_return_pct": -0.202,
+                "median_gross_return_pct": 0.339,
+                "unconditional_avg_gross_pct": 0.048,
+                "excess_vs_unconditional_pp": 0.051
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 186,
+                "hit_rate_pct": 59.14,
+                "avg_net_return_pct": 0.066,
+                "median_gross_return_pct": 0.753,
+                "unconditional_avg_gross_pct": 0.173,
+                "excess_vs_unconditional_pp": 0.193
+              },
+              {
+                "sample": "in_sample",
+                "events": 89,
+                "hit_rate_pct": 55.06,
+                "avg_net_return_pct": -0.182,
+                "median_gross_return_pct": 0.31,
+                "unconditional_avg_gross_pct": 0.257,
+                "excess_vs_unconditional_pp": -0.139
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 97,
+                "hit_rate_pct": 62.89,
+                "avg_net_return_pct": 0.295,
+                "median_gross_return_pct": 1.121,
+                "unconditional_avg_gross_pct": 0.048,
+                "excess_vs_unconditional_pp": 0.547
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 275,
+                "hit_rate_pct": 54.91,
+                "avg_net_return_pct": -0.376,
+                "median_gross_return_pct": 0.31,
+                "unconditional_avg_gross_pct": 0.173,
+                "excess_vs_unconditional_pp": -0.249
+              },
+              {
+                "sample": "in_sample",
+                "events": 144,
+                "hit_rate_pct": 54.17,
+                "avg_net_return_pct": -0.687,
+                "median_gross_return_pct": 0.299,
+                "unconditional_avg_gross_pct": 0.257,
+                "excess_vs_unconditional_pp": -0.644
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 131,
+                "hit_rate_pct": 55.73,
+                "avg_net_return_pct": -0.034,
+                "median_gross_return_pct": 0.339,
+                "unconditional_avg_gross_pct": 0.048,
+                "excess_vs_unconditional_pp": 0.219
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 65,
+                "hit_rate_pct": 56.92,
+                "avg_net_return_pct": -0.248,
+                "median_gross_return_pct": 0.249,
+                "unconditional_avg_gross_pct": 0.173,
+                "excess_vs_unconditional_pp": -0.121
+              },
+              {
+                "sample": "in_sample",
+                "events": 37,
+                "hit_rate_pct": 64.86,
+                "avg_net_return_pct": 0.119,
+                "median_gross_return_pct": 0.453,
+                "unconditional_avg_gross_pct": 0.257,
+                "excess_vs_unconditional_pp": 0.163
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 28,
+                "hit_rate_pct": 46.43,
+                "avg_net_return_pct": -0.734,
+                "median_gross_return_pct": -0.262,
+                "unconditional_avg_gross_pct": 0.048,
+                "excess_vs_unconditional_pp": -0.482
+              }
+            ]
+          }
+        },
+        "3": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 144,
+                "hit_rate_pct": 56.94,
+                "avg_net_return_pct": -0.144,
+                "median_gross_return_pct": 0.531,
+                "unconditional_avg_gross_pct": 0.284,
+                "excess_vs_unconditional_pp": -0.128
+              },
+              {
+                "sample": "in_sample",
+                "events": 73,
+                "hit_rate_pct": 58.9,
+                "avg_net_return_pct": 0.316,
+                "median_gross_return_pct": 0.65,
+                "unconditional_avg_gross_pct": 0.417,
+                "excess_vs_unconditional_pp": 0.199
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 71,
+                "hit_rate_pct": 54.93,
+                "avg_net_return_pct": -0.616,
+                "median_gross_return_pct": 0.398,
+                "unconditional_avg_gross_pct": 0.085,
+                "excess_vs_unconditional_pp": -0.401
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 165,
+                "hit_rate_pct": 55.76,
+                "avg_net_return_pct": 0.139,
+                "median_gross_return_pct": 0.8,
+                "unconditional_avg_gross_pct": 0.284,
+                "excess_vs_unconditional_pp": 0.155
+              },
+              {
+                "sample": "in_sample",
+                "events": 89,
+                "hit_rate_pct": 60.67,
+                "avg_net_return_pct": 0.357,
+                "median_gross_return_pct": 1.467,
+                "unconditional_avg_gross_pct": 0.417,
+                "excess_vs_unconditional_pp": 0.241
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 76,
+                "hit_rate_pct": 50.0,
+                "avg_net_return_pct": -0.117,
+                "median_gross_return_pct": -0.036,
+                "unconditional_avg_gross_pct": 0.085,
+                "excess_vs_unconditional_pp": 0.098
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 210,
+                "hit_rate_pct": 58.57,
+                "avg_net_return_pct": 0.131,
+                "median_gross_return_pct": 1.065,
+                "unconditional_avg_gross_pct": 0.284,
+                "excess_vs_unconditional_pp": 0.147
+              },
+              {
+                "sample": "in_sample",
+                "events": 130,
+                "hit_rate_pct": 63.08,
+                "avg_net_return_pct": 0.133,
+                "median_gross_return_pct": 1.256,
+                "unconditional_avg_gross_pct": 0.417,
+                "excess_vs_unconditional_pp": 0.017
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 80,
+                "hit_rate_pct": 51.25,
+                "avg_net_return_pct": 0.129,
+                "median_gross_return_pct": 0.186,
+                "unconditional_avg_gross_pct": 0.085,
+                "excess_vs_unconditional_pp": 0.344
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1121,
+                "hit_rate_pct": 58.61,
+                "avg_net_return_pct": 0.07,
+                "median_gross_return_pct": 0.72,
+                "unconditional_avg_gross_pct": 0.284,
+                "excess_vs_unconditional_pp": 0.086
+              },
+              {
+                "sample": "in_sample",
+                "events": 688,
+                "hit_rate_pct": 59.45,
+                "avg_net_return_pct": 0.133,
+                "median_gross_return_pct": 0.719,
+                "unconditional_avg_gross_pct": 0.417,
+                "excess_vs_unconditional_pp": 0.016
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 433,
+                "hit_rate_pct": 57.27,
+                "avg_net_return_pct": -0.03,
+                "median_gross_return_pct": 0.72,
+                "unconditional_avg_gross_pct": 0.085,
+                "excess_vs_unconditional_pp": 0.185
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 186,
+                "hit_rate_pct": 62.37,
+                "avg_net_return_pct": 0.578,
+                "median_gross_return_pct": 1.11,
+                "unconditional_avg_gross_pct": 0.284,
+                "excess_vs_unconditional_pp": 0.594
+              },
+              {
+                "sample": "in_sample",
+                "events": 89,
+                "hit_rate_pct": 66.29,
+                "avg_net_return_pct": 0.504,
+                "median_gross_return_pct": 1.226,
+                "unconditional_avg_gross_pct": 0.417,
+                "excess_vs_unconditional_pp": 0.388
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 97,
+                "hit_rate_pct": 58.76,
+                "avg_net_return_pct": 0.646,
+                "median_gross_return_pct": 1.086,
+                "unconditional_avg_gross_pct": 0.085,
+                "excess_vs_unconditional_pp": 0.861
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 275,
+                "hit_rate_pct": 58.18,
+                "avg_net_return_pct": 0.083,
+                "median_gross_return_pct": 0.845,
+                "unconditional_avg_gross_pct": 0.284,
+                "excess_vs_unconditional_pp": 0.099
+              },
+              {
+                "sample": "in_sample",
+                "events": 144,
+                "hit_rate_pct": 62.5,
+                "avg_net_return_pct": 0.091,
+                "median_gross_return_pct": 1.157,
+                "unconditional_avg_gross_pct": 0.417,
+                "excess_vs_unconditional_pp": -0.026
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 131,
+                "hit_rate_pct": 53.44,
+                "avg_net_return_pct": 0.075,
+                "median_gross_return_pct": 0.398,
+                "unconditional_avg_gross_pct": 0.085,
+                "excess_vs_unconditional_pp": 0.29
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 65,
+                "hit_rate_pct": 64.62,
+                "avg_net_return_pct": 0.394,
+                "median_gross_return_pct": 0.757,
+                "unconditional_avg_gross_pct": 0.284,
+                "excess_vs_unconditional_pp": 0.41
+              },
+              {
+                "sample": "in_sample",
+                "events": 37,
+                "hit_rate_pct": 70.27,
+                "avg_net_return_pct": 1.099,
+                "median_gross_return_pct": 1.503,
+                "unconditional_avg_gross_pct": 0.417,
+                "excess_vs_unconditional_pp": 0.982
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 28,
+                "hit_rate_pct": 57.14,
+                "avg_net_return_pct": -0.536,
+                "median_gross_return_pct": 0.414,
+                "unconditional_avg_gross_pct": 0.085,
+                "excess_vs_unconditional_pp": -0.321
+              }
+            ]
+          }
+        },
+        "5": {
+          "Squeeze release": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 144,
+                "hit_rate_pct": 70.14,
+                "avg_net_return_pct": 0.449,
+                "median_gross_return_pct": 1.48,
+                "unconditional_avg_gross_pct": 0.51,
+                "excess_vs_unconditional_pp": 0.239
+              },
+              {
+                "sample": "in_sample",
+                "events": 73,
+                "hit_rate_pct": 73.97,
+                "avg_net_return_pct": 1.606,
+                "median_gross_return_pct": 2.042,
+                "unconditional_avg_gross_pct": 0.733,
+                "excess_vs_unconditional_pp": 1.173
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 71,
+                "hit_rate_pct": 66.2,
+                "avg_net_return_pct": -0.739,
+                "median_gross_return_pct": 1.201,
+                "unconditional_avg_gross_pct": 0.175,
+                "excess_vs_unconditional_pp": -0.614
+              }
+            ]
+          },
+          "RSI(2) rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 165,
+                "hit_rate_pct": 61.82,
+                "avg_net_return_pct": 0.913,
+                "median_gross_return_pct": 1.436,
+                "unconditional_avg_gross_pct": 0.51,
+                "excess_vs_unconditional_pp": 0.703
+              },
+              {
+                "sample": "in_sample",
+                "events": 89,
+                "hit_rate_pct": 65.17,
+                "avg_net_return_pct": 1.027,
+                "median_gross_return_pct": 1.666,
+                "unconditional_avg_gross_pct": 0.733,
+                "excess_vs_unconditional_pp": 0.594
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 76,
+                "hit_rate_pct": 57.89,
+                "avg_net_return_pct": 0.779,
+                "median_gross_return_pct": 1.188,
+                "unconditional_avg_gross_pct": 0.175,
+                "excess_vs_unconditional_pp": 0.905
+              }
+            ]
+          },
+          "Williams %R rebound": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 210,
+                "hit_rate_pct": 65.71,
+                "avg_net_return_pct": 1.137,
+                "median_gross_return_pct": 2.157,
+                "unconditional_avg_gross_pct": 0.51,
+                "excess_vs_unconditional_pp": 0.927
+              },
+              {
+                "sample": "in_sample",
+                "events": 130,
+                "hit_rate_pct": 68.46,
+                "avg_net_return_pct": 1.441,
+                "median_gross_return_pct": 2.313,
+                "unconditional_avg_gross_pct": 0.733,
+                "excess_vs_unconditional_pp": 1.007
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 80,
+                "hit_rate_pct": 61.25,
+                "avg_net_return_pct": 0.645,
+                "median_gross_return_pct": 1.892,
+                "unconditional_avg_gross_pct": 0.175,
+                "excess_vs_unconditional_pp": 0.77
+              }
+            ]
+          },
+          "CMF positive and rising": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 1119,
+                "hit_rate_pct": 60.14,
+                "avg_net_return_pct": 0.186,
+                "median_gross_return_pct": 1.04,
+                "unconditional_avg_gross_pct": 0.51,
+                "excess_vs_unconditional_pp": -0.024
+              },
+              {
+                "sample": "in_sample",
+                "events": 688,
+                "hit_rate_pct": 61.77,
+                "avg_net_return_pct": 0.298,
+                "median_gross_return_pct": 1.069,
+                "unconditional_avg_gross_pct": 0.733,
+                "excess_vs_unconditional_pp": -0.135
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 431,
+                "hit_rate_pct": 57.54,
+                "avg_net_return_pct": 0.007,
+                "median_gross_return_pct": 0.853,
+                "unconditional_avg_gross_pct": 0.175,
+                "excess_vs_unconditional_pp": 0.132
+              }
+            ]
+          },
+          "RSI bullish divergence": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 186,
+                "hit_rate_pct": 68.82,
+                "avg_net_return_pct": 1.7,
+                "median_gross_return_pct": 2.661,
+                "unconditional_avg_gross_pct": 0.51,
+                "excess_vs_unconditional_pp": 1.489
+              },
+              {
+                "sample": "in_sample",
+                "events": 89,
+                "hit_rate_pct": 73.03,
+                "avg_net_return_pct": 1.515,
+                "median_gross_return_pct": 2.42,
+                "unconditional_avg_gross_pct": 0.733,
+                "excess_vs_unconditional_pp": 1.082
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 97,
+                "hit_rate_pct": 64.95,
+                "avg_net_return_pct": 1.869,
+                "median_gross_return_pct": 2.971,
+                "unconditional_avg_gross_pct": 0.175,
+                "excess_vs_unconditional_pp": 1.994
+              }
+            ]
+          },
+          "Two-of-five composite": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 275,
+                "hit_rate_pct": 63.64,
+                "avg_net_return_pct": 0.77,
+                "median_gross_return_pct": 1.456,
+                "unconditional_avg_gross_pct": 0.51,
+                "excess_vs_unconditional_pp": 0.56
+              },
+              {
+                "sample": "in_sample",
+                "events": 144,
+                "hit_rate_pct": 67.36,
+                "avg_net_return_pct": 0.91,
+                "median_gross_return_pct": 1.64,
+                "unconditional_avg_gross_pct": 0.733,
+                "excess_vs_unconditional_pp": 0.477
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 131,
+                "hit_rate_pct": 59.54,
+                "avg_net_return_pct": 0.615,
+                "median_gross_return_pct": 1.408,
+                "unconditional_avg_gross_pct": 0.175,
+                "excess_vs_unconditional_pp": 0.741
+              }
+            ]
+          },
+          "Two-of-five + underlying trend": {
+            "samples": [
+              {
+                "sample": "all",
+                "events": 65,
+                "hit_rate_pct": 66.15,
+                "avg_net_return_pct": 0.74,
+                "median_gross_return_pct": 1.443,
+                "unconditional_avg_gross_pct": 0.51,
+                "excess_vs_unconditional_pp": 0.53
+              },
+              {
+                "sample": "in_sample",
+                "events": 37,
+                "hit_rate_pct": 64.86,
+                "avg_net_return_pct": 1.349,
+                "median_gross_return_pct": 1.147,
+                "unconditional_avg_gross_pct": 0.733,
+                "excess_vs_unconditional_pp": 0.915
+              },
+              {
+                "sample": "out_of_sample",
+                "events": 28,
+                "hit_rate_pct": 67.86,
+                "avg_net_return_pct": -0.064,
+                "median_gross_return_pct": 1.48,
+                "unconditional_avg_gross_pct": 0.175,
+                "excess_vs_unconditional_pp": 0.061
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "data_audit": [
+    {
+      "symbol": "QQQ3.MI",
+      "target_bars": 3149,
+      "proxy": "QQQ",
+      "proxy_bars": 6980,
+      "status": "OK",
+      "last_target_date": "2026-12-04",
+      "last_proxy_date": "2026-12-07"
+    },
+    {
+      "symbol": "3EML.MI",
+      "target_bars": 2723,
+      "proxy": "EEM",
+      "proxy_bars": 5951,
+      "status": "OK",
+      "last_target_date": "2026-12-04",
+      "last_proxy_date": "2026-12-07"
+    },
+    {
+      "symbol": "3EUL.MI",
+      "target_bars": 3258,
+      "proxy": "^STOXX50E",
+      "proxy_bars": 4937,
+      "status": "OK",
+      "last_target_date": "2026-12-04",
+      "last_proxy_date": "2026-12-07"
+    },
+    {
+      "symbol": "3USL.MI",
+      "target_bars": 3026,
+      "proxy": "SPY",
+      "proxy_bars": 8522,
+      "status": "OK",
+      "last_target_date": "2026-12-04",
+      "last_proxy_date": "2026-12-07"
+    }
+  ],
+  "cash_benchmark": {
+    "symbol": "XEON.MI",
+    "status": "OK",
+    "bars": 4807,
+    "last_date": "2026-12-04",
+    "buy_hold_return_pct": 13.99
+  }
+}
