@@ -39,7 +39,7 @@ footer{margin-top:28px;color:var(--muted);font-size:11px}
 <main>
 <div class="card" style="border-color:#1769aa;background:#f0f7ff;margin-bottom:12px"><b>⚡ Fast Rotation — 5 strumenti</b> — area sperimentale isolata per QQQ3, 3EML, 3EUL, 3USL e XEON. <a href="fast-rotation.html">Apri analisi e backtest →</a></div>
 <div class="card" style="border-color:#1769aa;background:#f0f7ff"><b>🧭 Sniper RRG Rotation Radar</b> — quadrante dinamico per leva 2×/3×, materie prime, short/inversi. <a href="rrg-sniper.html">Apri il radar rotazionale →</a></div>
-<section id="recommended">
+<section id="threeXScanner"><h2>Scanner ETP a leva 3 — graduatoria long / short</h2><p class="sub">Ranking indipendente dal PAPER generale. Momentum del prezzo dell'ETP negoziato; non è una previsione né un ordine.</p><div id="threeXStamp" class="signalmeta">Caricamento scanner 3x…</div><div class="signalgrid"><div class="signalcard"><h3>Long 3x</h3><div class="signaltable"><table id="threeXLong"><thead><tr><th>#</th><th>Ticker</th><th>Stato</th><th>ROC 5/10/20</th><th>Score</th><th>Close</th><th>Stop 2 ATR</th></tr></thead><tbody></tbody></table></div></div><div class="signalcard"><h3>Short / inversi 3x</h3><div class="signaltable"><table id="threeXShort"><thead><tr><th>#</th><th>Ticker</th><th>Stato</th><th>ROC 5/10/20</th><th>Score</th><th>Close</th><th>Stop 2 ATR</th></tr></thead><tbody></tbody></table></div></div></div></section><section id="recommended">
 <div class="detailhead"><div><h2 style="margin:4px 0">Operazioni consigliate / segnali attuali</h2><div class="sub">Segnali calcolati sull’ultima seduta completa. Ingresso non prima della prossima apertura.</div></div><span class="signalstatus">PAPER ONLY · NO ORDINI</span></div>
 <div class="signalmeta" id="signalsStamp">Caricamento segnali…</div>
 <div class="signalgrid">
@@ -170,6 +170,20 @@ async function load(){try{var r=await fetch("reports/backtest_summary.json?ts="+
   }
 })();
 
+
+
+// Separate 3x scanner: rank traded ETPs using completed daily bars.
+(async function(){
+ function e(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+ function f(v){return v==null?"—":Number(v).toFixed(2)}
+ try{
+  var r=await fetch("data/three_x_signals.json?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status);
+  var p=await r.json();
+  function draw(id,items){document.querySelector("#"+id+" tbody").innerHTML=items&&items.length?items.map(function(x){return "<tr><td>"+e(x.rank)+"</td><td><b>"+e(x.symbol)+"</b><br><span class='sub'>"+e(x.name)+"</span></td><td>"+e(x.status)+"</td><td>"+f(x.roc5_pct)+" / "+f(x.roc10_pct)+" / "+f(x.roc20_pct)+"%</td><td>"+f(x.score)+"</td><td>"+f(x.close)+"</td><td>"+f(x.initial_stop_2atr)+"</td></tr>"}).join(""):'<tr><td colspan="7">Nessun dato sufficiente</td></tr>'}
+  draw("threeXLong",p.groups.LONG_ETP.top10);draw("threeXShort",p.groups.SHORT_ETP.top10);
+  document.getElementById("threeXStamp").textContent="3x analizzati: "+p.universe_3x+" · Long: "+p.long_etp+" · Short: "+p.short_etp+" · Data: "+p.observed_market_date+" · "+p.data_freshness+" · "+p.method;
+ }catch(err){document.getElementById("threeXStamp").textContent="Scanner 3x non disponibile: "+err.message}
+})();
 
 // PAPER portfolio: original entry price versus latest completed daily close.
 (async function(){
