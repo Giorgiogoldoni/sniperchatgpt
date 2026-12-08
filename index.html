@@ -48,6 +48,12 @@ footer{margin-top:28px;color:var(--muted);font-size:11px}
 </div>
 <p class="sub">Sono candidati generati dai dati giornalieri Yahoo Finance adjusted, non ordini né raccomandazioni personalizzate. Il prezzo della prossima apertura non è noto in anticipo: stop e dimensionamento vanno calcolati sul prezzo effettivo di esecuzione. Nessun segnale significa nessuna operazione da proporre.</p>
 </section>
+<section id="paperPositions">
+<h2>Posizioni PAPER aperte — prezzi di acquisto e ultima rilevazione</h2>
+<p class="sub">Portafoglio simulato del motore Donchian 20 + Walking. Nessun ordine reale. L'ultima quotazione è mostrata solo se presente nei dati dell'ultima scansione completata.</p>
+<div class="signalmeta" id="paperPositionsStamp">Caricamento posizioni PAPER…</div>
+<div class="signaltable"><table id="paperPositionsTable"><thead><tr><th>Strumento</th><th>Categoria</th><th>Data acquisto</th><th>Prezzo acquisto €</th><th>Ultimo prezzo €</th><th>Data prezzo</th><th>Rendimento %</th><th>Stop €</th><th>Sedute</th></tr></thead><tbody></tbody></table></div>
+</section>
 <section id="usaRadar">
 <h2>USA Radar — conferma del sottostante</h2>
 <p class="sub">Riferimento USA dopo la chiusura · informativo e indipendente da TF/MR · proxy esplicitamente segnalati.</p>
@@ -161,6 +167,26 @@ async function load(){try{var r=await fetch("reports/backtest_summary.json?ts="+
       " · verifica reports/current_signals.json";
     document.querySelector("#tfSignals tbody").innerHTML='<tr><td colspan="6" class="signalempty">Errore caricamento dati segnali.</td></tr>';
     document.querySelector("#mrSignals tbody").innerHTML='<tr><td colspan="6" class="signalempty">Errore caricamento dati segnali.</td></tr>';
+  }
+})();
+
+
+// PAPER portfolio: original entry price versus latest completed daily close.
+(async function(){
+  var stamp=document.getElementById("paperPositionsStamp"), body=document.querySelector("#paperPositionsTable tbody");
+  try{
+    var response=await fetch("data/paper_summary.json?ts="+Date.now(),{cache:"no-store"});
+    if(!response.ok) throw Error("HTTP "+response.status);
+    var payload=await response.json(), positions=payload.open_positions||{}, dates=payload.last_processed_by_symbol||{};
+    var rows=Object.keys(positions).map(function(symbol){
+      var p=positions[symbol]||{}, last=p.latest_close, ret=p.unrealized_return_pct;
+      return "<tr><td><b>"+esc(symbol)+"</b><br><span class='sub'>"+esc(p.name||"")+"</span></td><td>"+esc(p.category||"—")+"</td><td>"+esc(p.entry_date||"—")+"</td><td>"+f(p.entry_price,4)+"</td><td>"+(last===undefined||last===null?"—":f(last,4))+"</td><td>"+esc(p.latest_price_date||dates[symbol]||"—")+"</td><td class='"+(ret===undefined||ret===null?"warn":ret>=0?"good":"bad")+"'>"+(ret===undefined||ret===null?"—":f(ret,2)+"%")+"</td><td>"+f(p.stop_price,4)+"</td><td>"+esc(p.holding_sessions===undefined?"—":p.holding_sessions)+"</td></tr>";
+    }).join("");
+    body.innerHTML=rows||'<tr><td colspan="9" class="signalempty">Nessuna posizione PAPER aperta.</td></tr>';
+    stamp.textContent="Aggiornamento stato: "+(payload.updated_at_utc||"—")+" · "+Object.keys(positions).length+" posizioni · PAPER ONLY · quotazioni aggiornate dal prossimo scan riuscito";
+  }catch(error){
+    body.innerHTML='<tr><td colspan="9" class="signalempty">Posizioni PAPER non disponibili: '+esc(error.message)+'</td></tr>';
+    stamp.textContent="Impossibile leggere lo stato PAPER.";
   }
 })();
 
