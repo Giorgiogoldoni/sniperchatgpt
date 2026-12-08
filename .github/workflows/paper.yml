@@ -6,10 +6,12 @@ on:
     paths:
       - 'strategy.py'
       - 'paper_engine.py'
+      - 'three_x_scanner.py'
       - 'run.py'
       - 'tests/**'
       - 'config.json'
       - 'data/paper_state.json'
+      - 'data/instrument_universe.json'
       - 'requirements.txt'
       - '.github/workflows/paper.yml'
   workflow_dispatch:
