@@ -11,6 +11,7 @@ on:
       - 'tests/test_fast_rotation_predictive.py'
       - 'fast-rotation.html'
       - 'fast-rotation-predictive.html'
+      - 'fast-rotation-heikin-ashi.html'
       - '.github/workflows/fast-rotation.yml'
   workflow_dispatch:
   schedule:
