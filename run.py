@@ -45,6 +45,8 @@ def main():
     }]
     batch_size=20
     results=[]
+    from three_x_scanner import score_instrument, build_report
+    three_x_records=[]
     print(f"SNIPERCHATGPT PAPER ONLY | selected={len(selected)} | batches={(len(selected)+batch_size-1)//batch_size}")
     for start in range(0,len(selected),batch_size):
         batch=selected[start:start+batch_size]
@@ -71,6 +73,9 @@ def main():
                 result=process_frame(state,symbol,inst,frame,config)
                 result["category"]=inst.get("classification")
                 results.append(result)
+                if int(inst.get("leverage") or 0)==3:
+                    mark=score_instrument(frame,inst)
+                    if mark: three_x_records.append(mark)
             except Exception as exc:
                 results.append({"symbol":symbol,"category":inst.get("classification"),"status":"ERROR","reason":str(exc)[:240]})
     save_state(state)
@@ -112,6 +117,8 @@ def main():
         "skipped_or_errors":[x for x in results if x["status"]!="OK"]
     }
     (ROOT/"data"/"last_scan_report.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
-    print(json.dumps({"scan_report":report,"paper_summary":summary},ensure_ascii=False,indent=2))
+    three_x=build_report(three_x_records,summary["updated_at_utc"],str(expected),observed)
+    (ROOT/"data"/"three_x_signals.json").write_text(json.dumps(three_x,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    print(json.dumps({"scan_report":report,"three_x_report":three_x,"paper_summary":summary},ensure_ascii=False,indent=2))
 
 if __name__=="__main__": main()
