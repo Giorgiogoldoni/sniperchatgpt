@@ -85,6 +85,8 @@ def metric(signal: pd.Series, frame: pd.DataFrame, horizon: int, split: int) -> 
     if len(ev)==0 or len(base)==0:
         return {"events":len(ev),"net_avg_pct":None,"hit_rate_pct":None,"false_rate_pct":None,"excess_pp":None}
     cost=COST_BPS/10000
+    delayed_fwd = frame.Close.shift(-(horizon+1)) / frame.Open.shift(-2) - 1
+    delayed_avg = float(delayed_fwd.iloc[positions].mean()) if len(positions) and len(frame)>horizon+2 else None
     return {"events":len(ev),
             "net_avg_pct":round(float((ev.mean()-cost)*100),3),
             "median_net_pct":round(float((np.median(ev)-cost)*100),3),
@@ -92,7 +94,7 @@ def metric(signal: pd.Series, frame: pd.DataFrame, horizon: int, split: int) -> 
             "false_rate_pct":round(float(((ev-cost)<=0).mean()*100),2),
             "baseline_net_pct":round(float((base.mean()-cost)*100),3),
             "excess_pp":round(float((ev.mean()-base.mean())*100),3),
-            "delay_net_avg_pct":round(float((((frame.Close.shift(-(horizon+1))/frame.Open.shift(-2)-1).iloc[positions].mean()-cost)*100),3) if len(positions) and len(frame)>horizon+2 else None}
+            "delay_net_avg_pct":round((delayed_avg-cost)*100,3) if delayed_avg is not None else None}
 
 def evaluate(frame: pd.DataFrame) -> dict:
     d=heikin_ashi_t3(frame).dropna(subset=["T3"]).copy()
