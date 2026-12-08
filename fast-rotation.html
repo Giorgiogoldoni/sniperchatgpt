@@ -22,7 +22,7 @@ footer{font-size:11px;color:var(--muted);margin-top:22px}
 <header><div class="top"><div><h1>FAST ROTATION — 5 STRUMENTI</h1><div class="muted">Motore sperimentale indipendente · nessuna modifica alle strategie Sniper preesistenti</div></div><a href="fast-rotation-predictive.html">Ricerca indicatori anticipatori →</a> <a href="index.html">← Torna alla dashboard Sniper</a></div>
 <span class="pill">PAPER ONLY</span><span class="pill">SOLO QQQ3 · 3EML · 3EUL · 3USL · XEON</span><span class="pill">NO ORDINI REALI</span></header>
 <main>
-<div class="notice"><b>Stato della validazione:</b> i test automatici del motore sono superati, ma i risultati non sono ancora utilizzabili come strategia. Il backtest 4h mostra performance negative e drawdown elevati; il timeframe giornaliero non ha restituito dati. 3EUL ha inoltre dati 4h non aggiornati. Non usare questi segnali per operare.</div>
+<div class="notice"><b>Stato della validazione:</b> il caricamento giornaliero è stato corretto e ora i dati sono disponibili per tutti e 5 gli strumenti. Il backtest 4h resta debole e 3EUL.MI ha ancora una serie 4h ferma all’8 maggio 2026. La ricerca anticipatrice giornaliera è separata nella <a href="fast-rotation-predictive.html">pagina dedicata</a>. Nessun segnale è abilitato per operare.</div>
 <div class="grid" id="summary"><div class="card">Caricamento report…</div></div>
 <h2>Segnali e indicatori — timeframe 4 ore</h2><p class="muted" id="stamp">Lettura report…</p>
 <div class="tablewrap"><table><thead><tr><th>Strumento</th><th>Ultima barra</th><th>Close</th><th>CMO 5</th><th>MACD hist</th><th>Williams %R 5</th><th>QQE trend</th><th>Score</th><th>Segnale</th></tr></thead><tbody id="signals"><tr><td colspan="9">Caricamento…</td></tr></tbody></table></div>
@@ -48,7 +48,7 @@ async function load(){
  document.getElementById('summary').innerHTML=
   '<div class="card"><div class="k">Universo</div><div class="v">5</div><div class="muted">4 ETP a leva + XEON</div></div>'+
   '<div class="card"><div class="k">Dati 4 ore</div><div class="v">'+usable+'/4</div><div class="muted">strumenti a leva con dati</div></div>'+
-  '<div class="card"><div class="k">Dati giornalieri</div><div class="v bad">'+Object.keys(daily).length+'/5</div><div class="muted">nessuno strumento disponibile</div></div>'+
+  '<div class="card"><div class="k">Dati giornalieri</div><div class="v '+(Object.keys(daily).length===5?'good':'bad')+'">'+Object.keys(daily).length+'/5</div><div class="muted">barre giornaliere disponibili</div></div>'+
   '<div class="card"><div class="k">Segnali combinati</div><div class="v">'+Object.values(h4).filter(x=>x.current_combo_signal).length+'</div><div class="muted">candidati attivi nel report</div></div>';
  document.getElementById('stamp').textContent='Generato (UTC): '+(r.generated_utc||'—')+' · ultimo dato disponibile per singolo strumento indicato nella tabella.';
  document.getElementById('signals').innerHTML=Object.entries(r.universe||{}).map(([sym,u])=>{
