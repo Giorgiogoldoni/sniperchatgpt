@@ -1,1 +1,5 @@
-
+symbol,name,category,signal_date,entry_date,entry_price,exit_date,exit_price,holding_sessions,exit_reason,gross_return_pct,net_return_pct_by_cost_bps
+3LTS.MI,GraniteShares 3x Tesla,LEVA_LONG,2026-12-03,2026-12-04,1.47640002,2026-12-07,1.18295932,2,ATR14_X2_STOP,-19.8754,"{'20': -20.0754, '30': -20.1754, '50': -20.3754}"
+3TSL.MI,Leverage Shares 3x Tesla Etp,LEVA_LONG,2026-12-03,2026-12-04,6.86100006,2026-12-07,5.40410425,2,ATR14_X2_STOP,-21.2345,"{'20': -21.4345, '30': -21.5345, '50': -21.7345}"
+AIGS.MI,WisdomTree Softs,MATERIE_PRIME_1X,2026-12-03,2026-12-04,6.59800005,2026-12-08,6.45499992,3,ATR14_X2_STOP,-2.1673,"{'20': -2.3673, '30': -2.4673, '50': -2.6673}"
+SOYB.MI,WisdomTree Soybeans,MATERIE_PRIME_1X,2026-11-30,2026-12-01,27.33499908,2026-12-08,27.53499985,5,WALKING_FALSE_2_CLOSES,0.7317,"{'20': 0.5317, '30': 0.4317, '50': 0.2317}"
