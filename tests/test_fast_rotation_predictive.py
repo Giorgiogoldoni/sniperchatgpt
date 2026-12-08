@@ -1,7 +1,7 @@
 import unittest
 import numpy as np
 import pandas as pd
-from fast_rotation_predictive import build_features, _event_stats
+from fast_rotation_predictive import build_features, _event_stats, _non_overlapping_positions, _robust_metric
 
 class PredictiveResearchTests(unittest.TestCase):
     def setUp(self):
@@ -24,6 +24,20 @@ class PredictiveResearchTests(unittest.TestCase):
         full = build_features(self.frame)
         cut = build_features(self.frame.iloc[:250])
         pd.testing.assert_series_equal(full.iloc[:250]["PREDICTOR_SCORE"], cut["PREDICTOR_SCORE"])
+
+    def test_non_overlapping_events_respect_holding_horizon(self):
+        signal = pd.Series([True, True, True, False, True, True, False, True, False, False])
+        forward = pd.Series(np.full(10, 0.01))
+        positions = _non_overlapping_positions(signal, forward, 0, 3)
+        self.assertEqual(positions, [0, 3, 6])
+
+    def test_cost_sensitivity_and_false_signal_rate(self):
+        result = _robust_metric(np.array([0.004, -0.001, 0.002]), np.array([0.001, 0.002]), 30)
+        self.assertEqual(result["events"], 3)
+        self.assertEqual(result["cost_bps"], 30)
+        self.assertEqual(result["hit_rate_pct"], 66.67)
+        self.assertEqual(result["false_signal_rate_pct"], 33.33)
+        self.assertAlmostEqual(result["excess_net_pp"], 0.033, places=3)
 
     def test_event_study_reports_oos(self):
         signal = pd.Series([False]*30 + [True]*10 + [False]*60)
