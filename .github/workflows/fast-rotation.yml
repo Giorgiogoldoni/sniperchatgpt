@@ -7,10 +7,12 @@ on:
       - 'fast_rotation_predictive.py'
       - 'fast_rotation_heikin_ashi.py'
       - 'ha_t3_cross_market.py'
+      - 'ha_t3_early_reversal.py'
       - 'tests/test_fast_rotation_heikin_ashi.py'
       - 'tests/test_fast_rotation.py'
       - 'tests/test_fast_rotation_predictive.py'
       - 'tests/test_ha_t3_cross_market.py'
+      - 'tests/test_ha_t3_early_reversal.py'
       - 'fast-rotation.html'
       - 'fast-rotation-predictive.html'
       - 'fast-rotation-heikin-ashi.html'
@@ -49,11 +51,15 @@ jobs:
         run: python fast_rotation_heikin_ashi.py
       - name: Run HA + T3 cross-market study
         run: python ha_t3_cross_market.py
+      - name: Early reversal filter unit tests
+        run: python -m unittest discover -s tests -p 'test_ha_t3_early_reversal.py' -v
+      - name: Run HA + T3 early reversal filter study
+        run: python ha_t3_early_reversal.py
       - name: Commit research reports
         run: |
           git config user.name "sniperchatgpt-bot"
           git config user.email "sniperchatgpt-bot@users.noreply.github.com"
-          git add reports/fast_rotation_backtest.json reports/fast_rotation_signals.csv reports/fast_rotation_data_audit.csv reports/fast_rotation_predictive.json reports/fast_rotation_predictive_audit.csv reports/fast_rotation_heikin_ashi.json reports/ha_t3_cross_market.json
+          git add reports/fast_rotation_backtest.json reports/fast_rotation_signals.csv reports/fast_rotation_data_audit.csv reports/fast_rotation_predictive.json reports/fast_rotation_predictive_audit.csv reports/fast_rotation_heikin_ashi.json reports/ha_t3_cross_market.json reports/ha_t3_early_reversal.json
           git diff --cached --quiet || git commit -m "research: refresh fast rotation and HA T3 cross-market study"
           git pull --rebase origin main
           git push
