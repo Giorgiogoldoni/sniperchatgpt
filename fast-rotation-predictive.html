@@ -19,6 +19,7 @@ table{border-collapse:collapse;width:100%;min-width:780px}th,td{text-align:left;
 <div class="grid" id="summary"><div class="card">Caricamento report…</div></div>
 <h2>Audit dei dati e dei sottostanti</h2><div class="tablewrap"><table><thead><tr><th>ETP</th><th>Proxy sottostante</th><th>Barre ETP</th><th>Barre proxy</th><th>Ultima data ETP</th><th>Stato</th></tr></thead><tbody id="audit"></tbody></table></div>
 <h2>Ultimi segnali osservati</h2><div class="tablewrap"><table><thead><tr><th>ETP</th><th>Close</th><th>Score 0–5</th><th>Proxy ROC 5g</th><th>Proxy ROC 20g</th><th>Segnali attivi</th></tr></thead><tbody id="latest"></tbody></table></div>
+<h2>Robustezza OOS — eventi non sovrapposti</h2><p class="muted">Solo segnali OOS selezionati senza sovrapposizione delle finestre di mantenimento. Costi 20/30/50 bps; falso segnale = rendimento netto non positivo. Ritardo = ingresso un giorno dopo rispetto al caso base. Regimi definiti dal ROC20 del sottostante: rialzista oltre +2%, ribassista sotto −2%, laterale tra −2% e +2%.</p><div id="robust"></div>
 <h2>Capacità predittiva — campione fuori campione</h2><p class="muted">Valori netti medi dopo 30 bps; excess = differenza rispetto al rendimento medio incondizionato dello stesso ETP e periodo. Le righe con pochi eventi non sono affidabili.</p>
 <div id="results"></div>
 <footer>Indicatori: rilascio squeeze Bollinger/Keltner, rimbalzo RSI(2), rimbalzo Williams %R(5), CMF(20) positivo e crescente, divergenza rialzista RSI. Il composito richiede almeno 2 condizioni su 5. Proxy: QQQ per Nasdaq-100, EEM per MSCI Emerging Markets, indice ^STOXX50E per EURO STOXX 50, SPY per S&P 500. Il proxy è un filtro di contesto, non viene usato come prezzo negoziato. Ricerca non validata; nessun PAPER o ordine reale viene attivato.</footer>
@@ -55,6 +56,23 @@ async function load(){
   const rr=rows.filter(x=>x.sym===sym);
   return '<section class="card instrument"><b>'+names[sym]+'</b><div class="tablewrap"><table><thead><tr><th>Orizzonte</th><th>Segnale</th><th>Eventi OOS</th><th>Win rate</th><th>Media netta</th><th>Excess vs base</th></tr></thead><tbody>'+
   rr.map(x=>'<tr><td>'+x.hor+' sed.</td><td>'+x.name+'</td><td>'+x.oos.events+'</td><td>'+pct(x.oos.hit_rate_pct)+'</td><td class="'+(x.oos.avg_net_return_pct>0?"good":"bad")+'">'+pct(x.oos.avg_net_return_pct)+'</td><td class="'+(x.oos.excess_vs_unconditional_pp>0?"good":"bad")+'">'+pct(x.oos.excess_vs_unconditional_pp)+'</td></tr>').join("")+
+  '</tbody></table></div></section>';
+ }).join("");
+ const robustRows=[];
+ for(const [sym,x] of Object.entries(r.universe||{})){
+  if(x.status!=="OK")continue;
+  const h5=x.robust_checks?.["5"]||{};
+  for(const [name,z] of Object.entries(h5)){
+   const c=z.cost_sensitivity?.["30"]||{};
+   const delayed=z.one_session_delay||{};
+   const regimes=z.regimes_30bps||{};
+   robustRows.push({sym,name,n:z.non_overlapping_events,net:c.avg_net_return_pct,excess:c.excess_net_pp,falseRate:c.false_signal_rate_pct,delay:delayed.avg_net_return_pct,riskOn:regimes.risk_on?.excess_net_pp,sideways:regimes.sideways?.excess_net_pp,riskOff:regimes.risk_off?.excess_net_pp});
+  }
+ }
+ document.getElementById("robust").innerHTML=Object.keys(names).map(sym=>{
+  const rr=robustRows.filter(x=>x.sym===sym);
+  return '<section class="card instrument"><b>'+names[sym]+' — orizzonte 5 sedute</b><div class="tablewrap"><table><thead><tr><th>Segnale</th><th>Eventi indip.</th><th>Netto 30 bps</th><th>Excess</th><th>Falsi segnali</th><th>Netto con ritardo</th><th>Excess rialzista</th><th>Excess laterale</th><th>Excess ribassista</th></tr></thead><tbody>'+
+  rr.map(x=>'<tr><td>'+x.name+'</td><td>'+x.n+'</td><td class="'+(x.net>0?'good':'bad')+'">'+pct(x.net)+'</td><td class="'+(x.excess>0?'good':'bad')+'">'+pct(x.excess)+'</td><td>'+pct(x.falseRate)+'</td><td>'+pct(x.delay)+'</td><td>'+pct(x.riskOn)+'</td><td>'+pct(x.sideways)+'</td><td>'+pct(x.riskOff)+'</td></tr>').join("")+
   '</tbody></table></div></section>';
  }).join("");
 }
