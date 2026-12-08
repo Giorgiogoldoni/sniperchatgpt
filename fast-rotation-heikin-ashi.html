@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fast Rotation — Heikin Ashi Daily vs 5h</title>
+<style>
+:root{color-scheme:light;--bg:#f4f6f9;--panel:#fff;--line:#d7dee8;--muted:#657386;--txt:#182230;--blue:#1769aa;--green:#13865c;--red:#c43e50}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:16px max(14px,calc((100% - 1050px)/2))}main{max-width:1050px;margin:auto;padding:16px 14px 40px}
+h1{font-size:21px;margin:0}h2{font-size:17px;margin:22px 0 8px}.muted{color:var(--muted);font-size:12px}a{color:var(--blue)}
+.card,.notice{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}.notice{background:#fff8e8;border-color:#e6c77e}
+.tablewrap{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:9px}table{border-collapse:collapse;width:100%;min-width:720px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);font-size:12px;white-space:nowrap}th{background:#edf1f6}
+.good{color:var(--green)}.bad{color:var(--red)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+</style></head><body>
+<header><h1>FAST ROTATION — HEIKIN ASHI: GIORNALIERO vs 5 ORE</h1><div class="muted">Test separato di ricerca · QQQ3, 3EML, 3EUL, 3USL · nessun ordine</div><p><a href="fast-rotation-predictive.html">← Torna alla ricerca anticipatori</a></p></header>
+<main>
+<div class="notice"><b>Metodo.</b> Il confronto usa il periodo comune disponibile (circa ultimi 2 anni). Il 5h è ricostruito aggregando cinque barre orarie consecutive all'interno di ciascuna seduta; l'ultima barra di sessione può essere parziale. Il segnale è noto solo alla chiusura della barra e l'ingresso simulato è all'apertura della barra successiva. Split cronologico 60/40; eventi OOS non sovrapposti; costo round-trip 30 bps. I risultati a 5 barre non equivalgono a 5 sedute.</div>
+<div id="summary" class="grid"><div class="card">Caricamento…</div></div>
+<div id="results"></div>
+<h2>Segnali testati</h2>
+<div class="card"><b>Heikin Ashi color flip</b><p class="muted">Prima candela verde dopo una candela non verde.</p><b>Heikin Ashi + T3</b><p class="muted">Chiusura Heikin Ashi che attraversa verso l'alto la T3 (periodo 8, fattore volume 0,7), con candela verde.</p></div>
+<p class="muted">Il test misura la capacità di anticipare rendimenti successivi, non la sola qualità visiva del grafico. Non è una strategia validata: la finestra intraday è più corta, può avere limiti di copertura e non è direttamente confrontabile con l'intera storia giornaliera.</p>
+</main>
+<script>
+const names={"QQQ3.MI":"QQQ3","3EML.MI":"3EML","3EUL.MI":"3EUL","3USL.MI":"3USL"};
+const pct=x=>x==null?"—":Number(x).toFixed(2)+"%";
+async function load(){
+ const r=await fetch("reports/fast_rotation_heikin_ashi.json").then(x=>{if(!x.ok)throw Error("Report non ancora generato");return x.json()});
+ document.getElementById("summary").innerHTML='<div class="card"><b>Aggiornamento UTC</b><div>'+r.generated_utc.slice(0,16).replace("T"," ")+'</div></div><div class="card"><b>Costo simulato</b><div>30 bps round-trip</div></div><div class="card"><b>Periodo</b><div>Comune, ultimi 730 giorni disponibili</div></div>';
+ document.getElementById("results").innerHTML=Object.entries(r.universe||{}).map(([sym,x])=>{
+  let rows="";
+  for(const tf of ["daily","five_hour"]){
+   const z=x[tf]||{};
+   for(const [sig,hs] of Object.entries(z.results||{})){
+    for(const [h,m] of Object.entries(hs||{})){
+     rows+='<tr><td>'+ (tf==="daily"?"Giornaliero":"5 ore")+'</td><td>'+sig+'</td><td>'+h+'</td><td>'+m.events+'</td><td>'+pct(m.net_avg_pct)+'</td><td>'+pct(m.excess_pp)+'</td><td>'+pct(m.hit_rate_pct)+'</td><td>'+pct(m.false_rate_pct)+'</td><td>'+pct(m.delay_net_avg_pct)+'</td></tr>';
+    }
+   }
+  }
+  return '<section class="card"><h2>'+names[sym]+'</h2><div class="muted">Daily: '+(x.daily?.bars??"—")+' barre · 5h: '+(x.five_hour?.bars??"—")+' barre · ultima 5h: '+(x.five_hour?.last_bar??"—")+'</div><div class="tablewrap"><table><thead><tr><th>Timeframe</th><th>Segnale</th><th>Orizzonte barre</th><th>Eventi OOS</th><th>Netto medio</th><th>Excess vs base</th><th>Hit rate</th><th>Falsi segnali</th><th>Netto con 1 barra di ritardo</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
+ }).join("");
+}
+load().catch(e=>document.getElementById("summary").innerHTML='<div class="card bad">'+e.message+'</div>');
+</script></body></html>
