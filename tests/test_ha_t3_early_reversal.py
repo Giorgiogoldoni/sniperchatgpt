@@ -31,5 +31,7 @@ class EarlyReversalTests(unittest.TestCase):
         result=evaluate(self.frame)
         self.assertIn("regimes",result["variants"])
         self.assertEqual(set(result["variants"]["regimes"]),{"bull","bear","sideways"})
+        self.assertIn("walk_forward",result["variants"])
+        self.assertTrue(result["variants"]["walk_forward"])
 
 if __name__=="__main__":unittest.main()
