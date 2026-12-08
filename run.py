@@ -88,8 +88,22 @@ def main():
             "pending_entries":sum(1 for symbol in state["pending_entries"] if next((z.get("classification") for z in selected if (z.get("yahoo") or z.get("id"))==symbol),None)==category),
             "open_positions":sum(1 for symbol in state["positions"] if next((z.get("classification") for z in selected if (z.get("yahoo") or z.get("id"))==symbol),None)==category)
         }
+    # Conservative freshness check: compare the newest downloaded completed
+    # candle with the previous weekday (or today after the European close).
+    now_rome=datetime.now(ZoneInfo("Europe/Rome"))
+    expected=now_rome.date()
+    if now_rome.hour<18:
+        from datetime import timedelta
+        expected-=timedelta(days=1)
+    while expected.weekday()>=5:
+        expected-=timedelta(days=1)
+    observed=max((x.get("latest_date") for x in results if x.get("status")=="OK" and x.get("latest_date")),default=None)
+    freshness="OK" if observed and observed>=str(expected) else "STALE_OR_HOLIDAY"
     report={
         "paper_only":True,"run_at_utc":summary["updated_at_utc"],
+        "expected_last_market_date":str(expected),
+        "observed_last_market_date":observed,
+        "market_data_freshness":freshness,
         "universe_total":len(selected),"status_counts":status_counts,
         "by_category":category_report,
         "signals_pending":list(state["pending_entries"].keys()),
