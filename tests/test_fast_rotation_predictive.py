@@ -35,8 +35,8 @@ class PredictiveResearchTests(unittest.TestCase):
         result = _robust_metric(np.array([0.004, -0.001, 0.002]), np.array([0.001, 0.002]), 30)
         self.assertEqual(result["events"], 3)
         self.assertEqual(result["cost_bps"], 30)
-        self.assertEqual(result["hit_rate_pct"], 66.67)
-        self.assertEqual(result["false_signal_rate_pct"], 33.33)
+        self.assertEqual(result["hit_rate_pct"], 33.33)
+        self.assertEqual(result["false_signal_rate_pct"], 66.67)
         self.assertAlmostEqual(result["excess_net_pp"], 0.017, places=3)
 
     def test_event_study_reports_oos(self):
