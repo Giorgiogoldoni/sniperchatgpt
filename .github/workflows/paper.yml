@@ -33,6 +33,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Gate scheduled run to 12:00 Europe/Rome
         id: rome_noon
         if: ${{ github.event_name == 'schedule' }}
@@ -92,7 +94,11 @@ jobs:
           # Rebase the PAPER commit onto the newest main before pushing.
           for attempt in 1 2 3; do
             git fetch origin main
-            git rebase origin/main
+            if ! git rebase origin/main; then
+              echo "Rebase conflict on attempt $attempt."
+              git rebase --abort || true
+              exit 1
+            fi
             if git push origin HEAD:main; then
               exit 0
             fi
