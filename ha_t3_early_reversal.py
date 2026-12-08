@@ -93,6 +93,20 @@ def evaluate(frame):
                             ("early_near_t3",raw&(d.DIST_ATR>=BANDS["early_near_t3"]["low"])&(d.DIST_ATR<=BANDS["early_near_t3"]["high"])),
                             ("near_t3",raw&(d.DIST_ATR>=BANDS["near_t3"]["low"])&(d.DIST_ATR<=BANDS["near_t3"]["high"]))):
             result["regimes"][regime][variant]={str(h):{str(c):summarize(sig,d,h,c,allowed=mask) for c in COSTS} for h in HORIZONS}
+    # Fixed six-month OOS blocks: stability check, not parameter optimization.
+    result["walk_forward"]={}
+    wf_start=d.index[split]
+    period_start=pd.Timestamp(year=wf_start.year,month=((wf_start.month-1)//6)*6+1,day=1)
+    early_sig=raw&(d.DIST_ATR>=BANDS["early_near_t3"]["low"])&(d.DIST_ATR<=BANDS["early_near_t3"]["high"])
+    while period_start<=d.index[-1]:
+        period_end=period_start+pd.DateOffset(months=6)
+        mask=(d.index>=max(period_start,wf_start))&(d.index<period_end)
+        if mask.any():
+            label=period_start.strftime("%Y-%m")
+            result["walk_forward"][label]={}
+            for variant,sig in (("accel_ha_only",raw),("early_near_t3",early_sig)):
+                result["walk_forward"][label][variant]={str(h):summarize(sig,d,h,30,allowed=mask) for h in (5,10)}
+        period_start=period_end
     return {"status":"OK","bars":len(d),"oos_start":str(d.index[split]),
             "last_bar":str(d.index[-1]),"last_signal":bool(raw.iloc[-1]),
             "last_distance_atr":round(float(d.DIST_ATR.iloc[-1]),3),
@@ -114,7 +128,7 @@ def download(symbol,interval,period):
 def main():
     warnings.filterwarnings("ignore");OUT.mkdir(exist_ok=True)
     report={"status":"RESEARCH_ONLY","generated_utc":pd.Timestamp.now(tz="UTC").isoformat(),
-      "method":"Fixed T3(8,0.7), Wilder ATR(14); early signal requires positive turn in T3 acceleration while slope<=0, green HA and rising HA close. Distance bands fixed in ATR units. Chronological 60/40 split; OOS signal at close, entry next open; non-overlapping events; 30/50 bps round-trip costs. MFE/MAE are forward intrahorizon excursions, not stop-based returns.",
+      "method":"Fixed T3(8,0.7), Wilder ATR(14); early signal requires positive turn in T3 acceleration while slope<=0, green HA and rising HA close. Distance bands fixed in ATR units. Chronological 60/40 split; OOS signal at close, entry next open; non-overlapping events; 30/50 bps round-trip costs. Regime diagnostics use close vs EMA50 and 20-session EMA50 slope; walk-forward diagnostics use fixed six-month OOS blocks without parameter refitting. MFE/MAE are forward intrahorizon excursions, not stop-based returns.",
       "bands":BANDS,"universe":{}}
     for sym,label in UNIVERSE.items():
         try:
