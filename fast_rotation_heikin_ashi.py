@@ -29,6 +29,9 @@ def download(symbol: str, interval: str, period: str = "730d") -> pd.DataFrame:
     if raw.index.tz is not None:
         raw.index = raw.index.tz_convert("Europe/Rome").tz_localize(None)
     raw = raw[~raw.index.duplicated(keep="last")].sort_index()
+    # Use completed sessions only: avoid partially formed daily/hourly bars.
+    today = pd.Timestamp.now(tz="Europe/Rome").date()
+    raw = raw[[pd.Timestamp(x).date() < today for x in raw.index]]
     return raw
 
 def five_hour_bars(hourly: pd.DataFrame) -> pd.DataFrame:
