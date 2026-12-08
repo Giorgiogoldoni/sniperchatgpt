@@ -115,17 +115,5 @@ jobs:
           echo "Unable to publish PAPER results after 3 attempts."
           exit 1
 
-      - name: Send PAPER operational email
-        # L'email non deve essere persa se il push Git fallisce per concorrenza.
-        # Si invia solo se il motore PAPER è terminato correttamente.
-        if: ${{ always() && steps.paper_engine.outcome == 'success' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true')) }}
-        env:
-          EMAIL_USER: ${{ secrets.EMAIL_USER }}
-          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
-          MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: |
-          if [ -z "$EMAIL_USER" ] || [ -z "$EMAIL_PASS" ] || [ -z "$MAIL_TO" ]; then
-            echo "Email skipped: configure EMAIL_USER, EMAIL_PASS and MAIL_TO in repository secrets."
-            exit 0
-          fi
-          python send_report.py
+      # L'email PAPER è inviata dal digest consolidato in raptor-portafoglio,
+      # che legge questo stato e mantiene ACQUISTA/MANTIENI/VENDI separati.
