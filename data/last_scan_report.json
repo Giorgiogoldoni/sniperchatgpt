@@ -1,6 +1,6 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-08T07:17:03.256612+00:00",
+  "run_at_utc": "2026-12-08T07:29:10.061389+00:00",
   "expected_last_market_date": "2026-12-07",
   "observed_last_market_date": "2026-12-04",
   "market_data_freshness": "STALE_OR_HOLIDAY",
