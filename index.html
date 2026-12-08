@@ -52,7 +52,7 @@ footer{margin-top:28px;color:var(--muted);font-size:11px}
 <h2>Posizioni PAPER aperte — prezzi di acquisto e ultima rilevazione</h2>
 <p class="sub">Portafoglio simulato del motore Donchian 20 + Walking. Nessun ordine reale. L'ultima quotazione è mostrata solo se presente nei dati dell'ultima scansione completata.</p>
 <div class="signalmeta" id="paperPositionsStamp">Caricamento posizioni PAPER…</div>
-<div class="signaltable"><table id="paperPositionsTable"><thead><tr><th>Strumento</th><th>Categoria</th><th>Data acquisto</th><th>Prezzo acquisto €</th><th>Ultimo prezzo €</th><th>Data prezzo</th><th>Rendimento %</th><th>Stop €</th><th>Sedute</th></tr></thead><tbody></tbody></table></div>
+<div class="signaltable"><table id="paperPositionsTable"><thead><tr><th>Strumento</th><th>Categoria</th><th>Data acquisto</th><th>Prezzo acquisto €</th><th>Ultimo prezzo €</th><th>Data prezzo</th><th>Rendimento %</th><th>Stop €</th><th>Distanza stop</th><th>Alert</th><th>Sedute</th></tr></thead><tbody></tbody></table></div>
 </section>
 <section id="usaRadar">
 <h2>USA Radar — conferma del sottostante</h2>
@@ -180,12 +180,14 @@ async function load(){try{var r=await fetch("reports/backtest_summary.json?ts="+
     var payload=await response.json(), positions=payload.open_positions||{}, dates=payload.last_processed_by_symbol||{};
     var rows=Object.keys(positions).map(function(symbol){
       var p=positions[symbol]||{}, last=p.latest_close, ret=p.unrealized_return_pct;
-      return "<tr><td><b>"+esc(symbol)+"</b><br><span class='sub'>"+esc(p.name||"")+"</span></td><td>"+esc(p.category||"—")+"</td><td>"+esc(p.entry_date||"—")+"</td><td>"+f(p.entry_price,4)+"</td><td>"+(last===undefined||last===null?"—":f(last,4))+"</td><td>"+esc(p.latest_price_date||dates[symbol]||"—")+"</td><td class='"+(ret===undefined||ret===null?"warn":ret>=0?"good":"bad")+"'>"+(ret===undefined||ret===null?"—":f(ret,2)+"%")+"</td><td>"+f(p.stop_price,4)+"</td><td>"+esc(p.holding_sessions===undefined?"—":p.holding_sessions)+"</td></tr>";
+      var distance=p.stop_distance_pct, alert=p.stop_alert||"NON CALCOLATO";
+      var alertClass=alert==="URGENTE"?"bad":alert==="ATTENZIONE"?"warn":"good";
+      return "<tr><td><b>"+esc(symbol)+"</b><br><span class='sub'>"+esc(p.name||"")+"</span></td><td>"+esc(p.category||"—")+"</td><td>"+esc(p.entry_date||"—")+"</td><td>"+f(p.entry_price,4)+"</td><td>"+(last===undefined||last===null?"—":f(last,4))+"</td><td>"+esc(p.latest_price_date||dates[symbol]||"—")+"</td><td class='"+(ret===undefined||ret===null?"warn":ret>=0?"good":"bad")+"'>"+(ret===undefined||ret===null?"—":f(ret,2)+"%")+"</td><td>"+f(p.stop_price,4)+"</td><td>"+(distance===undefined?"—":f(distance,2)+"%")+"</td><td class='"+alertClass+"'>"+esc(alert)+"</td><td>"+esc(p.holding_sessions===undefined?"—":p.holding_sessions)+"</td></tr>";
     }).join("");
-    body.innerHTML=rows||'<tr><td colspan="9" class="signalempty">Nessuna posizione PAPER aperta.</td></tr>';
+    body.innerHTML=rows||'<tr><td colspan="11" class="signalempty">Nessuna posizione PAPER aperta.</td></tr>';
     stamp.textContent="Aggiornamento stato: "+(payload.updated_at_utc||"—")+" · "+Object.keys(positions).length+" posizioni · PAPER ONLY · quotazioni aggiornate dal prossimo scan riuscito";
   }catch(error){
-    body.innerHTML='<tr><td colspan="9" class="signalempty">Posizioni PAPER non disponibili: '+esc(error.message)+'</td></tr>';
+    body.innerHTML='<tr><td colspan="11" class="signalempty">Posizioni PAPER non disponibili: '+esc(error.message)+'</td></tr>';
     stamp.textContent="Impossibile leggere lo stato PAPER.";
   }
 })();
