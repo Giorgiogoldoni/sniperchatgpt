@@ -99,3 +99,17 @@ python run.py
 Prima versione infrastrutturale. Il workflow automatico esegue prima i test unitari e poi il backtest; il motore PAPER è manuale e resta disattivato fino al completamento dei backtest per famiglia. La prima scansione esplorativa è conservata in `data/initial_scan_snapshot.json` e non rappresenta ordini o posizioni.
 
 Non considerare la strategia validata: occorrono test, backtest separati per famiglia e controllo della qualità dei dati prima di usare il paper trading come riferimento operativo.
+
+
+## Fast Rotation — ricerca anticipatrice (8 dicembre 2026)
+
+La pagina [Fast Rotation — Ricerca anticipatori](fast-rotation-predictive.html) ospita un event study separato dal motore di segnali esistente.
+
+- Universo: QQQ3, 3EML, 3EUL e 3USL; XEON è benchmark difensivo.
+- Proxy di contesto: QQQ, EEM, \`^STOXX50E\` e SPY rispettivamente.
+- Eventi studiati: rilascio squeeze Bollinger/Keltner, rimbalzo RSI(2), rimbalzo Williams %R(5), CMF(20) positivo e crescente, divergenza rialzista RSI; composito 2-su-5 e variante con trend del sottostante.
+- Segnale alla chiusura, ingresso teorico all'apertura successiva; orizzonti 1/2/3/5 sedute; costo round-trip 30 bps.
+- Separazione temporale 60% in-sample / 40% out-of-sample; risultati per singolo ETP e orizzonte in \`reports/fast_rotation_predictive.json\`.
+- Audit dati in \`reports/fast_rotation_predictive_audit.csv\`.
+
+Il report iniziale mostra risultati OOS interessanti ma non uniformi tra strumenti e orizzonti. Gli eventi possono sovrapporsi e i campioni non sono ancora corretti per dipendenza seriale o test multipli: sono risultati esplorativi, non prova di un vantaggio stabile. Nessun segnale anticipatore è collegato al motore PAPER o a ordini reali. Il workflow Fast Rotation esegue test unitari, benchmark originale e event study due volte al giorno nei giorni di mercato.
