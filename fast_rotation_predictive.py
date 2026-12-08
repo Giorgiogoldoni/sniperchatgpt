@@ -110,6 +110,75 @@ def _event_stats(signal: pd.Series, forward: pd.Series, split: int) -> dict:
         })
     return {"samples": rows}
 
+def _non_overlapping_positions(signal, forward, split, horizon):
+    valid = signal.fillna(False).to_numpy(dtype=bool) & forward.notna().to_numpy()
+    positions, next_allowed = [], split
+    for i in range(split, len(valid)):
+        if valid[i] and i >= next_allowed:
+            positions.append(i)
+            next_allowed = i + horizon
+    return positions
+
+
+def _robust_metric(event_values, baseline_values, cost_bps):
+    cost = cost_bps / 10000
+    if len(event_values) == 0 or len(baseline_values) == 0:
+        return {"events": int(len(event_values)), "cost_bps": cost_bps,
+                "hit_rate_pct": None, "false_signal_rate_pct": None,
+                "avg_net_return_pct": None, "median_net_return_pct": None,
+                "baseline_net_return_pct": None, "excess_net_pp": None}
+    net = event_values - cost
+    base_net = baseline_values.mean() - cost
+    hit = float((net > 0).mean() * 100)
+    return {
+        "events": int(len(event_values)),
+        "hit_rate_pct": round(hit, 2),
+        "false_signal_rate_pct": round(100-hit, 2),
+        "avg_net_return_pct": round(float(net.mean()*100), 3),
+        "median_net_return_pct": round(float(np.median(net)*100), 3),
+        "baseline_net_return_pct": round(float(base_net*100), 3),
+        "excess_net_pp": round(float((net.mean()-base_net)*100), 3),
+        "cost_bps": cost_bps,
+    }
+
+
+def _robust_event_study(d, signals, split):
+    n = len(d)
+    oos = np.arange(n) >= split
+    roc20 = d["proxy_roc20"].to_numpy()
+    regimes = {
+        "risk_on": roc20 > 0.02,
+        "sideways": (roc20 >= -0.02) & (roc20 <= 0.02),
+        "risk_off": roc20 < -0.02,
+    }
+    output = {}
+    for h in (1, 2, 3, 5):
+        fwd = (d["Close"].shift(-h) / d["Open"].shift(-1) - 1).to_numpy()
+        delayed = (d["Close"].shift(-(h+1)) / d["Open"].shift(-2) - 1).to_numpy()
+        horizon = {}
+        for name, signal in signals.items():
+            positions = _non_overlapping_positions(signal, pd.Series(fwd, index=d.index), split, h)
+            baseline = fwd[oos & np.isfinite(fwd)]
+            vals = fwd[positions]
+            costs = {str(c): _robust_metric(vals, baseline, c) for c in (20, 30, 50)}
+            delayed_valid = oos & np.isfinite(delayed)
+            delayed_positions = _non_overlapping_positions(signal, pd.Series(delayed, index=d.index), split, h)
+            delayed_metric = _robust_metric(delayed[delayed_positions], delayed[delayed_valid], 30)
+            by_regime = {}
+            for regime, regime_mask in regimes.items():
+                selected = [i for i in positions if regime_mask[i]]
+                regime_base = fwd[oos & regime_mask & np.isfinite(fwd)]
+                by_regime[regime] = _robust_metric(fwd[selected], regime_base, 30)
+            horizon[name] = {
+                "non_overlapping_events": int(len(positions)),
+                "cost_sensitivity": costs,
+                "one_session_delay": delayed_metric,
+                "regimes_30bps": by_regime,
+            }
+        output[str(h)] = horizon
+    return output
+
+
 def analyze_one(symbol: str, meta: dict, target: pd.DataFrame, proxy: pd.DataFrame) -> dict:
     if len(target) < MIN_BARS:
         return {"status": "INSUFFICIENT_TARGET_HISTORY", "bars": len(target)}
@@ -129,6 +198,7 @@ def analyze_one(symbol: str, meta: dict, target: pd.DataFrame, proxy: pd.DataFra
         "Two-of-five + underlying trend": d["ANTICIPATORY_2OF5"] & d["PROXY_CONFIRM"],
     }
     split = int(len(d)*0.60)
+    robust_checks = _robust_event_study(d, signals, split)
     horizons = {}
     for h in (1, 2, 3, 5):
         # Signal at close t; buy next session open; mark at close t+h.
@@ -146,6 +216,7 @@ def analyze_one(symbol: str, meta: dict, target: pd.DataFrame, proxy: pd.DataFra
         "proxy_roc20_pct": round(float(last["proxy_roc20"]*100), 2) if pd.notna(last["proxy_roc20"]) else None,
         "split_date": str(d.index[split].date()),
         "horizons": horizons,
+        "robust_checks": robust_checks,
     }
 
 def main() -> None:
