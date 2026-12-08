@@ -48,7 +48,6 @@ def add_fast_indicators(frame: pd.DataFrame) -> pd.DataFrame:
     hh=d.High.rolling(5,min_periods=5).max()
     ll=d.Low.rolling(5,min_periods=5).min()
     d["WILLR5"]=-100*(hh-d.Close)/(hh-ll).replace(0,float("nan"))
-    # Fast QQE: RSI(6), EMA(3), Wilder-smoothed RSI movement(5), factor 2.5.
     d["QQE_RSI"]= _rsi(d.Close,6).ewm(span=3,adjust=False).mean()
     rsi_delta=d.QQE_RSI.diff().abs()
     d["QQE_ATR"]=rsi_delta.ewm(alpha=1/5,adjust=False,min_periods=5).mean()
@@ -84,12 +83,8 @@ def add_fast_indicators(frame: pd.DataFrame) -> pd.DataFrame:
 
 def _simulate(df: pd.DataFrame, mode: str, cost_bps: int=COST_BPS) -> dict:
     if df.empty: return {"trades":0,"total_return_pct":0.0,"max_drawdown_pct":0.0}
-    entries={
-        "CMO":df.CMO_LONG.fillna(False),
-        "MACD":df.MACD_LONG.fillna(False),
-        "QQE":df.QQE_LONG.fillna(False),
-        "COMBO":df.COMBO_ENTRY.fillna(False),
-    }
+    entries={"CMO":df.CMO_LONG.fillna(False),"MACD":df.MACD_LONG.fillna(False),
+        "QQE":df.QQE_LONG.fillna(False),"COMBO":df.COMBO_ENTRY.fillna(False)}
     entry=entries[mode]
     equity=1.0; peak=1.0; maxdd=0.0; position=None; pending=None
     curve=[]; trades=[]; prev_close=None
@@ -97,79 +92,58 @@ def _simulate(df: pd.DataFrame, mode: str, cost_bps: int=COST_BPS) -> dict:
         op,hi,lo,cl=[float(row[x]) for x in ("Open","High","Low","Close")]
         if not all(math.isfinite(x) and x>0 for x in (op,hi,lo,cl)): continue
         if position is not None:
-            # Mark overnight/gap return from prior close to today's open.
             if prev_close and prev_close>0: equity*=op/prev_close
             exit_price=None; reason=None
             if lo<=position["stop"]:
                 exit_price=op if op<position["stop"] else position["stop"]; reason="ATR_STOP"
-            elif pending=="EXIT":
-                exit_price=op; reason="MOMENTUM_EXIT"
+            elif pending=="EXIT": exit_price=op; reason="MOMENTUM_EXIT"
             else:
                 position["bars"]+=1
-                if position["bars"]>=MAX_HOLD:
-                    exit_price=cl; reason="MAX_HOLD"
+                if position["bars"]>=MAX_HOLD: exit_price=cl; reason="MAX_HOLD"
             if exit_price is not None:
-                # Equity is marked to today's open above; add only open-to-exit
-                # movement and deduct the round-trip cost once.
-                equity*=exit_price/op
-                equity*=1-cost_bps/10000
-                gross=exit_price/position["entry"]-1
-                net=gross-cost_bps/10000
+                equity*=exit_price/op; equity*=1-cost_bps/10000
+                gross=exit_price/position["entry"]-1; net=gross-cost_bps/10000
                 trades.append({"entry_date":position["date"],"exit_date":str(dt),"gross_pct":round(gross*100,4),"net_pct":round(net*100,4),"reason":reason})
                 position=None; pending=None
             else:
-                equity*=cl/op
-                pending="EXIT" if not bool(entry.iloc[i]) else None
+                equity*=cl/op; pending="EXIT" if not bool(entry.iloc[i]) else None
         elif pending=="ENTRY":
             atr=float(df.ATR14.iloc[i-1]) if i>0 else float("nan")
             if math.isfinite(atr) and atr>0:
-                position={"date":str(df.index[i-1]),"entry":op,"stop":op-ATR_STOP*atr,"bars":0}
-                equity*=cl/op
+                position={"date":str(df.index[i-1]),"entry":op,"stop":op-ATR_STOP*atr,"bars":0}; equity*=cl/op
             pending=None
-        if position is None and pending is None and i<len(df)-1 and bool(entry.iloc[i]):
-            pending="ENTRY"
-        peak=max(peak,equity); maxdd=min(maxdd,(equity/peak-1)*100)
-        curve.append(equity)
-        prev_close=cl
+        if position is None and pending is None and i<len(df)-1 and bool(entry.iloc[i]): pending="ENTRY"
+        peak=max(peak,equity); maxdd=min(maxdd,(equity/peak-1)*100); curve.append(equity); prev_close=cl
     if position is not None:
-        gross=float(df.Close.iloc[-1])/position["entry"]-1
-        net=gross-cost_bps/10000; equity*=1+net
+        gross=float(df.Close.iloc[-1])/position["entry"]-1; net=gross-cost_bps/10000; equity*=1+net
         trades.append({"entry_date":position["date"],"exit_date":str(df.index[-1]),"gross_pct":round(gross*100,4),"net_pct":round(net*100,4),"reason":"END_OF_DATA"})
-    n=len(trades); vals=[x["net_pct"] for x in trades]
-    wins=[x for x in vals if x>0]; losses=[x for x in vals if x<0]
+    n=len(trades); vals=[x["net_pct"] for x in trades]; wins=[x for x in vals if x>0]; losses=[x for x in vals if x<0]
     years=max((df.index[-1]-df.index[0]).total_seconds()/(365.25*24*3600),1/365.25)
-    total=(equity-1)*100
-    cagr=((equity**(1/years))-1)*100 if equity>0 else -100
-    gross_profit=sum(wins); gross_loss=abs(sum(losses))
-    return {"trades":n,"win_rate_pct":round(len(wins)/n*100,2) if n else 0,
-        "avg_trade_net_pct":round(sum(vals)/n,3) if n else 0,
-        "profit_factor":round(gross_profit/gross_loss,3) if gross_loss else (999 if gross_profit else 0),
-        "total_return_pct":round(total,2),"cagr_approx_pct":round(cagr,2),
-        "max_drawdown_pct":round(maxdd,2),"cost_bps_round_trip":cost_bps,"trades_detail":trades}
+    total=(equity-1)*100; cagr=((equity**(1/years))-1)*100 if equity>0 else -100
+    gp=sum(wins); gl=abs(sum(losses))
+    return {"trades":n,"win_rate_pct":round(len(wins)/n*100,2) if n else 0,"avg_trade_net_pct":round(sum(vals)/n,3) if n else 0,
+        "profit_factor":round(gp/gl,3) if gl else (999 if gp else 0),"total_return_pct":round(total,2),
+        "cagr_approx_pct":round(cagr,2),"max_drawdown_pct":round(maxdd,2),"cost_bps_round_trip":cost_bps,"trades_detail":trades}
 
 def _download(symbol: str, interval: str):
-    if interval=="1d":
-        raw=yf.download(symbol,period="max",interval="1d",auto_adjust=True,progress=False,threads=False)
-        if raw is not None and not raw.empty:
-            # At the scheduled morning run, today's daily candle is still forming.
-            raw=raw[[pd.Timestamp(x).date() < pd.Timestamp.now(tz="Europe/Rome").date() for x in raw.index]]
-        return raw
-    raw=yf.download(symbol,period="730d",interval="60m",auto_adjust=True,progress=False,threads=False)
+    raw=yf.download(symbol,period="max" if interval=="1d" else "730d",interval=interval if interval=="1d" else "60m",
+        auto_adjust=True,progress=False,threads=False)
     if raw is None or raw.empty: return raw
+    # yfinance may return MultiIndex columns even for a single ticker; normalize before OHLC checks.
     if isinstance(raw.columns,pd.MultiIndex): raw.columns=raw.columns.get_level_values(0)
-    # Convert to Rome local time and aggregate hourly data into 4-hour bars.
+    raw=raw.loc[:,~raw.columns.duplicated()].copy()
+    if interval=="1d":
+        raw=raw[[pd.Timestamp(x).date() < pd.Timestamp.now(tz="Europe/Rome").date() for x in raw.index]]
+        return raw
     if raw.index.tz is None: raw.index=raw.index.tz_localize("UTC")
     raw.index=raw.index.tz_convert("Europe/Rome")
     bars=raw.resample("4h",origin="start_day",offset="1h",label="right",closed="right").agg(
         {"Open":"first","High":"max","Low":"min","Close":"last","Volume":"sum"}).dropna(subset=["Open","High","Low","Close"])
-    # Do not evaluate a still-forming 4-hour candle.
     now=pd.Timestamp.now(tz="Europe/Rome")
-    bars=bars[bars.index<=now]
-    return bars
+    return bars[bars.index<=now]
 
 def main():
-    warnings.filterwarnings("ignore")
-    OUT.mkdir(exist_ok=True)
+    warnings.filterwarnings("ignore"); OUT.mkdir(exist_ok=True)
     results={"generated_utc":pd.Timestamp.now(tz="UTC").isoformat(),"paper_only":True,
       "universe":UNIVERSE,"method":"CMO5, MACD(3,10,16), Williams %R(5), fast QQE RSI(6)/EMA(3); combo requires 3/4; ATR14 x 2 stop; next-bar execution; 30 bps round-trip cost",
       "timeframes":{},"data_audit":[]}
@@ -185,24 +159,18 @@ def main():
                 if len(frame)<MIN_BARS:
                     results["data_audit"].append({"timeframe":tf,"symbol":symbol,"status":"INSUFFICIENT","bars":len(frame)}); continue
                 if meta["role"]=="CASH":
-                    close=frame.Close.dropna()
-                    ret=(close.iloc[-1]/close.iloc[0]-1)*100 if len(close)>1 else 0
+                    close=frame.Close.dropna(); ret=(close.iloc[-1]/close.iloc[0]-1)*100 if len(close)>1 else 0
                     tf_results[symbol]={"role":"CASH_BENCHMARK","bars":len(frame),"first_date":str(frame.index[0]),"last_date":str(frame.index[-1]),"buy_hold_return_pct":round(ret,2)}
-                    results["data_audit"].append({"timeframe":tf,"symbol":symbol,"status":"OK","bars":len(frame)})
-                    continue
-                d=add_fast_indicators(frame)
-                stats={m:_simulate(d,m) for m in ("CMO","MACD","QQE","COMBO")}
-                last=d.iloc[-1]
+                    results["data_audit"].append({"timeframe":tf,"symbol":symbol,"status":"OK","bars":len(frame)}); continue
+                d=add_fast_indicators(frame); stats={m:_simulate(d,m) for m in ("CMO","MACD","QQE","COMBO")}; last=d.iloc[-1]
                 tf_results[symbol]={"role":"LEVERAGED","bars":len(d),"first_date":str(d.index[0]),"last_date":str(d.index[-1]),
                     "last_close":round(float(last.Close),5),"cmo5":round(float(last.CMO5),2) if pd.notna(last.CMO5) else None,
                     "macd_hist":round(float(last.MACD_HIST),6) if pd.notna(last.MACD_HIST) else None,
                     "willr5":round(float(last.WILLR5),2) if pd.notna(last.WILLR5) else None,
-                    "qqe_trend":int(last.QQE_TREND),"fast_score":int(last.FAST_SCORE),
-                    "current_combo_signal":bool(last.COMBO_ENTRY),"variants":stats}
+                    "qqe_trend":int(last.QQE_TREND),"fast_score":int(last.FAST_SCORE),"current_combo_signal":bool(last.COMBO_ENTRY),"variants":stats}
                 all_signals.append({"timeframe":tf,"symbol":symbol,"date":str(d.index[-1]),"score":int(last.FAST_SCORE),
-                    "cmo5":tf_results[symbol]["cmo5"],"macd_hist":tf_results[symbol]["macd_hist"],
-                    "willr5":tf_results[symbol]["willr5"],"qqe_trend":int(last.QQE_TREND),
-                    "signal":"BUY_SETUP" if bool(last.COMBO_ENTRY) else ("WATCH" if int(last.FAST_SCORE)==2 else "CASH/WAIT")})
+                    "cmo5":tf_results[symbol]["cmo5"],"macd_hist":tf_results[symbol]["macd_hist"],"willr5":tf_results[symbol]["willr5"],
+                    "qqe_trend":int(last.QQE_TREND),"signal":"BUY_SETUP" if bool(last.COMBO_ENTRY) else ("WATCH" if int(last.FAST_SCORE)==2 else "CASH/WAIT")})
                 results["data_audit"].append({"timeframe":tf,"symbol":symbol,"status":"OK","bars":len(d)})
             except Exception as exc:
                 results["data_audit"].append({"timeframe":tf,"symbol":symbol,"status":"ERROR","reason":str(exc)[:240]})
