@@ -101,7 +101,18 @@ def process_frame(state, symbol, instrument, frame, config):
         process_bar(state,symbol,instrument,date,row,config)
         state["last_processed"][symbol]=str(pd.Timestamp(date).date())
         processed+=1
-    return {"symbol":symbol,"status":"OK","bars_processed":processed,"latest_date":str(pd.Timestamp(df.index[-1]).date())}
+    # Refresh the mark-to-market fields from the latest completed candle even
+    # when this symbol has no new bar to process. This keeps the dashboard's
+    # last observed price separate from the original entry price.
+    latest_date=str(pd.Timestamp(df.index[-1]).date())
+    latest_close=float(df.iloc[-1]["Close"])
+    pos=state["positions"].get(symbol)
+    if pos and math.isfinite(latest_close) and latest_close>0:
+        pos["latest_close"]=round(latest_close,8)
+        pos["latest_price_date"]=latest_date
+        pos["unrealized_return_pct"]=round((latest_close/float(pos["entry_price"])-1)*100,4)
+        pos["stop_distance_pct"]=round((latest_close/float(pos["stop_price"])-1)*100,4)
+    return {"symbol":symbol,"status":"OK","bars_processed":processed,"latest_date":latest_date}
 
 def write_outputs(state):
     TRADES_PATH.parent.mkdir(parents=True,exist_ok=True)
@@ -111,6 +122,7 @@ def write_outputs(state):
         "pending_entries":len(state["pending_entries"]),"pending_exits":len(state["pending_exits"]),
         "closed_trades":len(state["trades"]),"signals_total":len(state["signals"]),
         "latest_signals":state["signals"][-50:],"open_positions":state["positions"],
+        "last_processed_by_symbol":{s:state.get("last_processed",{}).get(s) for s in state["positions"]},
         "updated_at_utc":pd.Timestamp.now(tz="UTC").isoformat()
     }
     SUMMARY_PATH.write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
