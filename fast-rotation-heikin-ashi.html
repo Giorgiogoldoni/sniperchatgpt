@@ -35,7 +35,8 @@ async function load(){
     }
    }
   }
-  return '<section class="card"><h2>'+names[sym]+'</h2><div class="muted">Daily: '+(x.daily?.bars??"—")+' barre · 5h: '+(x.five_hour?.bars??"—")+' barre · ultima 5h: '+(x.five_hour?.last_bar??"—")+'</div><div class="tablewrap"><table><thead><tr><th>Timeframe</th><th>Segnale</th><th>Orizzonte barre</th><th>Eventi OOS</th><th>Netto medio</th><th>Excess vs base</th><th>Hit rate</th><th>Falsi segnali</th><th>Netto con 1 barra di ritardo</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
+  const fresh=x.intraday_fresh?'dati 5h aggiornati':'ATTENZIONE: dati 5h non aggiornati ('+x.intraday_age_days+' giorni)';
+  return '<section class="card"><h2>'+names[sym]+'</h2><div class="muted">Periodo comune: '+(x.common_period?.start??"—")+' → '+(x.common_period?.end??"—")+' · Daily: '+(x.daily?.bars??"—")+' barre · 5h: '+(x.five_hour?.bars??"—")+' barre · '+fresh+' · ultimo daily disponibile: '+(x.daily_current_last_bar??"—")+'</div><div class="tablewrap"><table><thead><tr><th>Timeframe</th><th>Segnale</th><th>Orizzonte barre</th><th>Eventi OOS</th><th>Netto medio</th><th>Excess vs base</th><th>Hit rate</th><th>Falsi segnali</th><th>Netto con 1 barra di ritardo</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
  }).join("");
 }
 load().catch(e=>document.getElementById("summary").innerHTML='<div class="card bad">'+e.message+'</div>');
