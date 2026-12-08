@@ -41,7 +41,7 @@ def five_hour_bars(hourly: pd.DataFrame) -> pd.DataFrame:
     keys = pd.DataFrame({"session": session, "slot": slot}, index=d.index)
     grouped = d.groupby([keys["session"], keys["slot"]], sort=False)
     out = grouped.agg({"Open":"first","High":"max","Low":"min","Close":"last"})
-    last_times = grouped.apply(lambda x: x.index[-1], include_groups=False)
+    last_times = grouped.apply(lambda x: x.index[-1])
     out.index = pd.DatetimeIndex(last_times.to_numpy())
     return out.sort_index()
 
