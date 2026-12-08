@@ -171,11 +171,18 @@ def _robust_event_study(d, signals, split):
                 selected = [i for i in positions if regime_mask[i]]
                 regime_base = fwd[[i for i in baseline_positions if regime_mask[i]]]
                 by_regime[regime] = _robust_metric(fwd[selected], regime_base, 30)
+            annual = {}
+            years = sorted(set(d.index[split:].year))
+            for year in years:
+                event_year = [i for i in positions if d.index[i].year == year]
+                base_year = [i for i in baseline_positions if d.index[i].year == year]
+                annual[str(year)] = _robust_metric(fwd[event_year], fwd[base_year], 30)
             horizon[name] = {
                 "non_overlapping_events": int(len(positions)),
                 "cost_sensitivity": costs,
                 "one_session_delay": delayed_metric,
                 "regimes_30bps": by_regime,
+                "annual_oos_30bps": annual,
             }
         output[str(h)] = horizon
     return output
