@@ -1,6 +1,6 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-04T18:53:34.704675+00:00",
+  "run_at_utc": "2026-12-08T05:42:59.155843+00:00",
   "universe_total": 311,
   "status_counts": {
     "OK": 284,
@@ -31,8 +31,8 @@
       "skipped": 1,
       "errors": 0,
       "signals_cumulative": 9,
-      "pending_entries": 1,
-      "open_positions": 8
+      "pending_entries": 0,
+      "open_positions": 9
     },
     "MATERIE_PRIME_LEVA": {
       "universe": 26,
@@ -54,8 +54,7 @@
     }
   },
   "signals_pending": [
-    "3BTL.MI",
-    "AIGS.MI"
+    "3BTL.MI"
   ],
   "last_completed_market_date": "2026-12-04",
   "open_positions": [
@@ -73,7 +72,8 @@
     "ESOY.MI",
     "EUGB.MI",
     "LCOR.MI",
-    "SEEU.MI"
+    "SEEU.MI",
+    "AIGS.MI"
   ],
   "skipped_or_errors": [
     {

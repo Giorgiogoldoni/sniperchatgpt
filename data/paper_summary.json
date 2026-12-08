@@ -1,7 +1,7 @@
 {
   "paper_only": true,
-  "positions_open": 15,
-  "pending_entries": 2,
+  "positions_open": 16,
+  "pending_entries": 1,
   "pending_exits": 0,
   "closed_trades": 0,
   "signals_total": 17,
@@ -239,10 +239,10 @@
       "stop_price": 3.0974957481570793,
       "holding_sessions": 4,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 3.18400002,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 0.6321,
+      "stop_distance_pct": 2.7927
     },
     "CORN.MI": {
       "name": "WisdomTree Corn",
@@ -254,10 +254,10 @@
       "stop_price": 15.777334438714828,
       "holding_sessions": 3,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 16.17399979,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": -0.2836,
+      "stop_distance_pct": 2.5141
     },
     "COTN.MI": {
       "name": "WisdomTree Cotton",
@@ -269,10 +269,10 @@
       "stop_price": 2.291459378315634,
       "holding_sessions": 4,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 2.44799995,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 4.1702,
+      "stop_distance_pct": 6.8315
     },
     "ECTN.MI": {
       "name": "WisdomTree Cotton - EUR Daily Hedged",
@@ -282,12 +282,12 @@
       "entry_price": 8.718000411987305,
       "initial_atr": 0.08802510085069784,
       "stop_price": 8.54195021028591,
-      "holding_sessions": 2,
+      "holding_sessions": 3,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 8.69299984,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": -0.2868,
+      "stop_distance_pct": 1.7683
     },
     "EUUS.MI": {
       "name": "WisdomTree Long USD Short EUR",
@@ -299,10 +299,10 @@
       "stop_price": 60.97596946347795,
       "holding_sessions": 4,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 61.56000137,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 0.375,
+      "stop_distance_pct": 0.9578
     },
     "LEAD.MI": {
       "name": "LEAD",
@@ -314,10 +314,10 @@
       "stop_price": 14.094474953791199,
       "holding_sessions": 3,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 14.45199966,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 1.2045,
+      "stop_distance_pct": 2.5366
     },
     "SOYB.MI": {
       "name": "WisdomTree Soybeans",
@@ -329,10 +329,10 @@
       "stop_price": 26.73675388491154,
       "holding_sessions": 4,
       "walking_false_streak": 1,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 27.53000069,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 0.7134,
+      "stop_distance_pct": 2.9669
     },
     "XBJF.DE": {
       "name": "WisdomTree Short CNY Long USD",
@@ -342,12 +342,12 @@
       "entry_price": 35.6879997253418,
       "initial_atr": 0.15930165501302318,
       "stop_price": 35.36939641531575,
-      "holding_sessions": 3,
+      "holding_sessions": 4,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 35.9679985,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 0.7846,
+      "stop_distance_pct": 1.6924
     },
     "3LTS.MI": {
       "name": "GraniteShares 3x Tesla",
@@ -359,10 +359,10 @@
       "stop_price": 1.1829593174847872,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 1.48839998,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 0.8128,
+      "stop_distance_pct": 25.82
     },
     "3TSL.MI": {
       "name": "Leverage Shares 3x Tesla Etp",
@@ -374,10 +374,10 @@
       "stop_price": 5.404104248034617,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 6.86399984,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 0.0437,
+      "stop_distance_pct": 27.0146
     },
     "ECRN.MI": {
       "name": "WisdomTree Corn - EUR Daily Hedged",
@@ -387,12 +387,12 @@
       "entry_price": 2.7764999866485596,
       "initial_atr": 0.028611932583364995,
       "stop_price": 2.7192761214818297,
-      "holding_sessions": 1,
+      "holding_sessions": 2,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 2.77349997,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": -0.1081,
+      "stop_distance_pct": 1.9941
     },
     "ESOY.MI": {
       "name": "WisdomTree Soybeans - EUR Daily Hedged",
@@ -404,10 +404,10 @@
       "stop_price": 9.622603581484372,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 9.75199986,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 0.1335,
+      "stop_distance_pct": 1.3447
     },
     "EUGB.MI": {
       "name": "WisdomTree Long GBP Short EUR",
@@ -417,12 +417,12 @@
       "entry_price": 55.66999816894531,
       "initial_atr": 0.029968847109102408,
       "stop_price": 55.610060474727106,
-      "holding_sessions": 1,
+      "holding_sessions": 2,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 55.66999817,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 0.0,
+      "stop_distance_pct": 0.1078
     },
     "LCOR.MI": {
       "name": "WisdomTree Corn 2x Daily Leveraged",
@@ -434,10 +434,10 @@
       "stop_price": 0.7720604542713888,
       "holding_sessions": 2,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 0.80419999,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": -1.2039,
+      "stop_distance_pct": 4.1628
     },
     "SEEU.MI": {
       "name": "WisdomTree Short SEK Long EUR",
@@ -447,30 +447,46 @@
       "entry_price": 45.595001220703125,
       "initial_atr": 0.06713224076958108,
       "stop_price": 45.46073673916396,
+      "holding_sessions": 2,
+      "walking_false_streak": 0,
+      "latest_close": 45.59500122,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 0.0,
+      "stop_distance_pct": 0.2953
+    },
+    "AIGS.MI": {
+      "name": "WisdomTree Softs",
+      "category": "MATERIE_PRIME_1X",
+      "signal_date": "2026-12-03",
+      "entry_date": "2026-12-04",
+      "entry_price": 6.5980000495910645,
+      "initial_atr": 0.06290998638219307,
+      "stop_price": 6.472180076826678,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": null,
-      "latest_price_date": null,
-      "unrealized_return_pct": null,
-      "stop_distance_pct": null
+      "latest_close": 6.59800005,
+      "latest_price_date": "2026-12-04",
+      "unrealized_return_pct": 0.0,
+      "stop_distance_pct": 1.944
     }
   },
-  "updated_at_utc": "2026-12-04T18:53:34.704675+00:00",
   "last_processed_by_symbol": {
     "AIGG.MI": "2026-12-04",
     "CORN.MI": "2026-12-04",
     "COTN.MI": "2026-12-04",
-    "ECTN.MI": "2026-12-03",
+    "ECTN.MI": "2026-12-04",
     "EUUS.MI": "2026-12-04",
     "LEAD.MI": "2026-12-04",
     "SOYB.MI": "2026-12-04",
-    "XBJF.DE": "2026-12-03",
+    "XBJF.DE": "2026-12-04",
     "3LTS.MI": "2026-12-04",
     "3TSL.MI": "2026-12-04",
-    "ECRN.MI": "2026-12-03",
+    "ECRN.MI": "2026-12-04",
     "ESOY.MI": "2026-12-04",
-    "EUGB.MI": "2026-12-03",
+    "EUGB.MI": "2026-12-04",
     "LCOR.MI": "2026-12-04",
-    "SEEU.MI": "2026-12-03"
-  }
+    "SEEU.MI": "2026-12-04",
+    "AIGS.MI": "2026-12-04"
+  },
+  "updated_at_utc": "2026-12-08T05:42:59.155843+00:00"
 }
