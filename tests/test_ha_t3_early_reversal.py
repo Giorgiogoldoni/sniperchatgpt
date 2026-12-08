@@ -1,7 +1,7 @@
 import unittest
 import numpy as np
 import pandas as pd
-from ha_t3_early_reversal import enrich, summarize, BANDS
+from ha_t3_early_reversal import enrich, summarize, evaluate, BANDS
 
 class EarlyReversalTests(unittest.TestCase):
     def setUp(self):
@@ -26,5 +26,10 @@ class EarlyReversalTests(unittest.TestCase):
         m=summarize(pd.Series(False,index=d.index),d,5,30)
         self.assertEqual(m["events"],0)
         self.assertIsNone(m["net_avg_pct"])
+
+    def test_regime_diagnostics_are_reported(self):
+        result=evaluate(self.frame)
+        self.assertIn("regimes",result["variants"])
+        self.assertEqual(set(result["variants"]["regimes"]),{"bull","bear","sideways"})
 
 if __name__=="__main__":unittest.main()
