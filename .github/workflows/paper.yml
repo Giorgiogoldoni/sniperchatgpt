@@ -74,6 +74,9 @@ jobs:
           else
             python run.py
           fi
+      - name: Validate operational email report
+        if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
+        run: python send_report.py --dry-run
       - name: Commit paper results
         if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
         env:
@@ -110,3 +113,16 @@ jobs:
           done
           echo "Unable to publish PAPER results after 3 attempts."
           exit 1
+
+      - name: Send PAPER operational email
+        if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          if [ -z "$EMAIL_USER" ] || [ -z "$EMAIL_PASS" ] || [ -z "$MAIL_TO" ]; then
+            echo "Email skipped: configure EMAIL_USER, EMAIL_PASS and MAIL_TO in repository secrets."
+            exit 0
+          fi
+          python send_report.py
