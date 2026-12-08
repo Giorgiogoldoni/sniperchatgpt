@@ -158,16 +158,18 @@ def _robust_event_study(d, signals, split):
         horizon = {}
         for name, signal in signals.items():
             positions = _non_overlapping_positions(signal, pd.Series(fwd, index=d.index), split, h)
-            baseline = fwd[oos & np.isfinite(fwd)]
+            # Use a fixed, non-overlapping calendar baseline for a fair comparison.
+            baseline_positions = [i for i in range(split, n, h) if np.isfinite(fwd[i])]
+            baseline = fwd[baseline_positions]
             vals = fwd[positions]
             costs = {str(c): _robust_metric(vals, baseline, c) for c in (20, 30, 50)}
-            delayed_valid = oos & np.isfinite(delayed)
             delayed_positions = _non_overlapping_positions(signal, pd.Series(delayed, index=d.index), split, h)
-            delayed_metric = _robust_metric(delayed[delayed_positions], delayed[delayed_valid], 30)
+            delayed_baseline_positions = [i for i in range(split, n, h) if np.isfinite(delayed[i])]
+            delayed_metric = _robust_metric(delayed[delayed_positions], delayed[delayed_baseline_positions], 30)
             by_regime = {}
             for regime, regime_mask in regimes.items():
                 selected = [i for i in positions if regime_mask[i]]
-                regime_base = fwd[oos & regime_mask & np.isfinite(fwd)]
+                regime_base = fwd[[i for i in baseline_positions if regime_mask[i]]]
                 by_regime[regime] = _robust_metric(fwd[selected], regime_base, 30)
             horizon[name] = {
                 "non_overlapping_events": int(len(positions)),
