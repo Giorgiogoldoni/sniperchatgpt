@@ -61,5 +61,13 @@ jobs:
           git config user.email "sniperchatgpt-bot@users.noreply.github.com"
           git add reports/fast_rotation_backtest.json reports/fast_rotation_signals.csv reports/fast_rotation_data_audit.csv reports/fast_rotation_predictive.json reports/fast_rotation_predictive_audit.csv reports/fast_rotation_heikin_ashi.json reports/ha_t3_cross_market.json reports/ha_t3_early_reversal.json
           git diff --cached --quiet || git commit -m "research: refresh fast rotation and HA T3 cross-market study"
-          git pull --rebase origin main
-          git push
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push; then
+              exit 0
+            fi
+            echo "Push conflict on attempt $attempt; retrying after fetching latest main"
+            sleep 2
+          done
+          echo "Unable to publish research report after 5 attempts"
+          exit 1
