@@ -1,7 +1,7 @@
 import unittest
 import pandas as pd
 from strategy import add_indicators
-from paper_engine import blank_state, process_bar
+from paper_engine import blank_state, process_bar, update_position_mark
 
 CFG={"atr_period":14,"donchian_period":20,"bollinger_period":20,"bollinger_std":2,
      "walking_tolerance":0.015,"walking_window":3,"walking_required_bars":2,
@@ -54,6 +54,16 @@ class StrategyTests(unittest.TestCase):
             process_bar(s,"L",inst,f"2026-01-{day:02d}",row(100,99,101),CFG)
         self.assertEqual(s["trades"][0]["exit_reason"],"MAX_10_SESSIONS")
         self.assertEqual(s["trades"][0]["holding_sessions"],10)
+
+    def test_latest_mark_and_stop_alert(self):
+        pos={"entry_price":100.0,"stop_price":98.0}
+        update_position_mark(pos,98.8,"2026-12-08")
+        self.assertEqual(pos["latest_price_date"],"2026-12-08")
+        self.assertAlmostEqual(pos["unrealized_return_pct"],-1.2,places=3)
+        self.assertAlmostEqual(pos["stop_distance_pct"],0.8163,places=3)
+        self.assertEqual(pos["stop_alert"],"URGENTE")
+        update_position_mark(pos,99.5,"2026-12-09")
+        self.assertEqual(pos["stop_alert"],"ATTENZIONE")
 
     def test_atr_stop(self):
         s=blank_state(); inst={"classification":"LEVA_SHORT","name":"Inverse"}
