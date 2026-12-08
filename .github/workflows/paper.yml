@@ -61,7 +61,7 @@ jobs:
         if: ${{ github.event_name != 'schedule' || steps.rome_noon.outputs.run == 'true' }}
         run: python -m unittest discover -s tests -v
       - name: Run PAPER engine
-        if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
+        if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
         env:
           GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
@@ -73,7 +73,7 @@ jobs:
             python run.py
           fi
       - name: Commit paper results
-        if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
+        if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && steps.rome_noon.outputs.run == 'true') }}
         env:
           GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
