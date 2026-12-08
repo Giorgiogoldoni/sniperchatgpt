@@ -56,9 +56,13 @@ def summarize(signal,d,h,cost_bps):
     for i in range(split,len(d)-h-1):
         if s[i] and np.isfinite(fwd.iloc[i]) and i>=next_i:
             idx.append(i); next_i=i+h
-    if not idx: return {"events":0,"net_avg_pct":None,"median_net_pct":None,"hit_rate_pct":None,"false_rate_pct":None,"avg_mfe_pct":None,"avg_mae_pct":None}
-    raw=fwd.iloc[idx].to_numpy(); cost=cost_bps/10000
-    return {"events":len(idx),"net_avg_pct":round((raw.mean()-cost)*100,3),
+    split=int(len(d)*0.60)
+    base_idx=[i for i in range(split,len(d)-h-1,h) if np.isfinite(fwd.iloc[i])]
+    if not idx: return {"events":0,"baseline_events":len(base_idx),"net_avg_pct":None,"median_net_pct":None,"hit_rate_pct":None,"false_rate_pct":None,"avg_mfe_pct":None,"avg_mae_pct":None,"baseline_net_pct":None,"excess_pp":None}
+    raw=fwd.iloc[idx].to_numpy(); base=fwd.iloc[base_idx].to_numpy(); cost=cost_bps/10000
+    return {"events":len(idx),"baseline_events":len(base_idx),"net_avg_pct":round((raw.mean()-cost)*100,3),
+            "baseline_net_pct":round((base.mean()-cost)*100,3) if len(base) else None,
+            "excess_pp":round((raw.mean()-base.mean())*100,3) if len(base) else None,
             "median_net_pct":round((np.median(raw)-cost)*100,3),
             "hit_rate_pct":round(((raw>cost).mean()*100),1),
             "false_rate_pct":round(((raw<=cost).mean()*100),1),
