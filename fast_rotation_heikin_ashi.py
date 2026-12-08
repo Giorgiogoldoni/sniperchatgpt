@@ -92,7 +92,7 @@ def metric(signal: pd.Series, frame: pd.DataFrame, horizon: int, split: int) -> 
             "false_rate_pct":round(float(((ev-cost)<=0).mean()*100),2),
             "baseline_net_pct":round(float((base.mean()-cost)*100),3),
             "excess_pp":round(float((ev.mean()-base.mean())*100),3),
-            "delay_net_avg_pct":round(float(((frame.Close.shift(-(horizon+1))/frame.Open.shift(-2)).iloc[positions].mean()-cost)*100),3) if len(positions) and len(frame)>horizon+2 else None}
+            "delay_net_avg_pct":round(float((((frame.Close.shift(-(horizon+1))/frame.Open.shift(-2)-1).iloc[positions].mean()-cost)*100),3) if len(positions) and len(frame)>horizon+2 else None}
 
 def evaluate(frame: pd.DataFrame) -> dict:
     d=heikin_ashi_t3(frame).dropna(subset=["T3"]).copy()
@@ -120,9 +120,24 @@ def main():
             daily=download(symbol,"1d","730d")
             hourly=download(symbol,"1h","730d")
             five=five_hour_bars(hourly)
+            common_start = None
+            common_end = None
+            daily_test, five_test = daily.copy(), five.copy()
+            if len(daily_test) and len(five_test):
+                common_start = max(daily_test.index.min().normalize(), five_test.index.min().normalize())
+                common_end = min(daily_test.index.max().normalize(), five_test.index.max().normalize())
+                daily_test = daily_test[(daily_test.index >= common_start) & (daily_test.index.normalize() <= common_end)]
+                five_test = five_test[(five_test.index.normalize() >= common_start) & (five_test.index.normalize() <= common_end)]
+            age_days = int((pd.Timestamp.now(tz="Europe/Rome").tz_localize(None).normalize() - five.index[-1].normalize()).days) if len(five) else None
             report["universe"][symbol]={"name":name,
-                "daily":evaluate(daily) if len(daily) else {"status":"NO_DATA"},
-                "five_hour":evaluate(five) if len(five) else {"status":"NO_INTRADAY_DATA"},
+                "daily":evaluate(daily_test) if len(daily_test) else {"status":"NO_DATA"},
+                "five_hour":evaluate(five_test) if len(five_test) else {"status":"NO_INTRADAY_DATA"},
+                "common_period":{"start":str(common_start.date()) if common_start is not None else None,
+                                 "end":str(common_end.date()) if common_end is not None else None},
+                "intraday_last_bar":str(five.index[-1]) if len(five) else None,
+                "intraday_age_days":age_days,
+                "intraday_fresh":bool(age_days is not None and age_days <= 30),
+                "daily_current_last_bar":str(daily.index[-1]) if len(daily) else None,
                 "hourly_bars":len(hourly),"five_hour_bars":len(five)}
         except Exception as exc:
             report["universe"][symbol]={"name":name,"status":"ERROR","reason":str(exc)[:240]}
