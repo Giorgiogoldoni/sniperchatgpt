@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fast Rotation — Ricerca anticipatori</title>
+<style>
+:root{color-scheme:light;--bg:#f4f6f9;--panel:#fff;--line:#d7dee8;--muted:#657386;--txt:#182230;--blue:#1769aa;--green:#13865c;--red:#c43e50;--amber:#a96a00}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:16px max(14px,calc((100% - 1180px)/2))}main{max-width:1180px;margin:auto;padding:16px 14px 40px}
+h1{font-size:22px;margin:0}h2{font-size:17px;margin:22px 0 8px}.muted{color:var(--muted);font-size:12px}a{color:var(--blue)}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.pill{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:4px 9px;font-size:11px;margin:8px 5px 0 0}
+.notice,.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}.notice{background:#fff8e8;border-color:#e6c77e}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.k{font-size:10px;color:var(--muted);text-transform:uppercase}.v{font-size:20px;font-weight:750}.tablewrap{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:9px}
+table{border-collapse:collapse;width:100%;min-width:780px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);font-size:12px;white-space:nowrap}th{background:#edf1f6}
+.good{color:var(--green)}.bad{color:var(--red)}.warn{color:var(--amber)}.instrument{margin:14px 0}footer{margin-top:24px;color:var(--muted);font-size:11px}
+</style></head><body>
+<header><div class="top"><div><h1>FAST ROTATION — RICERCA ANTICIPATORI</h1><div class="muted">Event study indipendente · non genera ordini · non modifica gli altri motori Sniper</div></div><a href="fast-rotation.html">← Torna a Fast Rotation</a></div>
+<span class="pill">SOLO RICERCA</span><span class="pill">QQQ3 · 3EML · 3EUL · 3USL</span><span class="pill">XEON benchmark difensivo</span></header>
+<main>
+<div class="notice"><b>Come leggere i risultati.</b> Il segnale è calcolato alla chiusura; l'ipotetico ingresso è all'apertura della seduta successiva. Le performance sono misurate a 1, 2, 3 e 5 sedute, con 30 bps di costo round-trip. Il campione è diviso cronologicamente 60% in-sample e 40% out-of-sample. Un indicatore non è promosso solo perché ha un buon risultato complessivo: serve conferma OOS e un numero adeguato di eventi.</div>
+<div class="grid" id="summary"><div class="card">Caricamento report…</div></div>
+<h2>Audit dei dati e dei sottostanti</h2><div class="tablewrap"><table><thead><tr><th>ETP</th><th>Proxy sottostante</th><th>Barre ETP</th><th>Barre proxy</th><th>Ultima data ETP</th><th>Stato</th></tr></thead><tbody id="audit"></tbody></table></div>
+<h2>Ultimi segnali osservati</h2><div class="tablewrap"><table><thead><tr><th>ETP</th><th>Close</th><th>Score 0–5</th><th>Proxy ROC 5g</th><th>Proxy ROC 20g</th><th>Segnali attivi</th></tr></thead><tbody id="latest"></tbody></table></div>
+<h2>Capacità predittiva — campione fuori campione</h2><p class="muted">Valori netti medi dopo 30 bps; excess = differenza rispetto al rendimento medio incondizionato dello stesso ETP e periodo. Le righe con pochi eventi non sono affidabili.</p>
+<div id="results"></div>
+<footer>Indicatori: rilascio squeeze Bollinger/Keltner, rimbalzo RSI(2), rimbalzo Williams %R(5), CMF(20) positivo e crescente, divergenza rialzista RSI. Il composito richiede almeno 2 condizioni su 5. Proxy: QQQ per Nasdaq-100, EEM per MSCI Emerging Markets, indice ^STOXX50E per EURO STOXX 50, SPY per S&P 500. Il proxy è un filtro di contesto, non viene usato come prezzo negoziato. Ricerca non validata; nessun PAPER o ordine reale viene attivato.</footer>
+</main>
+<script>
+const names={"QQQ3.MI":"QQQ3","3EML.MI":"3EML","3EUL.MI":"3EUL","3USL.MI":"3USL"};
+const fmt=(x,d=2)=>x==null||!Number.isFinite(Number(x))?"—":Number(x).toFixed(d);
+const pct=x=>x==null?"—":fmt(x)+"%";
+async function load(){
+ const r=await fetch("reports/fast_rotation_predictive.json").then(x=>{if(!x.ok)throw Error("report non ancora generato");return x.json()});
+ document.getElementById("summary").innerHTML=
+  '<div class="card"><div class="k">Aggiornamento UTC</div><div class="v">'+(r.generated_utc||"—").slice(0,16).replace("T"," ")+'</div></div>'+
+  '<div class="card"><div class="k">Strumenti</div><div class="v">'+Object.keys(r.universe||{}).length+'</div><div class="muted">ETP a leva</div></div>'+
+  '<div class="card"><div class="k">Costo round-trip</div><div class="v">30 bps</div><div class="muted">dedotto dai rendimenti medi</div></div>'+
+  '<div class="card"><div class="k">XEON benchmark</div><div class="v">'+(r.cash_benchmark?.status==="OK"?"Disponibile":"Non disponibile")+'</div><div class="muted">Buy & hold '+pct(r.cash_benchmark?.buy_hold_return_pct)+'</div></div>';
+ const audit=r.data_audit||[];
+ document.getElementById("audit").innerHTML=audit.map(x=>'<tr><td><b>'+names[x.symbol]+'</b></td><td>'+x.proxy+'</td><td>'+x.target_bars+'</td><td>'+x.proxy_bars+'</td><td>'+(x.last_target_date||"—")+'</td><td class="'+(x.status==="OK"?"good":"bad")+'">'+x.status+'</td></tr>').join("");
+ document.getElementById("latest").innerHTML=Object.entries(r.universe||{}).map(([s,x])=>{
+  const active=Object.entries(x.latest_signals||{}).filter(([k,v])=>v).map(([k])=>k).join(", ")||"Nessuno";
+  return '<tr><td><b>'+names[s]+'</b></td><td>'+fmt(x.last_close)+'</td><td>'+fmt(x.latest_predictor_score,0)+'</td><td>'+pct(x.proxy_roc5_pct)+'</td><td>'+pct(x.proxy_roc20_pct)+'</td><td>'+active+'</td></tr>';
+ }).join("");
+ const rows=[];
+ for(const [sym,x] of Object.entries(r.universe||{})){
+  if(x.status!=="OK")continue;
+  const h=x.horizons||{};
+  for(const [hor,ind] of Object.entries(h)){
+   for(const [name,stat] of Object.entries(ind)){
+    const oos=stat.samples.find(z=>z.sample==="out_of_sample");
+    rows.push({sym,hor,name,oos});
+   }
+  }
+ }
+ document.getElementById("results").innerHTML=Object.keys(names).map(sym=>{
+  const rr=rows.filter(x=>x.sym===sym);
+  return '<section class="card instrument"><b>'+names[sym]+'</b><div class="tablewrap"><table><thead><tr><th>Orizzonte</th><th>Segnale</th><th>Eventi OOS</th><th>Win rate</th><th>Media netta</th><th>Excess vs base</th></tr></thead><tbody>'+
+  rr.map(x=>'<tr><td>'+x.hor+' sed.</td><td>'+x.name+'</td><td>'+x.oos.events+'</td><td>'+pct(x.oos.hit_rate_pct)+'</td><td class="'+(x.oos.avg_net_return_pct>0?"good":"bad")+'">'+pct(x.oos.avg_net_return_pct)+'</td><td class="'+(x.oos.excess_vs_unconditional_pp>0?"good":"bad")+'">'+pct(x.oos.excess_vs_unconditional_pp)+'</td></tr>').join("")+
+  '</tbody></table></div></section>';
+ }).join("");
+}
+load().catch(e=>{document.getElementById("summary").innerHTML='<div class="card bad">'+e.message+'</div>';});
+</script></body></html>
