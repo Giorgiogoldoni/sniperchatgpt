@@ -301,7 +301,8 @@
       "latest_close": 3.18400002,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 0.6321,
-      "stop_distance_pct": 2.7927
+      "stop_distance_pct": 2.7927,
+      "stop_alert": "OK"
     },
     "CORN.MI": {
       "name": "WisdomTree Corn",
@@ -316,7 +317,8 @@
       "latest_close": 16.17399979,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": -0.2836,
-      "stop_distance_pct": 2.5141
+      "stop_distance_pct": 2.5141,
+      "stop_alert": "OK"
     },
     "COTN.MI": {
       "name": "WisdomTree Cotton",
@@ -331,7 +333,8 @@
       "latest_close": 2.44799995,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 4.1702,
-      "stop_distance_pct": 6.8315
+      "stop_distance_pct": 6.8315,
+      "stop_alert": "OK"
     },
     "ECTN.MI": {
       "name": "WisdomTree Cotton - EUR Daily Hedged",
@@ -346,7 +349,8 @@
       "latest_close": 8.69299984,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": -0.2868,
-      "stop_distance_pct": 1.7683
+      "stop_distance_pct": 1.7683,
+      "stop_alert": "ATTENZIONE"
     },
     "EUUS.MI": {
       "name": "WisdomTree Long USD Short EUR",
@@ -361,7 +365,8 @@
       "latest_close": 61.56000137,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 0.375,
-      "stop_distance_pct": 0.9578
+      "stop_distance_pct": 0.9578,
+      "stop_alert": "URGENTE"
     },
     "LEAD.MI": {
       "name": "LEAD",
@@ -376,7 +381,8 @@
       "latest_close": 14.45199966,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 1.2045,
-      "stop_distance_pct": 2.5366
+      "stop_distance_pct": 2.5366,
+      "stop_alert": "OK"
     },
     "SOYB.MI": {
       "name": "WisdomTree Soybeans",
@@ -391,7 +397,8 @@
       "latest_close": 27.53000069,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 0.7134,
-      "stop_distance_pct": 2.9669
+      "stop_distance_pct": 2.9669,
+      "stop_alert": "OK"
     },
     "XBJF.DE": {
       "name": "WisdomTree Short CNY Long USD",
@@ -406,7 +413,8 @@
       "latest_close": 35.9679985,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 0.7846,
-      "stop_distance_pct": 1.6924
+      "stop_distance_pct": 1.6924,
+      "stop_alert": "ATTENZIONE"
     },
     "3LTS.MI": {
       "name": "GraniteShares 3x Tesla",
@@ -421,7 +429,8 @@
       "latest_close": 1.48839998,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 0.8128,
-      "stop_distance_pct": 25.82
+      "stop_distance_pct": 25.82,
+      "stop_alert": "OK"
     },
     "3TSL.MI": {
       "name": "Leverage Shares 3x Tesla Etp",
@@ -436,7 +445,8 @@
       "latest_close": 6.86399984,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 0.0437,
-      "stop_distance_pct": 27.0146
+      "stop_distance_pct": 27.0146,
+      "stop_alert": "OK"
     },
     "ECRN.MI": {
       "name": "WisdomTree Corn - EUR Daily Hedged",
@@ -451,7 +461,8 @@
       "latest_close": 2.77349997,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": -0.1081,
-      "stop_distance_pct": 1.9941
+      "stop_distance_pct": 1.9941,
+      "stop_alert": "ATTENZIONE"
     },
     "ESOY.MI": {
       "name": "WisdomTree Soybeans - EUR Daily Hedged",
@@ -466,7 +477,8 @@
       "latest_close": 9.75199986,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 0.1335,
-      "stop_distance_pct": 1.3447
+      "stop_distance_pct": 1.3447,
+      "stop_alert": "ATTENZIONE"
     },
     "EUGB.MI": {
       "name": "WisdomTree Long GBP Short EUR",
@@ -481,7 +493,8 @@
       "latest_close": 55.66999817,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 0.0,
-      "stop_distance_pct": 0.1078
+      "stop_distance_pct": 0.1078,
+      "stop_alert": "URGENTE"
     },
     "LCOR.MI": {
       "name": "WisdomTree Corn 2x Daily Leveraged",
@@ -496,7 +509,8 @@
       "latest_close": 0.80419999,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": -1.2039,
-      "stop_distance_pct": 4.1628
+      "stop_distance_pct": 4.1628,
+      "stop_alert": "OK"
     },
     "SEEU.MI": {
       "name": "WisdomTree Short SEK Long EUR",
@@ -511,7 +525,8 @@
       "latest_close": 45.59500122,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 0.0,
-      "stop_distance_pct": 0.2953
+      "stop_distance_pct": 0.2953,
+      "stop_alert": "URGENTE"
     },
     "AIGS.MI": {
       "name": "WisdomTree Softs",
@@ -526,7 +541,8 @@
       "latest_close": 6.59800005,
       "latest_price_date": "2026-12-04",
       "unrealized_return_pct": 0.0,
-      "stop_distance_pct": 1.944
+      "stop_distance_pct": 1.944,
+      "stop_alert": "ATTENZIONE"
     }
   },
   "pending_entries": {
