@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HA + T3 | Cross-market study</title>
+<style>
+:root{color-scheme:light;--bg:#f4f6f9;--panel:#fff;--line:#d7dee8;--muted:#657386;--txt:#182230;--blue:#1769aa;--green:#13865c;--red:#c43e50}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:16px max(14px,calc((100% - 1100px)/2))}main{max-width:1100px;margin:auto;padding:16px 14px 40px}
+h1{font-size:21px;margin:0}h2{font-size:17px;margin:16px 0 8px}.muted{color:var(--muted);font-size:12px}a{color:var(--blue)}
+.card,.notice{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}.notice{background:#fff8e8;border-color:#e6c77e}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.tablewrap{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:9px}
+table{border-collapse:collapse;width:100%;min-width:780px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);font-size:12px;white-space:nowrap}th{background:#edf1f6}
+.good{color:var(--green)}.bad{color:var(--red)}.tag{font-weight:600}
+</style></head><body>
+<header><h1>HEIKIN ASHI + T3 — CONFRONTO TRA MERCATI</h1><div class="muted">Ricerca quantitativa separata · nessun ordine automatico</div>
+<p><a href="fast-rotation-heikin-ashi.html">← Torna al test Fast Rotation</a></p></header>
+<main>
+<div class="notice"><b>Come leggere il test.</b> Il segnale si forma alla chiusura e l'ingresso è simulato all'apertura successiva. Split cronologico 60/40, eventi non sovrapposti, costo round-trip 30 bps. Il dato “excess” confronta gli eventi con un campione regolare non sovrapposto. I risultati giornalieri e a 4 ore sono separati: un rendimento per barra non è confrontabile direttamente tra timeframe.</div>
+<div class="card"><b>Tre segnali a confronto</b>
+<ol><li><b>HA + T3 Cross:</b> HA close incrocia T3 verso l'alto, candela HA verde.</li>
+<li><b>HA + T3 Slope Turn:</b> la pendenza T3 passa da non positiva a positiva, con HA verde.</li>
+<li><b>HA + T3 Acceleration Turn:</b> accelerazione T3 diventa positiva mentre la pendenza resta non positiva; HA verde e HA close in aumento. È il segnale più anticipatore, ma potenzialmente più rumoroso.</li></ol>
+<div class="muted">T3 fissa: periodo 8, volume factor 0,7. Parametri non ottimizzati sul campione.</div></div>
+<div id="summary" class="grid"><div class="card">Caricamento report…</div></div>
+<div id="results"></div>
+<p class="muted">Universo: QQQ, XLK, SMH, GLD, DAX, FEZ, Nvidia, Microsoft, Amazon e Broadcom. Dati Yahoo Finance, aggiornati al termine dell'ultima seduta completa disponibile. Il test è esplorativo: non certifica robustezza futura e non è una raccomandazione operativa.</p>
+</main>
+<script>
+const labels={"QQQ":"Nasdaq 100 ETF","XLK":"Tecnologia USA","SMH":"Semiconduttori","GLD":"Oro","^GDAXI":"DAX","FEZ":"Euro Stoxx 50","NVDA":"Nvidia","MSFT":"Microsoft","AMZN":"Amazon","AVGO":"Broadcom"};
+const signals={"HA_T3_CROSS":"HA + T3 Cross","HA_T3_SLOPE_TURN":"HA + T3 Slope Turn","HA_T3_ACCEL_TURN":"HA + T3 Acceleration Turn"};
+const pct=x=>x==null?"—":Number(x).toFixed(2)+"%";
+const cls=x=>x==null?"":(x>0?"good":"bad");
+function rows(tf,obj){let out="";for(const [sig,hs] of Object.entries(obj?.results||{})){for(const [h,m] of Object.entries(hs||{})){out+='<tr><td>'+signals[sig]+'</td><td>'+h+'</td><td>'+m.events+'</td><td class="'+cls(m.net_avg_pct)+'">'+pct(m.net_avg_pct)+'</td><td class="'+cls(m.excess_pp)+'">'+pct(m.excess_pp)+'</td><td>'+pct(m.hit_rate_pct)+'</td><td>'+pct(m.false_rate_pct)+'</td><td>'+pct(m.delay_net_avg_pct)+'</td></tr>';}}return out;}
+async function load(){
+ const r=await fetch("reports/ha_t3_cross_market.json").then(x=>{if(!x.ok)throw Error("Report non ancora generato");return x.json()});
+ document.getElementById("summary").innerHTML='<div class="card"><b>Aggiornamento UTC</b><div>'+r.generated_utc.slice(0,16).replace("T"," ")+'</div></div><div class="card"><b>Parametri T3</b><div>Periodo '+r.t3.length+' · fattore '+r.t3.volume_factor+'</div></div><div class="card"><b>Costi</b><div>'+r.cost_round_trip_bps+' bps round-trip</div></div><div class="card"><b>Strumenti</b><div>'+Object.keys(r.universe).length+' mercati e titoli</div></div>';
+ document.getElementById("results").innerHTML=Object.entries(r.universe||{}).map(([sym,x])=>{
+  const latest=x.daily?.latest||{};const f4=x.four_hour_fresh?"4h aggiornato":"4h non aggiornato / non disponibile";
+  return '<section class="card"><h2>'+sym+' — '+(x.label||labels[sym]||"")+'</h2><div class="muted">Daily: '+(x.daily?.bars??"—")+' barre · OOS dal '+(x.daily?.oos_start??"—")+' · 4h: '+(x.four_hour?.bars??"—")+' barre · '+f4+' · ultima barra 4h: '+(x.four_hour_last_bar??"—")+'</div><h3>Giornaliero · orizzonte in sedute</h3><div class="tablewrap"><table><thead><tr><th>Segnale</th><th>Barre</th><th>Eventi OOS</th><th>Netto medio</th><th>Excess vs calendario</th><th>Hit rate</th><th>Falsi segnali</th><th>Netto con 1 barra di ritardo</th></tr></thead><tbody>'+rows("daily",x.daily)+'</tbody></table></div><h3>4 ore · orizzonte in barre da 4h</h3><div class="tablewrap"><table><thead><tr><th>Segnale</th><th>Barre</th><th>Eventi OOS</th><th>Netto medio</th><th>Excess vs calendario</th><th>Hit rate</th><th>Falsi segnali</th><th>Netto con 1 barra di ritardo</th></tr></thead><tbody>'+rows("4h",x.four_hour)+'</tbody></table></div><div class="muted">Segnale attuale daily: cross '+(latest.cross?"SÌ":"no")+' · slope turn '+(latest.slope_turn?"SÌ":"no")+' · acceleration turn '+(latest.accel_turn?"SÌ":"no")+' · pendenza T3 '+(latest.t3_slope_pct??"—")+'%</div></section>';
+ }).join("");
+}
+load().catch(e=>document.getElementById("summary").innerHTML='<div class="card bad">'+e.message+'</div>');
+</script></body></html>
