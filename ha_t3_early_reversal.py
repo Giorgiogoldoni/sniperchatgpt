@@ -44,7 +44,7 @@ def enrich(frame):
     d["EARLY_ACCEL"]=(accel>0)&(accel.shift(1)<=0)&(slope<=0)&d.HA_GREEN&(ha_c>ha_c.shift())
     return d
 
-def summarize(signal,d,h,cost_bps):
+def summarize(signal,d,h,cost_bps,allowed=None):
     # Signal at close; enter next open, exit at close after h bars.
     fwd=d.Close.shift(-h)/d.Open.shift(-1)-1
     future_high=d.High.shift(-1).rolling(h,min_periods=h).max().shift(-(h-1))
@@ -53,11 +53,12 @@ def summarize(signal,d,h,cost_bps):
     mae=future_low/d.Open.shift(-1)-1
     split=int(len(d)*0.60); idx=[]; next_i=split
     s=signal.fillna(False).to_numpy()
+    permit=np.ones(len(d),dtype=bool) if allowed is None else pd.Series(allowed,index=d.index).fillna(False).to_numpy(dtype=bool)
     for i in range(split,len(d)-h-1):
-        if s[i] and np.isfinite(fwd.iloc[i]) and i>=next_i:
+        if s[i] and permit[i] and np.isfinite(fwd.iloc[i]) and i>=next_i:
             idx.append(i); next_i=i+h
     split=int(len(d)*0.60)
-    base_idx=[i for i in range(split,len(d)-h-1,h) if np.isfinite(fwd.iloc[i])]
+    base_idx=[i for i in range(split,len(d)-h-1,h) if permit[i] and np.isfinite(fwd.iloc[i])]
     if not idx: return {"events":0,"baseline_events":len(base_idx),"net_avg_pct":None,"median_net_pct":None,"hit_rate_pct":None,"false_rate_pct":None,"avg_mfe_pct":None,"avg_mae_pct":None,"baseline_net_pct":None,"excess_pp":None}
     raw=fwd.iloc[idx].to_numpy(); base=fwd.iloc[base_idx].to_numpy(); cost=cost_bps/10000
     return {"events":len(idx),"baseline_events":len(base_idx),"net_avg_pct":round((raw.mean()-cost)*100,3),
@@ -80,6 +81,18 @@ def evaluate(frame):
     for name,b in BANDS.items():
         sig=raw&(d.DIST_ATR>=b["low"])&(d.DIST_ATR<=b["high"])
         result[name]={str(h):{str(c):summarize(sig,d,h,c) for c in COSTS} for h in HORIZONS}
+    # Ex-post regime diagnostics use only information available at signal close.
+    ema50=ema(d.Close,50)
+    up=(d.Close>ema50)&(ema50>ema50.shift(20))
+    down=(d.Close<ema50)&(ema50<ema50.shift(20))
+    regimes={"bull":up,"bear":down,"sideways":~(up|down)}
+    result["regimes"]={}
+    for regime,mask in regimes.items():
+        result["regimes"][regime]={}
+        for variant,sig in (("accel_ha_only",raw),
+                            ("early_near_t3",raw&(d.DIST_ATR>=BANDS["early_near_t3"]["low"])&(d.DIST_ATR<=BANDS["early_near_t3"]["high"])),
+                            ("near_t3",raw&(d.DIST_ATR>=BANDS["near_t3"]["low"])&(d.DIST_ATR<=BANDS["near_t3"]["high"]))):
+            result["regimes"][regime][variant]={str(h):{str(c):summarize(sig,d,h,c,allowed=mask) for c in COSTS} for h in HORIZONS}
     return {"status":"OK","bars":len(d),"oos_start":str(d.index[split]),
             "last_bar":str(d.index[-1]),"last_signal":bool(raw.iloc[-1]),
             "last_distance_atr":round(float(d.DIST_ATR.iloc[-1]),3),
