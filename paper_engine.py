@@ -84,6 +84,21 @@ def process_bar(state, symbol, instrument, date, row, config):
             "action":"BUY_PAPER_NEXT_OPEN","reason":entry_reason(row)
         })
 
+def update_position_mark(pos, close, date):
+    """Update latest observed close and derive distance-to-stop alert."""
+    close=float(close)
+    if not math.isfinite(close) or close<=0:
+        return
+    entry=float(pos["entry_price"])
+    stop=float(pos["stop_price"])
+    pos["latest_close"]=round(close,8)
+    pos["latest_price_date"]=str(pd.Timestamp(date).date())
+    pos["unrealized_return_pct"]=round((close/entry-1)*100,4)
+    distance=(close/stop-1)*100
+    pos["stop_distance_pct"]=round(distance,4)
+    pos["stop_alert"]="URGENTE" if distance<=1 else ("ATTENZIONE" if distance<=2 else "OK")
+
+
 def process_frame(state, symbol, instrument, frame, config):
     if len(frame)<int(config["minimum_bars"]):
         return {"symbol":symbol,"status":"SKIPPED","reason":f"storico insufficiente: {len(frame)} barre"}
@@ -108,10 +123,7 @@ def process_frame(state, symbol, instrument, frame, config):
     latest_close=float(df.iloc[-1]["Close"])
     pos=state["positions"].get(symbol)
     if pos and math.isfinite(latest_close) and latest_close>0:
-        pos["latest_close"]=round(latest_close,8)
-        pos["latest_price_date"]=latest_date
-        pos["unrealized_return_pct"]=round((latest_close/float(pos["entry_price"])-1)*100,4)
-        pos["stop_distance_pct"]=round((latest_close/float(pos["stop_price"])-1)*100,4)
+        update_position_mark(pos,latest_close,latest_date)
     return {"symbol":symbol,"status":"OK","bars_processed":processed,"latest_date":latest_date}
 
 def write_outputs(state):
@@ -123,6 +135,7 @@ def write_outputs(state):
         "closed_trades":len(state["trades"]),"signals_total":len(state["signals"]),
         "latest_signals":state["signals"][-50:],"open_positions":state["positions"],
         "last_processed_by_symbol":{s:state.get("last_processed",{}).get(s) for s in state["positions"]},
+        "stop_alerts":{level:sum(1 for p in state["positions"].values() if p.get("stop_alert")==level) for level in ("URGENTE","ATTENZIONE","OK")},
         "updated_at_utc":pd.Timestamp.now(tz="UTC").isoformat()
     }
     SUMMARY_PATH.write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
