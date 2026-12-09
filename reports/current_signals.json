@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-08T21:50:46.991452+00:00",
+  "generated_utc": "2026-12-09T02:10:56.405092+00:00",
   "as_of_timezone": "Europe/Rome",
   "paper_only": true,
-  "signal_count": 4,
+  "signal_count": 2,
   "signals": [
     {
       "engine": "MR",
@@ -19,20 +19,6 @@
       "reason": "Close sotto Bollinger inferiore e RSI(2) ≤ 10"
     },
     {
-      "engine": "MR",
-      "variant": "MR-C",
-      "symbol": "5BTS.MI",
-      "name": "WisdomTree BTP 10Y 5x Daily Short",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-12-08",
-      "reference_close": 9.029,
-      "atr14": 0.19219,
-      "entry_timing": "Prossima apertura",
-      "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
-      "allocation": "100% teorico",
-      "reason": "Close sotto Bollinger inferiore e RSI(2) ≤ 10; Walking inferiore confermato"
-    },
-    {
       "engine": "TF",
       "variant": "Donchian20 + Walking",
       "symbol": "3BUL.MI",
@@ -41,19 +27,6 @@
       "signal_date": "2026-12-07",
       "reference_close": 73.330002,
       "atr14": 0.410234,
-      "entry_timing": "Prossima apertura",
-      "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
-      "reason": "Close sopra Donchian 20 e Walking attivo"
-    },
-    {
-      "engine": "TF",
-      "variant": "Donchian20 + Walking",
-      "symbol": "SMST.MI",
-      "name": "Leverage Shares -3x Short MicroStrategy Etp",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-12-08",
-      "reference_close": 4.0105,
-      "atr14": 0.532267,
       "entry_timing": "Prossima apertura",
       "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
       "reason": "Close sopra Donchian 20 e Walking attivo"
