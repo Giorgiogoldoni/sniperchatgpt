@@ -314,11 +314,11 @@
       "stop_price": 15.777334438714828,
       "holding_sessions": 5,
       "walking_false_streak": 0,
-      "latest_close": 15.92000008,
-      "latest_price_date": "2026-12-08",
-      "unrealized_return_pct": -1.8496,
-      "stop_distance_pct": 0.9042,
-      "stop_alert": "URGENTE"
+      "latest_close": 16.09399986,
+      "latest_price_date": "2026-12-07",
+      "unrealized_return_pct": -0.7768,
+      "stop_distance_pct": 2.0071,
+      "stop_alert": "OK"
     },
     "COTN.MI": {
       "name": "WisdomTree Cotton",
@@ -330,10 +330,10 @@
       "stop_price": 2.291459378315634,
       "holding_sessions": 6,
       "walking_false_streak": 0,
-      "latest_close": 2.43000007,
-      "latest_price_date": "2026-12-08",
-      "unrealized_return_pct": 3.4043,
-      "stop_distance_pct": 6.046,
+      "latest_close": 2.46700001,
+      "latest_price_date": "2026-12-07",
+      "unrealized_return_pct": 4.9787,
+      "stop_distance_pct": 7.6606,
       "stop_alert": "OK"
     },
     "ECTN.MI": {
@@ -378,10 +378,10 @@
       "stop_price": 14.094474953791199,
       "holding_sessions": 5,
       "walking_false_streak": 0,
-      "latest_close": 14.34599972,
-      "latest_price_date": "2026-12-08",
-      "unrealized_return_pct": 0.4622,
-      "stop_distance_pct": 1.7846,
+      "latest_close": 14.30799961,
+      "latest_price_date": "2026-12-07",
+      "unrealized_return_pct": 0.1961,
+      "stop_distance_pct": 1.515,
       "stop_alert": "ATTENZIONE"
     },
     "XBJF.DE": {
@@ -410,11 +410,11 @@
       "stop_price": 2.7192761214818297,
       "holding_sessions": 4,
       "walking_false_streak": 0,
-      "latest_close": 2.73699999,
-      "latest_price_date": "2026-12-08",
-      "unrealized_return_pct": -1.4227,
-      "stop_distance_pct": 0.6518,
-      "stop_alert": "URGENTE"
+      "latest_close": 2.76349998,
+      "latest_price_date": "2026-12-07",
+      "unrealized_return_pct": -0.4682,
+      "stop_distance_pct": 1.6263,
+      "stop_alert": "ATTENZIONE"
     },
     "ESOY.MI": {
       "name": "WisdomTree Soybeans - EUR Daily Hedged",
@@ -458,11 +458,11 @@
       "stop_price": 0.7720604542713888,
       "holding_sessions": 4,
       "walking_false_streak": 2,
-      "latest_close": 0.78060001,
-      "latest_price_date": "2026-12-08",
-      "unrealized_return_pct": -4.1032,
-      "stop_distance_pct": 1.1061,
-      "stop_alert": "ATTENZIONE"
+      "latest_close": 0.79799998,
+      "latest_price_date": "2026-12-07",
+      "unrealized_return_pct": -1.9656,
+      "stop_distance_pct": 3.3598,
+      "stop_alert": "OK"
     },
     "SEEU.MI": {
       "name": "WisdomTree Short SEK Long EUR",
@@ -490,10 +490,10 @@
       "stop_price": 115.40431036966545,
       "holding_sessions": 2,
       "walking_false_streak": 0,
-      "latest_close": 118.97000122,
-      "latest_price_date": "2026-12-08",
-      "unrealized_return_pct": 0.822,
-      "stop_distance_pct": 3.0897,
+      "latest_close": 117.87000275,
+      "latest_price_date": "2026-12-07",
+      "unrealized_return_pct": -0.1102,
+      "stop_distance_pct": 2.1366,
       "stop_alert": "OK"
     }
   },
