@@ -16,15 +16,16 @@ on:
       - '.github/workflows/paper.yml'
   workflow_dispatch:
   schedule:
-    # I due trigger UTC sono filtrati in base all'ora Europe/Rome:
-    # uno solo dei due corrisponde alle 12:00 locali, sia in estate sia in inverno.
+    # I due trigger UTC sono filtrati in base all'ora Europe/Rome per lo slot di mezzogiorno.
     - cron: '0 10 * * 1-5'
     - cron: '0 11 * * 1-5'
+    # Esecuzione serale indipendente: 22:10 UTC (23:10 in Italia in inverno).
+    - cron: '10 22 * * 1-5'
     - cron: '45 16 * * 1-5' # post-chiusura Europa
 
 concurrency:
   group: sniperchatgpt-paper-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -37,15 +38,15 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Gate scheduled run to 12:00 Europe/Rome
+      - name: Gate scheduled run to noon or evening refresh
         id: rome_noon
         if: ${{ github.event_name == 'schedule' }}
         env:
           GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
         run: |
           hour="$(TZ=Europe/Rome date +'%H')"
-          # Keep the separate post-Europe-close refresh; gate only the two noon candidates.
-          if [ "$GITHUB_EVENT_SCHEDULE" = "45 16 * * 1-5" ] || [ "$hour" = "12" ]; then
+          # The evening and post-close triggers always run; only the two noon candidates are filtered.
+          if [ "$GITHUB_EVENT_SCHEDULE" = "45 16 * * 1-5" ] || [ "$GITHUB_EVENT_SCHEDULE" = "10 22 * * 1-5" ] || [ "$hour" = "12" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
             echo "run=false" >> "$GITHUB_OUTPUT"
@@ -69,7 +70,7 @@ jobs:
           GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: |
-          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$GITHUB_EVENT_SCHEDULE" != "45 16 * * 1-5" ]; then
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$GITHUB_EVENT_SCHEDULE" != "45 16 * * 1-5" ] && [ "$GITHUB_EVENT_SCHEDULE" != "10 22 * * 1-5" ]; then
             seconds=$(python -c 'from datetime import datetime; from zoneinfo import ZoneInfo; n=datetime.now(ZoneInfo("Europe/Rome")); d=n.replace(hour=13,minute=0,second=0,microsecond=0); print(max(1,int((d-n).total_seconds())))')
             timeout --signal=TERM --kill-after=10s "${seconds}s" python run.py
           else
@@ -84,7 +85,7 @@ jobs:
           GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: |
-          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$GITHUB_EVENT_SCHEDULE" != "45 16 * * 1-5" ] && [ "$(TZ=Europe/Rome date +'%H')" -ge 13 ]; then
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$GITHUB_EVENT_SCHEDULE" != "45 16 * * 1-5" ] && [ "$GITHUB_EVENT_SCHEDULE" != "10 22 * * 1-5" ] && [ "$(TZ=Europe/Rome date +'%H')" -ge 13 ]; then
             echo "13:00 Europe/Rome deadline reached; not publishing a late noon result."
             exit 0
           fi
