@@ -1,8 +1,8 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-09T02:11:25.294599+00:00",
-  "expected_last_market_date": "2026-12-08",
-  "observed_last_market_date": "2026-12-07",
+  "run_at_utc": "2026-12-10T06:29:19.569191+00:00",
+  "expected_last_market_date": "2026-12-09",
+  "observed_last_market_date": "2026-12-08",
   "market_data_freshness": "STALE_OR_HOLIDAY",
   "universe_total": 311,
   "status_counts": {
@@ -16,16 +16,16 @@
       "skipped": 12,
       "errors": 0,
       "signals_cumulative": 4,
-      "pending_entries": 1,
-      "open_positions": 1
+      "pending_entries": 0,
+      "open_positions": 2
     },
     "LEVA_SHORT": {
       "universe": 86,
       "ok": 76,
       "skipped": 10,
       "errors": 0,
-      "signals_cumulative": 6,
-      "pending_entries": 2,
+      "signals_cumulative": 7,
+      "pending_entries": 3,
       "open_positions": 4
     },
     "MATERIE_PRIME_1X": {
@@ -57,9 +57,9 @@
     }
   },
   "signals_pending": [
-    "3BUL.MI",
     "3SMI.MI",
-    "SMST.MI"
+    "SMST.MI",
+    "GBEU.MI"
   ],
   "last_completed_market_date": "2026-12-08",
   "open_positions": [
@@ -75,7 +75,8 @@
     "EUGB.MI",
     "LCOR.MI",
     "SEEU.MI",
-    "3BTL.MI"
+    "3BTL.MI",
+    "3BUL.MI"
   ],
   "skipped_or_errors": [
     {
@@ -129,7 +130,7 @@
     {
       "symbol": "3LMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 4 barre",
+      "reason": "storico insufficiente: 5 barre",
       "category": "LEVA_LONG"
     },
     {
@@ -141,13 +142,13 @@
     {
       "symbol": "3LNF.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 4 barre",
+      "reason": "storico insufficiente: 5 barre",
       "category": "LEVA_LONG"
     },
     {
       "symbol": "3OIS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 4 barre",
+      "reason": "storico insufficiente: 5 barre",
       "category": "MATERIE_PRIME_SHORT"
     },
     {
@@ -171,7 +172,7 @@
     {
       "symbol": "3SMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 4 barre",
+      "reason": "storico insufficiente: 5 barre",
       "category": "LEVA_SHORT"
     },
     {

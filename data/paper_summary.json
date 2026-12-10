@@ -1,10 +1,10 @@
 {
   "paper_only": true,
-  "positions_open": 13,
+  "positions_open": 14,
   "pending_entries": 3,
-  "pending_exits": 1,
+  "pending_exits": 2,
   "closed_trades": 4,
-  "signals_total": 20,
+  "signals_total": 21,
   "latest_signals": [
     {
       "symbol": "AIGG.MI",
@@ -265,6 +265,19 @@
       "stop_reference_close_estimate": 2.94596583,
       "action": "BUY_PAPER_NEXT_OPEN",
       "reason": "Close 4.0105 sopra Donchian20 3.7325; Walking attivo (almeno 2 delle ultime 3 sedute); ATR14 0.5323."
+    },
+    {
+      "symbol": "GBEU.MI",
+      "name": "WisdomTree Short GBP Long EUR",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-12-08",
+      "close": 32.34500122,
+      "donchian20": 32.31999969,
+      "walking": true,
+      "atr14": 0.00862188,
+      "stop_reference_close_estimate": 32.32775746,
+      "action": "BUY_PAPER_NEXT_OPEN",
+      "reason": "Close 32.3450 sopra Donchian20 32.3200; Walking attivo (almeno 2 delle ultime 3 sedute); ATR14 0.0086."
     }
   ],
   "open_positions": {
@@ -276,10 +289,10 @@
       "entry_price": 3.1640000343322754,
       "initial_atr": 0.03325214308759807,
       "stop_price": 3.0974957481570793,
-      "holding_sessions": 5,
-      "walking_false_streak": 1,
+      "holding_sessions": 6,
+      "walking_false_streak": 2,
       "latest_close": 3.16799998,
-      "latest_price_date": "2026-12-07",
+      "latest_price_date": "2026-12-08",
       "unrealized_return_pct": 0.1264,
       "stop_distance_pct": 2.2762,
       "stop_alert": "OK"
@@ -294,11 +307,11 @@
       "stop_price": 15.777334438714828,
       "holding_sessions": 5,
       "walking_false_streak": 0,
-      "latest_close": 16.09399986,
-      "latest_price_date": "2026-12-07",
-      "unrealized_return_pct": -0.7768,
-      "stop_distance_pct": 2.0071,
-      "stop_alert": "OK"
+      "latest_close": 15.92000008,
+      "latest_price_date": "2026-12-08",
+      "unrealized_return_pct": -1.8496,
+      "stop_distance_pct": 0.9042,
+      "stop_alert": "URGENTE"
     },
     "COTN.MI": {
       "name": "WisdomTree Cotton",
@@ -310,10 +323,10 @@
       "stop_price": 2.291459378315634,
       "holding_sessions": 6,
       "walking_false_streak": 0,
-      "latest_close": 2.46700001,
-      "latest_price_date": "2026-12-07",
-      "unrealized_return_pct": 4.9787,
-      "stop_distance_pct": 7.6606,
+      "latest_close": 2.43000007,
+      "latest_price_date": "2026-12-08",
+      "unrealized_return_pct": 3.4043,
+      "stop_distance_pct": 6.046,
       "stop_alert": "OK"
     },
     "ECTN.MI": {
@@ -324,10 +337,10 @@
       "entry_price": 8.718000411987305,
       "initial_atr": 0.08802510085069784,
       "stop_price": 8.54195021028591,
-      "holding_sessions": 4,
+      "holding_sessions": 5,
       "walking_false_streak": 0,
       "latest_close": 8.82699966,
-      "latest_price_date": "2026-12-07",
+      "latest_price_date": "2026-12-08",
       "unrealized_return_pct": 1.2503,
       "stop_distance_pct": 3.3371,
       "stop_alert": "OK"
@@ -340,10 +353,10 @@
       "entry_price": 61.33000183105469,
       "initial_atr": 0.1770161837883686,
       "stop_price": 60.97596946347795,
-      "holding_sessions": 5,
+      "holding_sessions": 6,
       "walking_false_streak": 0,
       "latest_close": 61.56000137,
-      "latest_price_date": "2026-12-07",
+      "latest_price_date": "2026-12-08",
       "unrealized_return_pct": 0.375,
       "stop_distance_pct": 0.9578,
       "stop_alert": "URGENTE"
@@ -358,10 +371,10 @@
       "stop_price": 14.094474953791199,
       "holding_sessions": 5,
       "walking_false_streak": 0,
-      "latest_close": 14.30799961,
-      "latest_price_date": "2026-12-07",
-      "unrealized_return_pct": 0.1961,
-      "stop_distance_pct": 1.515,
+      "latest_close": 14.34599972,
+      "latest_price_date": "2026-12-08",
+      "unrealized_return_pct": 0.4622,
+      "stop_distance_pct": 1.7846,
       "stop_alert": "ATTENZIONE"
     },
     "XBJF.DE": {
@@ -372,12 +385,12 @@
       "entry_price": 35.6879997253418,
       "initial_atr": 0.15930165501302318,
       "stop_price": 35.36939641531575,
-      "holding_sessions": 5,
+      "holding_sessions": 6,
       "walking_false_streak": 0,
-      "latest_close": 35.87799835,
-      "latest_price_date": "2026-12-07",
-      "unrealized_return_pct": 0.5324,
-      "stop_distance_pct": 1.438,
+      "latest_close": 35.94200134,
+      "latest_price_date": "2026-12-08",
+      "unrealized_return_pct": 0.7117,
+      "stop_distance_pct": 1.6189,
       "stop_alert": "ATTENZIONE"
     },
     "ECRN.MI": {
@@ -390,11 +403,11 @@
       "stop_price": 2.7192761214818297,
       "holding_sessions": 4,
       "walking_false_streak": 0,
-      "latest_close": 2.76349998,
-      "latest_price_date": "2026-12-07",
-      "unrealized_return_pct": -0.4682,
-      "stop_distance_pct": 1.6263,
-      "stop_alert": "ATTENZIONE"
+      "latest_close": 2.73699999,
+      "latest_price_date": "2026-12-08",
+      "unrealized_return_pct": -1.4227,
+      "stop_distance_pct": 0.6518,
+      "stop_alert": "URGENTE"
     },
     "ESOY.MI": {
       "name": "WisdomTree Soybeans - EUR Daily Hedged",
@@ -404,10 +417,10 @@
       "entry_price": 9.73900032043457,
       "initial_atr": 0.058198369475099036,
       "stop_price": 9.622603581484372,
-      "holding_sessions": 2,
+      "holding_sessions": 3,
       "walking_false_streak": 0,
       "latest_close": 9.75199986,
-      "latest_price_date": "2026-12-07",
+      "latest_price_date": "2026-12-08",
       "unrealized_return_pct": 0.1335,
       "stop_distance_pct": 1.3447,
       "stop_alert": "ATTENZIONE"
@@ -420,10 +433,10 @@
       "entry_price": 55.66999816894531,
       "initial_atr": 0.029968847109102408,
       "stop_price": 55.610060474727106,
-      "holding_sessions": 3,
+      "holding_sessions": 4,
       "walking_false_streak": 0,
       "latest_close": 55.66999817,
-      "latest_price_date": "2026-12-07",
+      "latest_price_date": "2026-12-08",
       "unrealized_return_pct": 0.0,
       "stop_distance_pct": 0.1078,
       "stop_alert": "URGENTE"
@@ -438,11 +451,11 @@
       "stop_price": 0.7720604542713888,
       "holding_sessions": 4,
       "walking_false_streak": 2,
-      "latest_close": 0.79799998,
-      "latest_price_date": "2026-12-07",
-      "unrealized_return_pct": -1.9656,
-      "stop_distance_pct": 3.3598,
-      "stop_alert": "OK"
+      "latest_close": 0.78060001,
+      "latest_price_date": "2026-12-08",
+      "unrealized_return_pct": -4.1032,
+      "stop_distance_pct": 1.1061,
+      "stop_alert": "ATTENZIONE"
     },
     "SEEU.MI": {
       "name": "WisdomTree Short SEK Long EUR",
@@ -452,10 +465,10 @@
       "entry_price": 45.595001220703125,
       "initial_atr": 0.06713224076958108,
       "stop_price": 45.46073673916396,
-      "holding_sessions": 3,
+      "holding_sessions": 4,
       "walking_false_streak": 0,
       "latest_close": 45.59500122,
-      "latest_price_date": "2026-12-07",
+      "latest_price_date": "2026-12-08",
       "unrealized_return_pct": 0.0,
       "stop_distance_pct": 0.2953,
       "stop_alert": "URGENTE"
@@ -470,32 +483,49 @@
       "stop_price": 115.40431036966545,
       "holding_sessions": 2,
       "walking_false_streak": 0,
-      "latest_close": 117.87000275,
-      "latest_price_date": "2026-12-07",
-      "unrealized_return_pct": -0.1102,
-      "stop_distance_pct": 2.1366,
+      "latest_close": 118.97000122,
+      "latest_price_date": "2026-12-08",
+      "unrealized_return_pct": 0.822,
+      "stop_distance_pct": 3.0897,
       "stop_alert": "OK"
+    },
+    "3BUL.MI": {
+      "name": "WisdomTree Bund 10Y 3x Daily Leveraged",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-07",
+      "entry_date": "2026-12-08",
+      "entry_price": 73.33000183105469,
+      "initial_atr": 0.41023419990655263,
+      "stop_price": 72.50953343124158,
+      "holding_sessions": 1,
+      "walking_false_streak": 0,
+      "latest_close": 73.33000183,
+      "latest_price_date": "2026-12-08",
+      "unrealized_return_pct": 0.0,
+      "stop_distance_pct": 1.1315,
+      "stop_alert": "ATTENZIONE"
     }
   },
   "last_processed_by_symbol": {
-    "AIGG.MI": "2026-12-07",
+    "AIGG.MI": "2026-12-08",
     "CORN.MI": "2026-12-08",
     "COTN.MI": "2026-12-08",
-    "ECTN.MI": "2026-12-07",
-    "EUUS.MI": "2026-12-07",
+    "ECTN.MI": "2026-12-08",
+    "EUUS.MI": "2026-12-08",
     "LEAD.MI": "2026-12-08",
-    "XBJF.DE": "2026-12-07",
+    "XBJF.DE": "2026-12-08",
     "ECRN.MI": "2026-12-08",
-    "ESOY.MI": "2026-12-07",
-    "EUGB.MI": "2026-12-07",
+    "ESOY.MI": "2026-12-08",
+    "EUGB.MI": "2026-12-08",
     "LCOR.MI": "2026-12-08",
-    "SEEU.MI": "2026-12-07",
-    "3BTL.MI": "2026-12-08"
+    "SEEU.MI": "2026-12-08",
+    "3BTL.MI": "2026-12-08",
+    "3BUL.MI": "2026-12-08"
   },
   "stop_alerts": {
-    "URGENTE": 3,
-    "ATTENZIONE": 4,
-    "OK": 6
+    "URGENTE": 5,
+    "ATTENZIONE": 5,
+    "OK": 4
   },
-  "updated_at_utc": "2026-12-09T02:11:25.294599+00:00"
+  "updated_at_utc": "2026-12-10T06:29:19.569191+00:00"
 }
