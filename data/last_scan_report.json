@@ -1,9 +1,9 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-10T10:21:07.138027+00:00",
-  "expected_last_market_date": "2026-12-09",
+  "run_at_utc": "2026-12-11T08:16:12.119514+00:00",
+  "expected_last_market_date": "2026-12-10",
   "observed_last_market_date": "2026-12-09",
-  "market_data_freshness": "OK",
+  "market_data_freshness": "STALE_OR_HOLIDAY",
   "universe_total": 311,
   "status_counts": {
     "OK": 284,
