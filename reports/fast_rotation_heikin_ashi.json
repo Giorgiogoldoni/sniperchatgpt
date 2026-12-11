@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T10:27:14.259524+00:00",
+  "generated_utc": "2026-12-11T03:24:32.909161+00:00",
   "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
   "cost_bps_round_trip": 30,
   "method": "Daily and 5-hour bars on common intraday-available period; 5-hour bars aggregate consecutive hourly observations within each session in groups of five. HA color flip and HA-close/T3 bullish cross; signal at bar close, entry next bar open; chronological 60/40 split; non-overlapping OOS events.",
@@ -210,12 +210,12 @@
         "start": "2024-01-25",
         "end": "2026-12-09"
       },
-      "intraday_last_bar": "2026-12-09 17:00:00",
+      "intraday_last_bar": "2026-12-10 17:00:00",
       "intraday_age_days": 1,
       "intraday_fresh": true,
       "daily_current_last_bar": "2026-12-09 00:00:00",
-      "hourly_bars": 6541,
-      "five_hour_bars": 1456
+      "hourly_bars": 6550,
+      "five_hour_bars": 1458
     },
     "3EML.MI": {
       "name": "3EML",
@@ -423,19 +423,19 @@
         "start": "2024-01-25",
         "end": "2026-12-09"
       },
-      "intraday_last_bar": "2026-12-09 17:00:00",
+      "intraday_last_bar": "2026-12-10 17:00:00",
       "intraday_age_days": 1,
       "intraday_fresh": true,
       "daily_current_last_bar": "2026-12-09 00:00:00",
-      "hourly_bars": 5249,
-      "five_hour_bars": 1339
+      "hourly_bars": 5257,
+      "five_hour_bars": 1341
     },
     "3EUL.MI": {
       "name": "3EUL",
       "daily": {
         "status": "OK",
-        "bars": 530,
-        "first_bar": "2024-03-27 00:00:00",
+        "bars": 529,
+        "first_bar": "2024-03-28 00:00:00",
         "last_bar": "2026-05-08 00:00:00",
         "oos_start": "2025-07-02 00:00:00",
         "results": {
@@ -534,51 +534,51 @@
       },
       "five_hour": {
         "status": "OK",
-        "bars": 1081,
-        "first_bar": "2024-02-27 13:00:00",
+        "bars": 1079,
+        "first_bar": "2024-02-28 14:00:00",
         "last_bar": "2026-05-08 17:00:00",
-        "oos_start": "2025-06-25 14:00:00",
+        "oos_start": "2025-06-25 17:00:00",
         "results": {
           "HA_COLOR_FLIP": {
             "1": {
-              "events": 235,
-              "net_avg_pct": -0.45,
-              "median_net_pct": -0.338,
-              "hit_rate_pct": 38.3,
-              "false_rate_pct": 61.7,
-              "baseline_net_pct": -0.334,
-              "excess_pp": -0.116,
-              "delay_net_avg_pct": -0.399
+              "events": 234,
+              "net_avg_pct": -0.446,
+              "median_net_pct": -0.337,
+              "hit_rate_pct": 38.46,
+              "false_rate_pct": 61.54,
+              "baseline_net_pct": -0.332,
+              "excess_pp": -0.114,
+              "delay_net_avg_pct": -0.393
             },
             "2": {
-              "events": 133,
-              "net_avg_pct": -0.58,
-              "median_net_pct": -0.653,
-              "hit_rate_pct": 42.11,
-              "false_rate_pct": 57.89,
-              "baseline_net_pct": -0.33,
-              "excess_pp": -0.25,
-              "delay_net_avg_pct": -0.294
+              "events": 132,
+              "net_avg_pct": -0.569,
+              "median_net_pct": -0.649,
+              "hit_rate_pct": 42.42,
+              "false_rate_pct": 57.58,
+              "baseline_net_pct": -0.155,
+              "excess_pp": -0.414,
+              "delay_net_avg_pct": -0.305
             },
             "3": {
-              "events": 106,
-              "net_avg_pct": -0.023,
-              "median_net_pct": -0.015,
-              "hit_rate_pct": 49.06,
-              "false_rate_pct": 50.94,
-              "baseline_net_pct": 0.011,
-              "excess_pp": -0.034,
-              "delay_net_avg_pct": -0.447
+              "events": 105,
+              "net_avg_pct": -0.032,
+              "median_net_pct": -0.021,
+              "hit_rate_pct": 48.57,
+              "false_rate_pct": 51.43,
+              "baseline_net_pct": -0.172,
+              "excess_pp": 0.14,
+              "delay_net_avg_pct": -0.473
             },
             "5": {
-              "events": 67,
-              "net_avg_pct": -0.426,
-              "median_net_pct": -0.089,
-              "hit_rate_pct": 49.25,
-              "false_rate_pct": 50.75,
-              "baseline_net_pct": -0.063,
-              "excess_pp": -0.363,
-              "delay_net_avg_pct": -0.061
+              "events": 66,
+              "net_avg_pct": -0.481,
+              "median_net_pct": -0.439,
+              "hit_rate_pct": 46.97,
+              "false_rate_pct": 53.03,
+              "baseline_net_pct": -0.195,
+              "excess_pp": -0.286,
+              "delay_net_avg_pct": -0.131
             }
           },
           "HA_T3_CROSS": {
@@ -588,8 +588,8 @@
               "median_net_pct": -0.342,
               "hit_rate_pct": 41.94,
               "false_rate_pct": 58.06,
-              "baseline_net_pct": -0.334,
-              "excess_pp": -0.223,
+              "baseline_net_pct": -0.332,
+              "excess_pp": -0.226,
               "delay_net_avg_pct": -0.587
             },
             "2": {
@@ -598,8 +598,8 @@
               "median_net_pct": -0.49,
               "hit_rate_pct": 45.16,
               "false_rate_pct": 54.84,
-              "baseline_net_pct": -0.33,
-              "excess_pp": 0.019,
+              "baseline_net_pct": -0.155,
+              "excess_pp": -0.156,
               "delay_net_avg_pct": 0.101
             },
             "3": {
@@ -608,8 +608,8 @@
               "median_net_pct": 0.142,
               "hit_rate_pct": 50.0,
               "false_rate_pct": 50.0,
-              "baseline_net_pct": 0.011,
-              "excess_pp": 0.359,
+              "baseline_net_pct": -0.172,
+              "excess_pp": 0.543,
               "delay_net_avg_pct": -0.784
             },
             "5": {
@@ -618,8 +618,8 @@
               "median_net_pct": -0.143,
               "hit_rate_pct": 50.0,
               "false_rate_pct": 50.0,
-              "baseline_net_pct": -0.063,
-              "excess_pp": 0.066,
+              "baseline_net_pct": -0.195,
+              "excess_pp": 0.198,
               "delay_net_avg_pct": 0.192
             }
           }
@@ -633,15 +633,15 @@
         }
       },
       "common_period": {
-        "start": "2024-01-29",
+        "start": "2024-01-30",
         "end": "2026-05-08"
       },
       "intraday_last_bar": "2026-05-08 17:00:00",
-      "intraday_age_days": 216,
+      "intraday_age_days": 217,
       "intraday_fresh": false,
       "daily_current_last_bar": "2026-12-09 00:00:00",
-      "hourly_bars": 4576,
-      "five_hour_bars": 1123
+      "hourly_bars": 4569,
+      "five_hour_bars": 1121
     },
     "3USL.MI": {
       "name": "3USL",
@@ -849,12 +849,12 @@
         "start": "2024-01-25",
         "end": "2026-12-09"
       },
-      "intraday_last_bar": "2026-12-09 17:00:00",
+      "intraday_last_bar": "2026-12-10 17:00:00",
       "intraday_age_days": 1,
       "intraday_fresh": true,
       "daily_current_last_bar": "2026-12-09 00:00:00",
-      "hourly_bars": 6470,
-      "five_hour_bars": 1457
+      "hourly_bars": 6479,
+      "five_hour_bars": 1459
     }
   }
 }
