@@ -1,9 +1,9 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-11T08:16:12.119514+00:00",
+  "run_at_utc": "2026-12-11T11:32:38.105038+00:00",
   "expected_last_market_date": "2026-12-10",
-  "observed_last_market_date": "2026-12-09",
-  "market_data_freshness": "STALE_OR_HOLIDAY",
+  "observed_last_market_date": "2026-12-10",
+  "market_data_freshness": "OK",
   "universe_total": 311,
   "status_counts": {
     "OK": 284,
@@ -35,7 +35,7 @@
       "errors": 0,
       "signals_cumulative": 9,
       "pending_entries": 0,
-      "open_positions": 6
+      "open_positions": 5
     },
     "MATERIE_PRIME_LEVA": {
       "universe": 26,
@@ -57,7 +57,7 @@
     }
   },
   "signals_pending": [],
-  "last_completed_market_date": "2026-12-09",
+  "last_completed_market_date": "2026-12-10",
   "open_positions": [
     "CORN.MI",
     "COTN.MI",
@@ -65,7 +65,6 @@
     "EUUS.MI",
     "LEAD.MI",
     "XBJF.DE",
-    "ECRN.MI",
     "ESOY.MI",
     "EUGB.MI",
     "SEEU.MI",
@@ -127,7 +126,7 @@
     {
       "symbol": "3LMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 6 barre",
+      "reason": "storico insufficiente: 7 barre",
       "category": "LEVA_LONG"
     },
     {
@@ -139,13 +138,13 @@
     {
       "symbol": "3LNF.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 6 barre",
+      "reason": "storico insufficiente: 7 barre",
       "category": "LEVA_LONG"
     },
     {
       "symbol": "3OIS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 6 barre",
+      "reason": "storico insufficiente: 7 barre",
       "category": "MATERIE_PRIME_SHORT"
     },
     {
@@ -169,7 +168,7 @@
     {
       "symbol": "3SMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 6 barre",
+      "reason": "storico insufficiente: 7 barre",
       "category": "LEVA_SHORT"
     },
     {
