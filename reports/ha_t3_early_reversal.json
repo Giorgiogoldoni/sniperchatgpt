@@ -1,6 +1,6 @@
 {
   "status": "RESEARCH_ONLY",
-  "generated_utc": "2026-12-12T03:22:17.881394+00:00",
+  "generated_utc": "2026-12-12T11:52:26.941486+00:00",
   "method": "Fixed T3(8,0.7), Wilder ATR(14); early signal requires positive turn in T3 acceleration while slope<=0, green HA and rising HA close. Distance bands fixed in ATR units. Chronological 60/40 split; OOS signal at close, entry next open; non-overlapping events; 30/50 bps round-trip costs. Regime diagnostics use close vs EMA50 and 20-session EMA50 slope; walk-forward diagnostics use fixed six-month OOS blocks without parameter refitting. MFE/MAE are forward intrahorizon excursions, not stop-based returns.",
   "bands": {
     "early_near_t3": {
@@ -12662,7 +12662,7 @@
                   "median_net_pct": 2.352,
                   "hit_rate_pct": 100.0,
                   "false_rate_pct": 0.0,
-                  "avg_mfe_pct": 5.811,
+                  "avg_mfe_pct": 5.81,
                   "avg_mae_pct": -4.497
                 },
                 "10": {
@@ -12688,7 +12688,7 @@
                   "median_net_pct": 2.352,
                   "hit_rate_pct": 100.0,
                   "false_rate_pct": 0.0,
-                  "avg_mfe_pct": 5.811,
+                  "avg_mfe_pct": 5.81,
                   "avg_mae_pct": -4.497
                 },
                 "10": {
