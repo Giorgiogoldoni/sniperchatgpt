@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T11:36:01.184189+00:00",
+  "generated_utc": "2026-12-12T03:22:05.945173+00:00",
   "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
   "cost_bps_round_trip": 30,
   "method": "Daily and 5-hour bars on common intraday-available period; 5-hour bars aggregate consecutive hourly observations within each session in groups of five. HA color flip and HA-close/T3 bullish cross; signal at bar close, entry next bar open; chronological 60/40 split; non-overlapping OOS events.",
@@ -210,12 +210,12 @@
         "start": "2024-01-26",
         "end": "2026-12-10"
       },
-      "intraday_last_bar": "2026-12-10 17:00:00",
+      "intraday_last_bar": "2026-12-11 17:00:00",
       "intraday_age_days": 1,
       "intraday_fresh": true,
       "daily_current_last_bar": "2026-12-10 00:00:00",
-      "hourly_bars": 6541,
-      "five_hour_bars": 1456
+      "hourly_bars": 6550,
+      "five_hour_bars": 1458
     },
     "3EML.MI": {
       "name": "3EML",
@@ -423,12 +423,12 @@
         "start": "2024-01-26",
         "end": "2026-12-10"
       },
-      "intraday_last_bar": "2026-12-10 17:00:00",
+      "intraday_last_bar": "2026-12-11 17:00:00",
       "intraday_age_days": 1,
       "intraday_fresh": true,
       "daily_current_last_bar": "2026-12-10 00:00:00",
-      "hourly_bars": 5253,
-      "five_hour_bars": 1340
+      "hourly_bars": 5261,
+      "five_hour_bars": 1342
     },
     "3EUL.MI": {
       "name": "3EUL",
@@ -637,7 +637,7 @@
         "end": "2026-05-08"
       },
       "intraday_last_bar": "2026-05-08 17:00:00",
-      "intraday_age_days": 217,
+      "intraday_age_days": 218,
       "intraday_fresh": false,
       "daily_current_last_bar": "2026-12-10 00:00:00",
       "hourly_bars": 4569,
@@ -849,12 +849,12 @@
         "start": "2024-01-26",
         "end": "2026-12-10"
       },
-      "intraday_last_bar": "2026-12-10 17:00:00",
+      "intraday_last_bar": "2026-12-11 17:00:00",
       "intraday_age_days": 1,
       "intraday_fresh": true,
       "daily_current_last_bar": "2026-12-10 00:00:00",
-      "hourly_bars": 6470,
-      "five_hour_bars": 1457
+      "hourly_bars": 6479,
+      "five_hour_bars": 1459
     }
   }
 }
