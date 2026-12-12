@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-11T11:32:38.105038+00:00",
-  "expected_market_date": "2026-12-10",
+  "generated_utc": "2026-12-12T08:29:39.894164+00:00",
+  "expected_market_date": "2026-12-11",
   "observed_market_date": "2026-12-10",
-  "data_freshness": "OK",
+  "data_freshness": "STALE_OR_HOLIDAY",
   "method": "ROC 5/10/20 weighted 25/35/40; EMA8>EMA21 and close>EMA8 confirmation; ATR14 volatility penalty 0.10x. Ranking only, not validated.",
   "universe_3x": 100,
   "long_etp": 56,
