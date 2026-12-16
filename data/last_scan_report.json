@@ -1,9 +1,9 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-16T07:49:03.231808+00:00",
+  "run_at_utc": "2026-12-16T09:48:44.487133+00:00",
   "expected_last_market_date": "2026-12-15",
-  "observed_last_market_date": "2026-12-14",
-  "market_data_freshness": "STALE_OR_HOLIDAY",
+  "observed_last_market_date": "2026-12-15",
+  "market_data_freshness": "OK",
   "universe_total": 311,
   "status_counts": {
     "OK": 284,
@@ -16,15 +16,15 @@
       "skipped": 12,
       "errors": 0,
       "signals_cumulative": 6,
-      "pending_entries": 2,
-      "open_positions": 2
+      "pending_entries": 0,
+      "open_positions": 4
     },
     "LEVA_SHORT": {
       "universe": 86,
       "ok": 76,
       "skipped": 10,
       "errors": 0,
-      "signals_cumulative": 11,
+      "signals_cumulative": 12,
       "pending_entries": 1,
       "open_positions": 6
     },
@@ -34,7 +34,7 @@
       "skipped": 1,
       "errors": 0,
       "signals_cumulative": 14,
-      "pending_entries": 2,
+      "pending_entries": 0,
       "open_positions": 6
     },
     "MATERIE_PRIME_LEVA": {
@@ -51,22 +51,18 @@
       "ok": 15,
       "skipped": 3,
       "errors": 0,
-      "signals_cumulative": 1,
-      "pending_entries": 0,
+      "signals_cumulative": 3,
+      "pending_entries": 2,
       "open_positions": 1
     }
   },
   "signals_pending": [
-    "3GIL.L",
-    "3SAP.MI",
-    "3TYL.MI",
-    "CRRP.L",
-    "CRRY.MI"
+    "3BRS.MI",
+    "SBRT.MI",
+    "XSPS.MI"
   ],
-  "last_completed_market_date": "2026-12-14",
+  "last_completed_market_date": "2026-12-15",
   "open_positions": [
-    "ECTN.MI",
-    "LEAD.MI",
     "ESOY.MI",
     "EUGB.MI",
     "SEEU.MI",
@@ -75,11 +71,15 @@
     "GBEU.MI",
     "ENGS.MI",
     "EUS3.MI",
-    "EUS5.MI",
     "EUUS.MI",
     "GAS.MI",
     "NGAS.MI",
-    "SNIK.MI"
+    "SNIK.MI",
+    "3GIL.L",
+    "3SAP.MI",
+    "3TYL.MI",
+    "CRRP.L",
+    "CRRY.MI"
   ],
   "skipped_or_errors": [
     {
@@ -133,7 +133,7 @@
     {
       "symbol": "3LMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 9 barre",
+      "reason": "storico insufficiente: 10 barre",
       "category": "LEVA_LONG"
     },
     {
@@ -145,13 +145,13 @@
     {
       "symbol": "3LNF.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 9 barre",
+      "reason": "storico insufficiente: 10 barre",
       "category": "LEVA_LONG"
     },
     {
       "symbol": "3OIS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 9 barre",
+      "reason": "storico insufficiente: 10 barre",
       "category": "MATERIE_PRIME_SHORT"
     },
     {
@@ -175,7 +175,7 @@
     {
       "symbol": "3SMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 9 barre",
+      "reason": "storico insufficiente: 10 barre",
       "category": "LEVA_SHORT"
     },
     {
