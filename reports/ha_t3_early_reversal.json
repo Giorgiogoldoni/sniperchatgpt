@@ -1,6 +1,6 @@
 {
   "status": "RESEARCH_ONLY",
-  "generated_utc": "2026-12-15T16:03:09.910364+00:00",
+  "generated_utc": "2026-12-16T04:45:08.825320+00:00",
   "method": "Fixed T3(8,0.7), Wilder ATR(14); early signal requires positive turn in T3 acceleration while slope<=0, green HA and rising HA close. Distance bands fixed in ATR units. Chronological 60/40 split; OOS signal at close, entry next open; non-overlapping events; 30/50 bps round-trip costs. Regime diagnostics use close vs EMA50 and 20-session EMA50 slope; walk-forward diagnostics use fixed six-month OOS blocks without parameter refitting. MFE/MAE are forward intrahorizon excursions, not stop-based returns.",
   "bands": {
     "early_near_t3": {
@@ -21,7 +21,7 @@
       "label": "Nasdaq 100",
       "daily": {
         "status": "OK",
-        "bars": 1210,
+        "bars": 1209,
         "oos_start": "2025-01-10 00:00:00",
         "last_bar": "2026-12-14 00:00:00",
         "last_signal": false,
@@ -1301,7 +1301,7 @@
       "label": "Technology",
       "daily": {
         "status": "OK",
-        "bars": 1210,
+        "bars": 1209,
         "oos_start": "2025-01-10 00:00:00",
         "last_bar": "2026-12-14 00:00:00",
         "last_signal": false,
@@ -2581,7 +2581,7 @@
       "label": "Semiconductors",
       "daily": {
         "status": "OK",
-        "bars": 1210,
+        "bars": 1209,
         "oos_start": "2025-01-10 00:00:00",
         "last_bar": "2026-12-14 00:00:00",
         "last_signal": false,
@@ -3861,7 +3861,7 @@
       "label": "Gold",
       "daily": {
         "status": "OK",
-        "bars": 1210,
+        "bars": 1209,
         "oos_start": "2025-01-10 00:00:00",
         "last_bar": "2026-12-14 00:00:00",
         "last_signal": false,
@@ -6421,7 +6421,7 @@
       "label": "Euro Stoxx 50",
       "daily": {
         "status": "OK",
-        "bars": 1210,
+        "bars": 1209,
         "oos_start": "2025-01-10 00:00:00",
         "last_bar": "2026-12-14 00:00:00",
         "last_signal": false,
@@ -7701,7 +7701,7 @@
       "label": "Nvidia",
       "daily": {
         "status": "OK",
-        "bars": 1210,
+        "bars": 1209,
         "oos_start": "2025-01-10 00:00:00",
         "last_bar": "2026-12-14 00:00:00",
         "last_signal": false,
@@ -7767,7 +7767,7 @@
                 "baseline_events": 48,
                 "net_avg_pct": -1.142,
                 "baseline_net_pct": -0.264,
-                "excess_pp": -0.879,
+                "excess_pp": -0.878,
                 "median_net_pct": 0.719,
                 "hit_rate_pct": 57.1,
                 "false_rate_pct": 42.9,
@@ -7779,7 +7779,7 @@
                 "baseline_events": 48,
                 "net_avg_pct": -1.342,
                 "baseline_net_pct": -0.464,
-                "excess_pp": -0.879,
+                "excess_pp": -0.878,
                 "median_net_pct": 0.519,
                 "hit_rate_pct": 57.1,
                 "false_rate_pct": 42.9,
@@ -8007,7 +8007,7 @@
                 "baseline_events": 48,
                 "net_avg_pct": -1.142,
                 "baseline_net_pct": -0.264,
-                "excess_pp": -0.879,
+                "excess_pp": -0.878,
                 "median_net_pct": 0.719,
                 "hit_rate_pct": 57.1,
                 "false_rate_pct": 42.9,
@@ -8019,7 +8019,7 @@
                 "baseline_events": 48,
                 "net_avg_pct": -1.342,
                 "baseline_net_pct": -0.464,
-                "excess_pp": -0.879,
+                "excess_pp": -0.878,
                 "median_net_pct": 0.519,
                 "hit_rate_pct": 57.1,
                 "false_rate_pct": 42.9,
@@ -8466,7 +8466,7 @@
                     "net_avg_pct": 1.974,
                     "baseline_net_pct": -1.222,
                     "excess_pp": 3.196,
-                    "median_net_pct": 2.619,
+                    "median_net_pct": 2.62,
                     "hit_rate_pct": 71.4,
                     "false_rate_pct": 28.6,
                     "avg_mfe_pct": 5.098,
@@ -8478,7 +8478,7 @@
                     "net_avg_pct": 1.774,
                     "baseline_net_pct": -1.422,
                     "excess_pp": 3.196,
-                    "median_net_pct": 2.419,
+                    "median_net_pct": 2.42,
                     "hit_rate_pct": 71.4,
                     "false_rate_pct": 28.6,
                     "avg_mfe_pct": 5.098,
@@ -8981,7 +8981,7 @@
       "label": "Microsoft",
       "daily": {
         "status": "OK",
-        "bars": 1210,
+        "bars": 1209,
         "oos_start": "2025-01-10 00:00:00",
         "last_bar": "2026-12-14 00:00:00",
         "last_signal": false,
@@ -10261,7 +10261,7 @@
       "label": "Amazon",
       "daily": {
         "status": "OK",
-        "bars": 1210,
+        "bars": 1209,
         "oos_start": "2025-01-10 00:00:00",
         "last_bar": "2026-12-14 00:00:00",
         "last_signal": false,
@@ -11541,7 +11541,7 @@
       "label": "Broadcom",
       "daily": {
         "status": "OK",
-        "bars": 1210,
+        "bars": 1209,
         "oos_start": "2025-01-10 00:00:00",
         "last_bar": "2026-12-14 00:00:00",
         "last_signal": false,
@@ -12662,7 +12662,7 @@
                   "median_net_pct": 2.352,
                   "hit_rate_pct": 100.0,
                   "false_rate_pct": 0.0,
-                  "avg_mfe_pct": 5.811,
+                  "avg_mfe_pct": 5.81,
                   "avg_mae_pct": -4.497
                 },
                 "10": {
@@ -12688,7 +12688,7 @@
                   "median_net_pct": 2.352,
                   "hit_rate_pct": 100.0,
                   "false_rate_pct": 0.0,
-                  "avg_mfe_pct": 5.811,
+                  "avg_mfe_pct": 5.81,
                   "avg_mae_pct": -4.497
                 },
                 "10": {
