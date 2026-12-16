@@ -1,8 +1,8 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-16T09:48:44.487133+00:00",
-  "expected_last_market_date": "2026-12-15",
-  "observed_last_market_date": "2026-12-15",
+  "run_at_utc": "2026-12-16T23:17:48.399177+00:00",
+  "expected_last_market_date": "2026-12-16",
+  "observed_last_market_date": "2026-12-16",
   "market_data_freshness": "OK",
   "universe_total": 311,
   "status_counts": {
@@ -61,7 +61,7 @@
     "SBRT.MI",
     "XSPS.MI"
   ],
-  "last_completed_market_date": "2026-12-15",
+  "last_completed_market_date": "2026-12-16",
   "open_positions": [
     "ESOY.MI",
     "EUGB.MI",

@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-16T09:48:44.487133+00:00",
-  "expected_market_date": "2026-12-15",
-  "observed_market_date": "2026-12-15",
+  "generated_utc": "2026-12-16T23:17:48.399177+00:00",
+  "expected_market_date": "2026-12-16",
+  "observed_market_date": "2026-12-16",
   "data_freshness": "OK",
   "method": "ROC 5/10/20 weighted 25/35/40; EMA8>EMA21 and close>EMA8 confirmation; ATR14 volatility penalty 0.10x. Ranking only, not validated.",
   "universe_3x": 100,
@@ -52,26 +52,6 @@
           "rank": 2
         },
         {
-          "symbol": "3GIL.L",
-          "name": "WisdomTree Gilts 10Y 3x Daily Leveraged",
-          "provider": "WisdomTree",
-          "classification": "LEVA_LONG",
-          "direction": "LONG_ETP",
-          "commodity": false,
-          "as_of": "2026-12-15",
-          "close": 6225.0,
-          "roc5_pct": 4.622,
-          "roc10_pct": 9.499,
-          "roc20_pct": 15.814,
-          "atr14_pct": 1.656,
-          "ema8": 6043.795304,
-          "ema21": 5886.703148,
-          "score": 10.64,
-          "status": "BUY_CANDIDATE",
-          "initial_stop_2atr": 6018.872012,
-          "rank": 3
-        },
-        {
           "symbol": "3LFB.MI",
           "name": "GraniteShares 3x Long Facebook Daily Etp",
           "provider": "GraniteShares",
@@ -89,7 +69,7 @@
           "score": 9.255,
           "status": "BUY_CANDIDATE",
           "initial_stop_2atr": 25.339946,
-          "rank": 4
+          "rank": 3
         },
         {
           "symbol": "3NGL.MI",
@@ -109,6 +89,26 @@
           "score": 8.187,
           "status": "BUY_CANDIDATE",
           "initial_stop_2atr": 0.386581,
+          "rank": 4
+        },
+        {
+          "symbol": "3GIL.L",
+          "name": "WisdomTree Gilts 10Y 3x Daily Leveraged",
+          "provider": "WisdomTree",
+          "classification": "LEVA_LONG",
+          "direction": "LONG_ETP",
+          "commodity": false,
+          "as_of": "2026-12-16",
+          "close": 6205.0,
+          "roc5_pct": 4.373,
+          "roc10_pct": 8.007,
+          "roc20_pct": 11.002,
+          "atr14_pct": 1.663,
+          "ema8": 6079.61857,
+          "ema21": 5915.639225,
+          "score": 8.13,
+          "status": "BUY_CANDIDATE",
+          "initial_stop_2atr": 5998.59544,
           "rank": 5
         },
         {
@@ -214,26 +214,6 @@
           "rank": 2
         },
         {
-          "symbol": "3GIL.L",
-          "name": "WisdomTree Gilts 10Y 3x Daily Leveraged",
-          "provider": "WisdomTree",
-          "classification": "LEVA_LONG",
-          "direction": "LONG_ETP",
-          "commodity": false,
-          "as_of": "2026-12-15",
-          "close": 6225.0,
-          "roc5_pct": 4.622,
-          "roc10_pct": 9.499,
-          "roc20_pct": 15.814,
-          "atr14_pct": 1.656,
-          "ema8": 6043.795304,
-          "ema21": 5886.703148,
-          "score": 10.64,
-          "status": "BUY_CANDIDATE",
-          "initial_stop_2atr": 6018.872012,
-          "rank": 3
-        },
-        {
           "symbol": "3LFB.MI",
           "name": "GraniteShares 3x Long Facebook Daily Etp",
           "provider": "GraniteShares",
@@ -251,7 +231,7 @@
           "score": 9.255,
           "status": "BUY_CANDIDATE",
           "initial_stop_2atr": 25.339946,
-          "rank": 4
+          "rank": 3
         },
         {
           "symbol": "3NGL.MI",
@@ -271,6 +251,26 @@
           "score": 8.187,
           "status": "BUY_CANDIDATE",
           "initial_stop_2atr": 0.386581,
+          "rank": 4
+        },
+        {
+          "symbol": "3GIL.L",
+          "name": "WisdomTree Gilts 10Y 3x Daily Leveraged",
+          "provider": "WisdomTree",
+          "classification": "LEVA_LONG",
+          "direction": "LONG_ETP",
+          "commodity": false,
+          "as_of": "2026-12-16",
+          "close": 6205.0,
+          "roc5_pct": 4.373,
+          "roc10_pct": 8.007,
+          "roc20_pct": 11.002,
+          "atr14_pct": 1.663,
+          "ema8": 6079.61857,
+          "ema21": 5915.639225,
+          "score": 8.13,
+          "status": "BUY_CANDIDATE",
+          "initial_stop_2atr": 5998.59544,
           "rank": 5
         },
         {
