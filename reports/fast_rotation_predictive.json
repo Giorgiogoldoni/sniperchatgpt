@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T19:55:27.234022+00:00",
+  "generated_utc": "2026-12-17T02:27:55.206975+00:00",
   "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
   "cost_bps_round_trip": 30,
   "execution": "signal at close t; entry next session open; exit close t+h",
@@ -18663,37 +18663,37 @@
       "symbol": "QQQ3.MI",
       "target_bars": 3156,
       "proxy": "QQQ",
-      "proxy_bars": 6986,
+      "proxy_bars": 6987,
       "status": "OK",
       "last_target_date": "2026-12-15",
-      "last_proxy_date": "2026-12-15"
+      "last_proxy_date": "2026-12-16"
     },
     {
       "symbol": "3EML.MI",
       "target_bars": 2730,
       "proxy": "EEM",
-      "proxy_bars": 5957,
+      "proxy_bars": 5958,
       "status": "OK",
       "last_target_date": "2026-12-15",
-      "last_proxy_date": "2026-12-15"
+      "last_proxy_date": "2026-12-16"
     },
     {
       "symbol": "3EUL.MI",
       "target_bars": 3265,
       "proxy": "^STOXX50E",
-      "proxy_bars": 4943,
+      "proxy_bars": 4944,
       "status": "OK",
       "last_target_date": "2026-12-15",
-      "last_proxy_date": "2026-12-15"
+      "last_proxy_date": "2026-12-16"
     },
     {
       "symbol": "3USL.MI",
       "target_bars": 3033,
       "proxy": "SPY",
-      "proxy_bars": 8528,
+      "proxy_bars": 8529,
       "status": "OK",
       "last_target_date": "2026-12-15",
-      "last_proxy_date": "2026-12-15"
+      "last_proxy_date": "2026-12-16"
     }
   ],
   "cash_benchmark": {
