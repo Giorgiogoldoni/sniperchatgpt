@@ -490,10 +490,10 @@
       "stop_price": 5986.477551187176,
       "holding_sessions": 2,
       "walking_false_streak": 0,
-      "latest_close": 6205.0,
-      "latest_price_date": "2026-12-16",
-      "unrealized_return_pct": 0.0806,
-      "stop_distance_pct": 3.6503,
+      "latest_close": 6225.0,
+      "latest_price_date": "2026-12-15",
+      "unrealized_return_pct": 0.4032,
+      "stop_distance_pct": 3.9844,
       "stop_alert": "OK"
     },
     "3SAP.MI": {
