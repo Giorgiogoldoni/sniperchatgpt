@@ -2,7 +2,7 @@
   "paper_only": true,
   "positions_open": 19,
   "pending_entries": 7,
-  "pending_exits": 1,
+  "pending_exits": 2,
   "closed_trades": 28,
   "signals_total": 54,
   "latest_signals": [
@@ -746,12 +746,12 @@
       "entry_price": 6200.0,
       "initial_atr": 106.76122440641205,
       "stop_price": 5986.477551187176,
-      "holding_sessions": 4,
-      "walking_false_streak": 1,
-      "latest_close": 6065.0,
-      "latest_price_date": "2026-12-17",
-      "unrealized_return_pct": -2.1774,
-      "stop_distance_pct": 1.3117,
+      "holding_sessions": 5,
+      "walking_false_streak": 2,
+      "latest_close": 6095.0,
+      "latest_price_date": "2026-12-21",
+      "unrealized_return_pct": -1.6935,
+      "stop_distance_pct": 1.8128,
       "stop_alert": "ATTENZIONE"
     },
     "3SAP.MI": {
@@ -969,7 +969,7 @@
     "EUS3.MI": "2026-12-17",
     "EUUS.MI": "2026-12-18",
     "GAS.MI": "2026-12-17",
-    "3GIL.L": "2026-12-18",
+    "3GIL.L": "2026-12-21",
     "3SAP.MI": "2026-12-18",
     "3TYL.MI": "2026-12-17",
     "CRRP.L": "2026-12-17",
@@ -989,5 +989,5 @@
     "ATTENZIONE": 2,
     "OK": 10
   },
-  "updated_at_utc": "2026-12-19T01:12:38.563018+00:00"
+  "updated_at_utc": "2026-12-21T23:17:40.766293+00:00"
 }
