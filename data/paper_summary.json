@@ -700,10 +700,10 @@
       "stop_price": 106.7701370262853,
       "holding_sessions": 5,
       "walking_false_streak": 0,
-      "latest_close": 111.44999695,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": 2.6527,
-      "stop_distance_pct": 4.3831,
+      "latest_close": 110.83999634,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": 2.0908,
+      "stop_distance_pct": 3.8118,
       "stop_alert": "OK"
     },
     "EUUS.MI": {
@@ -716,10 +716,10 @@
       "stop_price": 61.52890236461284,
       "holding_sessions": 6,
       "walking_false_streak": 0,
-      "latest_close": 62.45000076,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": 1.0027,
-      "stop_distance_pct": 1.497,
+      "latest_close": 62.33000183,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": 0.8087,
+      "stop_distance_pct": 1.302,
       "stop_alert": "ATTENZIONE"
     },
     "GAS.MI": {
@@ -732,11 +732,11 @@
       "stop_price": 4.290031363538232,
       "holding_sessions": 5,
       "walking_false_streak": 1,
-      "latest_close": 4.2750001,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": -3.8894,
-      "stop_distance_pct": -0.3504,
-      "stop_alert": "URGENTE"
+      "latest_close": 4.46449995,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": 0.371,
+      "stop_distance_pct": 4.0668,
+      "stop_alert": "OK"
     },
     "CRRP.L": {
       "name": "WisdomTree Enhanced Commodity Carry - GBP Daily Hedged",
@@ -764,10 +764,10 @@
       "stop_price": 18.832418826334443,
       "holding_sessions": 5,
       "walking_false_streak": 0,
-      "latest_close": 19.26399994,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": -1.6239,
-      "stop_distance_pct": 2.2917,
+      "latest_close": 19.29999924,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": -1.4401,
+      "stop_distance_pct": 2.4828,
       "stop_alert": "OK"
     },
     "3SMI.MI": {
@@ -780,10 +780,10 @@
       "stop_price": 6.835728086962117,
       "holding_sessions": 3,
       "walking_false_streak": 2,
-      "latest_close": 7.99900007,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": -17.3572,
-      "stop_distance_pct": 17.0175,
+      "latest_close": 8.18299961,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": -15.4561,
+      "stop_distance_pct": 19.7093,
       "stop_alert": "OK"
     },
     "EUS5.MI": {
@@ -796,10 +796,10 @@
       "stop_price": 125.72229421791354,
       "holding_sessions": 3,
       "walking_false_streak": 0,
-      "latest_close": 131.03999329,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": -0.2892,
-      "stop_distance_pct": 4.2297,
+      "latest_close": 129.8500061,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": -1.1946,
+      "stop_distance_pct": 3.2832,
       "stop_alert": "OK"
     },
     "SMST.MI": {
@@ -812,10 +812,10 @@
       "stop_price": 3.315609307441245,
       "holding_sessions": 3,
       "walking_false_streak": 2,
-      "latest_close": 3.91799998,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": -16.1387,
-      "stop_distance_pct": 18.1683,
+      "latest_close": 3.98300004,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": -14.7474,
+      "stop_distance_pct": 20.1288,
       "stop_alert": "OK"
     },
     "EJP3.MI": {
@@ -828,10 +828,10 @@
       "stop_price": 4.809819801916342,
       "holding_sessions": 2,
       "walking_false_streak": 0,
-      "latest_close": 5.03700018,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": 2.3677,
-      "stop_distance_pct": 4.7233,
+      "latest_close": 5.03000021,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": 2.2254,
+      "stop_distance_pct": 4.5777,
       "stop_alert": "OK"
     },
     "WCCA.MI": {
@@ -876,10 +876,10 @@
       "stop_price": 3.904039567332789,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": 4.52950001,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": 2.1999,
-      "stop_distance_pct": 16.0209,
+      "latest_close": 4.01900005,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": -9.3186,
+      "stop_distance_pct": 2.9447,
       "stop_alert": "OK"
     },
     "3LFB.MI": {
@@ -892,10 +892,10 @@
       "stop_price": 33.13960919737352,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": 38.35499954,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": 2.732,
-      "stop_distance_pct": 15.7376,
+      "latest_close": 34.00999832,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": -8.9059,
+      "stop_distance_pct": 2.6264,
       "stop_alert": "OK"
     },
     "CARB.MI": {
@@ -908,11 +908,11 @@
       "stop_price": 26.539475666082215,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": 27.22500038,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": -0.6024,
-      "stop_distance_pct": 2.583,
-      "stop_alert": "OK"
+      "latest_close": 26.88999939,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": -1.8255,
+      "stop_distance_pct": 1.3208,
+      "stop_alert": "ATTENZIONE"
     },
     "COFF.MI": {
       "name": "WisdomTree Coffee",
@@ -924,11 +924,11 @@
       "stop_price": 58.66342214428484,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": 60.93999863,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": -1.7097,
-      "stop_distance_pct": 3.8807,
-      "stop_alert": "OK"
+      "latest_close": 59.29000092,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": -4.371,
+      "stop_distance_pct": 1.0681,
+      "stop_alert": "ATTENZIONE"
     },
     "ZINC.MI": {
       "name": "WisdomTree Zinc",
@@ -940,10 +940,10 @@
       "stop_price": 11.351122316967805,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": 11.80000019,
-      "latest_price_date": "2026-12-22",
-      "unrealized_return_pct": 0.9583,
-      "stop_distance_pct": 3.9545,
+      "latest_close": 11.60400009,
+      "latest_price_date": "2026-12-17",
+      "unrealized_return_pct": -0.7187,
+      "stop_distance_pct": 2.2278,
       "stop_alert": "OK"
     }
   },
@@ -968,9 +968,9 @@
     "ZINC.MI": "2026-12-22"
   },
   "stop_alerts": {
-    "URGENTE": 5,
-    "ATTENZIONE": 1,
-    "OK": 12
+    "URGENTE": 4,
+    "ATTENZIONE": 3,
+    "OK": 11
   },
-  "updated_at_utc": "2026-12-22T21:43:10.425433+00:00"
+  "updated_at_utc": "2026-12-23T02:10:49.340784+00:00"
 }
