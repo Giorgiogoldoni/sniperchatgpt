@@ -1,9 +1,9 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-23T02:10:49.340784+00:00",
-  "expected_last_market_date": "2026-12-22",
-  "observed_last_market_date": "2026-12-17",
-  "market_data_freshness": "STALE_OR_HOLIDAY",
+  "run_at_utc": "2026-12-23T21:37:57.131659+00:00",
+  "expected_last_market_date": "2026-12-23",
+  "observed_last_market_date": "2026-12-23",
+  "market_data_freshness": "OK",
   "universe_total": 311,
   "status_counts": {
     "OK": 284,
@@ -15,9 +15,9 @@
       "ok": 61,
       "skipped": 12,
       "errors": 0,
-      "signals_cumulative": 8,
-      "pending_entries": 0,
-      "open_positions": 3
+      "signals_cumulative": 9,
+      "pending_entries": 1,
+      "open_positions": 2
     },
     "LEVA_SHORT": {
       "universe": 86,
@@ -25,25 +25,25 @@
       "skipped": 10,
       "errors": 0,
       "signals_cumulative": 21,
-      "pending_entries": 1,
-      "open_positions": 8
+      "pending_entries": 0,
+      "open_positions": 6
     },
     "MATERIE_PRIME_1X": {
       "universe": 108,
       "ok": 107,
       "skipped": 1,
       "errors": 0,
-      "signals_cumulative": 20,
-      "pending_entries": 1,
-      "open_positions": 7
+      "signals_cumulative": 23,
+      "pending_entries": 2,
+      "open_positions": 8
     },
     "MATERIE_PRIME_LEVA": {
       "universe": 26,
       "ok": 25,
       "skipped": 1,
       "errors": 0,
-      "signals_cumulative": 1,
-      "pending_entries": 0,
+      "signals_cumulative": 3,
+      "pending_entries": 2,
       "open_positions": 0
     },
     "MATERIE_PRIME_SHORT": {
@@ -57,22 +57,21 @@
     }
   },
   "signals_pending": [
-    "CO2.MI",
-    "UL3S.MI",
-    "SNIK.MI"
+    "SNIK.MI",
+    "3CFL.MI",
+    "3NFL.MI",
+    "AIGL.MI",
+    "ECOF.MI",
+    "LCFE.MI"
   ],
-  "last_completed_market_date": "2026-12-22",
+  "last_completed_market_date": "2026-12-23",
   "open_positions": [
-    "3BUL.MI",
     "GBEU.MI",
     "EUS3.MI",
     "EUUS.MI",
-    "GAS.MI",
     "CRRP.L",
     "CRRY.MI",
-    "3SMI.MI",
     "EUS5.MI",
-    "SMST.MI",
     "EJP3.MI",
     "WCCA.MI",
     "XBJF.DE",
@@ -80,7 +79,9 @@
     "3LFB.MI",
     "CARB.MI",
     "COFF.MI",
-    "ZINC.MI"
+    "ZINC.MI",
+    "AIGS.MI",
+    "CO2.MI"
   ],
   "skipped_or_errors": [
     {
@@ -134,7 +135,7 @@
     {
       "symbol": "3LMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 12 barre",
+      "reason": "storico insufficiente: 14 barre",
       "category": "LEVA_LONG"
     },
     {
@@ -146,13 +147,13 @@
     {
       "symbol": "3LNF.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 12 barre",
+      "reason": "storico insufficiente: 13 barre",
       "category": "LEVA_LONG"
     },
     {
       "symbol": "3OIS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 12 barre",
+      "reason": "storico insufficiente: 15 barre",
       "category": "MATERIE_PRIME_SHORT"
     },
     {
@@ -176,7 +177,7 @@
     {
       "symbol": "3SMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 12 barre",
+      "reason": "storico insufficiente: 13 barre",
       "category": "LEVA_SHORT"
     },
     {
