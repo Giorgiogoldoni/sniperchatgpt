@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T17:33:06.011235+00:00",
+  "generated_utc": "2026-12-23T02:23:54.156186+00:00",
   "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
   "cost_bps_round_trip": 30,
   "execution": "signal at close t; entry next session open; exit close t+h",
