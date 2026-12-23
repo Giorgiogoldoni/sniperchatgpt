@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-23T17:06:56.166134+00:00",
+  "generated_utc": "2026-12-23T21:37:44.601637+00:00",
   "as_of_timezone": "Europe/Rome",
   "paper_only": true,
-  "signal_count": 11,
+  "signal_count": 10,
   "signals": [
     {
       "engine": "MR",
@@ -49,19 +49,6 @@
     {
       "engine": "TF",
       "variant": "Donchian20 + Walking",
-      "symbol": "3AMZ.MI",
-      "name": "Leverage Shares 3x Amazon Etp Securities",
-      "category": "LEVA_LONG",
-      "signal_date": "2026-12-23",
-      "reference_close": 8.158,
-      "atr14": 0.522347,
-      "entry_timing": "Prossima apertura",
-      "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
-      "reason": "Close sopra Donchian 20 e Walking attivo"
-    },
-    {
-      "engine": "TF",
-      "variant": "Donchian20 + Walking",
       "symbol": "3CFL.MI",
       "name": "WisdomTree Coffee 3x Daily Leveraged",
       "category": "MATERIE_PRIME_LEVA",
@@ -75,12 +62,12 @@
     {
       "engine": "TF",
       "variant": "Donchian20 + Walking",
-      "symbol": "3LZN.MI",
-      "name": "GraniteShares 3x Long Amazon Daily Etp",
+      "symbol": "3NFL.MI",
+      "name": "Leverage Shares 3x Netflix Etp Securities",
       "category": "LEVA_LONG",
       "signal_date": "2026-12-23",
-      "reference_close": 53.27,
-      "atr14": 2.356161,
+      "reference_close": 18.152,
+      "atr14": 0.944351,
       "entry_timing": "Prossima apertura",
       "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
       "reason": "Close sopra Donchian 20 e Walking attivo"
@@ -88,12 +75,12 @@
     {
       "engine": "TF",
       "variant": "Donchian20 + Walking",
-      "symbol": "3NFL.MI",
-      "name": "Leverage Shares 3x Netflix Etp Securities",
-      "category": "LEVA_LONG",
+      "symbol": "AIGL.MI",
+      "name": "WisdomTree Livestock",
+      "category": "MATERIE_PRIME_1X",
       "signal_date": "2026-12-23",
-      "reference_close": 18.402,
-      "atr14": 0.944351,
+      "reference_close": 2.9435,
+      "atr14": 0.021384,
       "entry_timing": "Prossima apertura",
       "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
       "reason": "Close sopra Donchian 20 e Walking attivo"
@@ -118,7 +105,7 @@
       "name": "WisdomTree Coffee - EUR Daily Hedged",
       "category": "MATERIE_PRIME_1X",
       "signal_date": "2026-12-23",
-      "reference_close": 7.54,
+      "reference_close": 7.503,
       "atr14": 0.136457,
       "entry_timing": "Prossima apertura",
       "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
