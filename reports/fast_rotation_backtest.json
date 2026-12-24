@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T17:15:00.517602+00:00",
+  "generated_utc": "2026-12-24T02:40:18.286698+00:00",
   "paper_only": true,
   "universe": {
     "QQQ3.MI": {
@@ -48209,7 +48209,7 @@
     "4h": {
       "QQQ3.MI": {
         "role": "LEVERAGED",
-        "bars": 2177,
+        "bars": 2183,
         "first_date": "2024-02-07 09:00:00+01:00",
         "last_date": "2026-12-23 17:00:00+01:00",
         "last_close": 285.69,
@@ -48222,11 +48222,11 @@
         "variants": {
           "CMO": {
             "trades": 342,
-            "win_rate_pct": 45.03,
-            "avg_trade_net_pct": -0.177,
-            "profit_factor": 0.86,
-            "total_return_pct": -55.11,
-            "cagr_approx_pct": -24.31,
+            "win_rate_pct": 44.74,
+            "avg_trade_net_pct": -0.191,
+            "profit_factor": 0.85,
+            "total_return_pct": -57.26,
+            "cagr_approx_pct": -25.59,
             "max_drawdown_pct": -68.13,
             "cost_bps_round_trip": 30,
             "trades_detail": [
@@ -50186,8 +50186,8 @@
               {
                 "entry_date": "2026-05-26 14:00:00+02:00",
                 "exit_date": "2026-05-28 10:00:00+02:00",
-                "gross_pct": 0.0567,
-                "net_pct": -0.2433,
+                "gross_pct": 0.0592,
+                "net_pct": -0.2408,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -50276,30 +50276,30 @@
               },
               {
                 "entry_date": "2026-07-10 14:00:00+02:00",
+                "exit_date": "2026-07-13 14:00:00+02:00",
+                "gross_pct": -0.9036,
+                "net_pct": -1.2036,
+                "reason": "MOMENTUM_EXIT"
+              },
+              {
+                "entry_date": "2026-07-14 18:00:00+02:00",
                 "exit_date": "2026-07-16 10:00:00+02:00",
-                "gross_pct": -2.0045,
-                "net_pct": -2.3045,
-                "reason": "MOMENTUM_EXIT"
+                "gross_pct": -5.3877,
+                "net_pct": -5.6877,
+                "reason": "ATR_STOP"
               },
               {
-                "entry_date": "2026-07-20 18:00:00+02:00",
-                "exit_date": "2026-07-21 18:00:00+02:00",
-                "gross_pct": 0.3336,
-                "net_pct": 0.0336,
-                "reason": "MOMENTUM_EXIT"
-              },
-              {
-                "entry_date": "2026-07-21 18:00:00+02:00",
-                "exit_date": "2026-07-22 18:00:00+02:00",
-                "gross_pct": -0.4617,
-                "net_pct": -0.7617,
+                "entry_date": "2026-07-21 10:00:00+02:00",
+                "exit_date": "2026-07-22 14:00:00+02:00",
+                "gross_pct": -0.5772,
+                "net_pct": -0.8772,
                 "reason": "MOMENTUM_EXIT"
               },
               {
                 "entry_date": "2026-07-22 18:00:00+02:00",
                 "exit_date": "2026-07-23 18:00:00+02:00",
-                "gross_pct": -5.6878,
-                "net_pct": -5.9878,
+                "gross_pct": -5.7027,
+                "net_pct": -6.0027,
                 "reason": "ATR_STOP"
               },
               {
@@ -50403,8 +50403,8 @@
               {
                 "entry_date": "2026-09-11 14:00:00+02:00",
                 "exit_date": "2026-09-14 10:00:00+02:00",
-                "gross_pct": -5.1056,
-                "net_pct": -5.4056,
+                "gross_pct": -5.1306,
+                "net_pct": -5.4306,
                 "reason": "ATR_STOP"
               },
               {
@@ -50627,13 +50627,13 @@
             ]
           },
           "MACD": {
-            "trades": 260,
-            "win_rate_pct": 40.0,
-            "avg_trade_net_pct": -0.534,
-            "profit_factor": 0.654,
-            "total_return_pct": -79.11,
-            "cagr_approx_pct": -41.99,
-            "max_drawdown_pct": -80.69,
+            "trades": 261,
+            "win_rate_pct": 40.23,
+            "avg_trade_net_pct": -0.518,
+            "profit_factor": 0.66,
+            "total_return_pct": -78.29,
+            "cagr_approx_pct": -41.2,
+            "max_drawdown_pct": -79.93,
             "cost_bps_round_trip": 30,
             "trades_detail": [
               {
@@ -52163,31 +52163,38 @@
                 "reason": "MOMENTUM_EXIT"
               },
               {
-                "entry_date": "2026-07-15 14:00:00+02:00",
-                "exit_date": "2026-07-16 14:00:00+02:00",
-                "gross_pct": -5.0857,
-                "net_pct": -5.3857,
-                "reason": "ATR_STOP"
+                "entry_date": "2026-07-10 18:00:00+02:00",
+                "exit_date": "2026-07-13 18:00:00+02:00",
+                "gross_pct": 0.5634,
+                "net_pct": 0.2634,
+                "reason": "MOMENTUM_EXIT"
               },
               {
-                "entry_date": "2026-07-20 18:00:00+02:00",
+                "entry_date": "2026-07-14 14:00:00+02:00",
+                "exit_date": "2026-07-16 10:00:00+02:00",
+                "gross_pct": -1.3565,
+                "net_pct": -1.6565,
+                "reason": "MOMENTUM_EXIT"
+              },
+              {
+                "entry_date": "2026-07-21 10:00:00+02:00",
                 "exit_date": "2026-07-22 14:00:00+02:00",
-                "gross_pct": -0.3893,
-                "net_pct": -0.6893,
+                "gross_pct": -0.5772,
+                "net_pct": -0.8772,
                 "reason": "MOMENTUM_EXIT"
               },
               {
                 "entry_date": "2026-07-22 18:00:00+02:00",
                 "exit_date": "2026-07-23 18:00:00+02:00",
-                "gross_pct": -5.6878,
-                "net_pct": -5.9878,
+                "gross_pct": -5.7027,
+                "net_pct": -6.0027,
                 "reason": "ATR_STOP"
               },
               {
                 "entry_date": "2026-07-27 10:00:00+02:00",
                 "exit_date": "2026-07-27 18:00:00+02:00",
-                "gross_pct": -5.8884,
-                "net_pct": -6.1884,
+                "gross_pct": -5.8976,
+                "net_pct": -6.1976,
                 "reason": "ATR_STOP"
               },
               {
@@ -52270,8 +52277,8 @@
               {
                 "entry_date": "2026-09-11 14:00:00+02:00",
                 "exit_date": "2026-09-14 10:00:00+02:00",
-                "gross_pct": -5.1056,
-                "net_pct": -5.4056,
+                "gross_pct": -5.1306,
+                "net_pct": -5.4306,
                 "reason": "ATR_STOP"
               },
               {
@@ -52459,12 +52466,12 @@
             ]
           },
           "QQE": {
-            "trades": 336,
-            "win_rate_pct": 46.43,
-            "avg_trade_net_pct": -0.111,
-            "profit_factor": 0.906,
-            "total_return_pct": -40.43,
-            "cagr_approx_pct": -16.49,
+            "trades": 337,
+            "win_rate_pct": 45.99,
+            "avg_trade_net_pct": -0.118,
+            "profit_factor": 0.901,
+            "total_return_pct": -41.85,
+            "cagr_approx_pct": -17.18,
             "max_drawdown_pct": -59.87,
             "cost_bps_round_trip": 30,
             "trades_detail": [
@@ -54417,8 +54424,8 @@
               {
                 "entry_date": "2026-05-25 14:00:00+02:00",
                 "exit_date": "2026-05-26 18:00:00+02:00",
-                "gross_pct": -0.16,
-                "net_pct": -0.46,
+                "gross_pct": -0.1625,
+                "net_pct": -0.4625,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -54507,23 +54514,30 @@
               },
               {
                 "entry_date": "2026-07-09 18:00:00+02:00",
-                "exit_date": "2026-07-15 14:00:00+02:00",
-                "gross_pct": 1.0944,
-                "net_pct": 0.7944,
+                "exit_date": "2026-07-13 10:00:00+02:00",
+                "gross_pct": -1.4886,
+                "net_pct": -1.7886,
                 "reason": "MOMENTUM_EXIT"
               },
               {
-                "entry_date": "2026-07-15 14:00:00+02:00",
-                "exit_date": "2026-07-16 14:00:00+02:00",
-                "gross_pct": -5.0857,
-                "net_pct": -5.3857,
-                "reason": "ATR_STOP"
+                "entry_date": "2026-07-13 10:00:00+02:00",
+                "exit_date": "2026-07-14 14:00:00+02:00",
+                "gross_pct": -0.9826,
+                "net_pct": -1.2826,
+                "reason": "MOMENTUM_EXIT"
               },
               {
-                "entry_date": "2026-07-22 10:00:00+02:00",
-                "exit_date": "2026-07-23 14:00:00+02:00",
-                "gross_pct": 0.0335,
-                "net_pct": -0.2665,
+                "entry_date": "2026-07-15 10:00:00+02:00",
+                "exit_date": "2026-07-16 10:00:00+02:00",
+                "gross_pct": -3.2009,
+                "net_pct": -3.5009,
+                "reason": "MOMENTUM_EXIT"
+              },
+              {
+                "entry_date": "2026-07-21 18:00:00+02:00",
+                "exit_date": "2026-07-22 18:00:00+02:00",
+                "gross_pct": -0.4617,
+                "net_pct": -0.7617,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -54825,11 +54839,11 @@
           "COMBO": {
             "trades": 275,
             "win_rate_pct": 39.64,
-            "avg_trade_net_pct": -0.488,
-            "profit_factor": 0.634,
-            "total_return_pct": -77.15,
-            "cagr_approx_pct": -40.15,
-            "max_drawdown_pct": -79.69,
+            "avg_trade_net_pct": -0.49,
+            "profit_factor": 0.633,
+            "total_return_pct": -77.23,
+            "cagr_approx_pct": -40.22,
+            "max_drawdown_pct": -79.76,
             "cost_bps_round_trip": 30,
             "trades_detail": [
               {
@@ -56485,10 +56499,10 @@
                 "reason": "MOMENTUM_EXIT"
               },
               {
-                "entry_date": "2026-07-15 14:00:00+02:00",
-                "exit_date": "2026-07-16 14:00:00+02:00",
-                "gross_pct": -5.0857,
-                "net_pct": -5.3857,
+                "entry_date": "2026-07-14 18:00:00+02:00",
+                "exit_date": "2026-07-16 10:00:00+02:00",
+                "gross_pct": -5.3877,
+                "net_pct": -5.6877,
                 "reason": "ATR_STOP"
               },
               {
@@ -56501,8 +56515,8 @@
               {
                 "entry_date": "2026-07-22 18:00:00+02:00",
                 "exit_date": "2026-07-23 18:00:00+02:00",
-                "gross_pct": -5.6878,
-                "net_pct": -5.9878,
+                "gross_pct": -5.7027,
+                "net_pct": -6.0027,
                 "reason": "ATR_STOP"
               },
               {
@@ -56592,8 +56606,8 @@
               {
                 "entry_date": "2026-09-11 14:00:00+02:00",
                 "exit_date": "2026-09-14 10:00:00+02:00",
-                "gross_pct": -5.1056,
-                "net_pct": -5.4056,
+                "gross_pct": -5.1306,
+                "net_pct": -5.4306,
                 "reason": "ATR_STOP"
               },
               {
@@ -56763,25 +56777,25 @@
       },
       "3EML.MI": {
         "role": "LEVERAGED",
-        "bars": 2119,
+        "bars": 2127,
         "first_date": "2024-02-07 13:00:00+01:00",
         "last_date": "2026-12-23 17:00:00+01:00",
-        "last_close": 92.61,
-        "cmo5": -9.44,
-        "macd_hist": -0.594519,
-        "willr5": -55.81,
+        "last_close": 93.18,
+        "cmo5": 5.06,
+        "macd_hist": -0.434857,
+        "willr5": -37.42,
         "qqe_trend": 1,
-        "fast_score": 0,
+        "fast_score": 1,
         "current_combo_signal": false,
         "variants": {
           "CMO": {
-            "trades": 332,
-            "win_rate_pct": 46.99,
-            "avg_trade_net_pct": -0.165,
-            "profit_factor": 0.881,
-            "total_return_pct": -54.03,
-            "cagr_approx_pct": -23.68,
-            "max_drawdown_pct": -71.28,
+            "trades": 335,
+            "win_rate_pct": 46.87,
+            "avg_trade_net_pct": -0.175,
+            "profit_factor": 0.874,
+            "total_return_pct": -55.9,
+            "cagr_approx_pct": -24.78,
+            "max_drawdown_pct": -72.96,
             "cost_bps_round_trip": 30,
             "trades_detail": [
               {
@@ -58670,8 +58684,8 @@
               {
                 "entry_date": "2026-06-11 14:00:00+02:00",
                 "exit_date": "2026-06-15 10:00:00+02:00",
-                "gross_pct": 15.5164,
-                "net_pct": 15.2164,
+                "gross_pct": 15.4156,
+                "net_pct": 15.1156,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -58719,8 +58733,8 @@
               {
                 "entry_date": "2026-06-30 18:00:00+02:00",
                 "exit_date": "2026-07-02 10:00:00+02:00",
-                "gross_pct": -7.8807,
-                "net_pct": -8.1807,
+                "gross_pct": -7.3042,
+                "net_pct": -7.6042,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -58746,9 +58760,23 @@
               },
               {
                 "entry_date": "2026-07-10 14:00:00+02:00",
-                "exit_date": "2026-07-16 10:00:00+02:00",
-                "gross_pct": -4.8513,
-                "net_pct": -5.1513,
+                "exit_date": "2026-07-13 10:00:00+02:00",
+                "gross_pct": -8.4497,
+                "net_pct": -8.7497,
+                "reason": "ATR_STOP"
+              },
+              {
+                "entry_date": "2026-07-14 18:00:00+02:00",
+                "exit_date": "2026-07-15 18:00:00+02:00",
+                "gross_pct": -1.3337,
+                "net_pct": -1.6337,
+                "reason": "MOMENTUM_EXIT"
+              },
+              {
+                "entry_date": "2026-07-15 18:00:00+02:00",
+                "exit_date": "2026-07-16 18:00:00+02:00",
+                "gross_pct": -1.4249,
+                "net_pct": -1.7249,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -58824,8 +58852,8 @@
               {
                 "entry_date": "2026-08-17 18:00:00+02:00",
                 "exit_date": "2026-08-18 18:00:00+02:00",
-                "gross_pct": -5.1048,
-                "net_pct": -5.4048,
+                "gross_pct": -5.1004,
+                "net_pct": -5.4004,
                 "reason": "ATR_STOP"
               },
               {
@@ -58894,8 +58922,8 @@
               {
                 "entry_date": "2026-09-09 10:00:00+02:00",
                 "exit_date": "2026-09-10 14:00:00+02:00",
-                "gross_pct": -4.3362,
-                "net_pct": -4.6362,
+                "gross_pct": -4.3361,
+                "net_pct": -4.6361,
                 "reason": "ATR_STOP"
               },
               {
@@ -58950,8 +58978,8 @@
               {
                 "entry_date": "2026-10-06 14:00:00+02:00",
                 "exit_date": "2026-10-07 10:00:00+02:00",
-                "gross_pct": -4.9497,
-                "net_pct": -5.2497,
+                "gross_pct": -4.3218,
+                "net_pct": -4.6218,
                 "reason": "ATR_STOP"
               },
               {
@@ -59060,6 +59088,13 @@
                 "reason": "MOMENTUM_EXIT"
               },
               {
+                "entry_date": "2026-12-02 13:00:00+01:00",
+                "exit_date": "2026-12-03 13:00:00+01:00",
+                "gross_pct": 2.2095,
+                "net_pct": 1.9095,
+                "reason": "MOMENTUM_EXIT"
+              },
+              {
                 "entry_date": "2026-12-03 17:00:00+01:00",
                 "exit_date": "2026-12-04 17:00:00+01:00",
                 "gross_pct": 3.7592,
@@ -59111,13 +59146,13 @@
             ]
           },
           "MACD": {
-            "trades": 261,
-            "win_rate_pct": 45.98,
-            "avg_trade_net_pct": -0.338,
-            "profit_factor": 0.777,
-            "total_return_pct": -65.98,
-            "cagr_approx_pct": -31.27,
-            "max_drawdown_pct": -72.2,
+            "trades": 262,
+            "win_rate_pct": 45.8,
+            "avg_trade_net_pct": -0.37,
+            "profit_factor": 0.76,
+            "total_return_pct": -68.94,
+            "cagr_approx_pct": -33.41,
+            "max_drawdown_pct": -74.62,
             "cost_bps_round_trip": 30,
             "trades_detail": [
               {
@@ -60670,8 +60705,8 @@
               {
                 "entry_date": "2026-07-06 18:00:00+02:00",
                 "exit_date": "2026-07-07 18:00:00+02:00",
-                "gross_pct": -7.5704,
-                "net_pct": -7.8704,
+                "gross_pct": -7.5753,
+                "net_pct": -7.8753,
                 "reason": "ATR_STOP"
               },
               {
@@ -60683,9 +60718,16 @@
               },
               {
                 "entry_date": "2026-07-10 14:00:00+02:00",
+                "exit_date": "2026-07-13 10:00:00+02:00",
+                "gross_pct": -8.4497,
+                "net_pct": -8.7497,
+                "reason": "ATR_STOP"
+              },
+              {
+                "entry_date": "2026-07-14 18:00:00+02:00",
                 "exit_date": "2026-07-16 10:00:00+02:00",
-                "gross_pct": -4.8513,
-                "net_pct": -5.1513,
+                "gross_pct": -5.9571,
+                "net_pct": -6.2571,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -60703,10 +60745,10 @@
                 "reason": "MOMENTUM_EXIT"
               },
               {
-                "entry_date": "2026-07-27 10:00:00+02:00",
+                "entry_date": "2026-07-27 14:00:00+02:00",
                 "exit_date": "2026-07-28 10:00:00+02:00",
-                "gross_pct": -10.4089,
-                "net_pct": -10.7089,
+                "gross_pct": -9.3254,
+                "net_pct": -9.6254,
                 "reason": "ATR_STOP"
               },
               {
@@ -60740,15 +60782,15 @@
               {
                 "entry_date": "2026-08-17 10:00:00+02:00",
                 "exit_date": "2026-08-18 10:00:00+02:00",
-                "gross_pct": -4.9648,
-                "net_pct": -5.2648,
+                "gross_pct": -4.9599,
+                "net_pct": -5.2599,
                 "reason": "ATR_STOP"
               },
               {
                 "entry_date": "2026-08-21 10:00:00+02:00",
                 "exit_date": "2026-08-24 10:00:00+02:00",
-                "gross_pct": -5.8565,
-                "net_pct": -6.1565,
+                "gross_pct": -5.8544,
+                "net_pct": -6.1544,
                 "reason": "ATR_STOP"
               },
               {
@@ -60950,13 +60992,13 @@
             ]
           },
           "QQE": {
-            "trades": 320,
-            "win_rate_pct": 48.12,
-            "avg_trade_net_pct": -0.317,
-            "profit_factor": 0.775,
-            "total_return_pct": -69.77,
-            "cagr_approx_pct": -34.04,
-            "max_drawdown_pct": -76.8,
+            "trades": 321,
+            "win_rate_pct": 47.98,
+            "avg_trade_net_pct": -0.344,
+            "profit_factor": 0.761,
+            "total_return_pct": -72.39,
+            "cagr_approx_pct": -36.09,
+            "max_drawdown_pct": -78.81,
             "cost_bps_round_trip": 30,
             "trades_detail": [
               {
@@ -62949,9 +62991,16 @@
               },
               {
                 "entry_date": "2026-07-10 10:00:00+02:00",
-                "exit_date": "2026-07-15 14:00:00+02:00",
-                "gross_pct": -2.3408,
-                "net_pct": -2.6408,
+                "exit_date": "2026-07-13 14:00:00+02:00",
+                "gross_pct": -5.24,
+                "net_pct": -5.54,
+                "reason": "MOMENTUM_EXIT"
+              },
+              {
+                "entry_date": "2026-07-15 14:00:00+02:00",
+                "exit_date": "2026-07-16 14:00:00+02:00",
+                "gross_pct": -5.9732,
+                "net_pct": -6.2732,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -62978,8 +63027,8 @@
               {
                 "entry_date": "2026-08-03 18:00:00+02:00",
                 "exit_date": "2026-08-05 10:00:00+02:00",
-                "gross_pct": 6.157,
-                "net_pct": 5.857,
+                "gross_pct": 6.5965,
+                "net_pct": 6.2965,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -63027,15 +63076,15 @@
               {
                 "entry_date": "2026-08-17 18:00:00+02:00",
                 "exit_date": "2026-08-18 18:00:00+02:00",
-                "gross_pct": -5.1048,
-                "net_pct": -5.4048,
+                "gross_pct": -5.1004,
+                "net_pct": -5.4004,
                 "reason": "ATR_STOP"
               },
               {
                 "entry_date": "2026-08-21 10:00:00+02:00",
                 "exit_date": "2026-08-24 10:00:00+02:00",
-                "gross_pct": -5.8565,
-                "net_pct": -6.1565,
+                "gross_pct": -5.8544,
+                "net_pct": -6.1544,
                 "reason": "ATR_STOP"
               },
               {
@@ -63083,8 +63132,8 @@
               {
                 "entry_date": "2026-09-10 10:00:00+02:00",
                 "exit_date": "2026-09-10 18:00:00+02:00",
-                "gross_pct": -4.1525,
-                "net_pct": -4.4525,
+                "gross_pct": -4.1524,
+                "net_pct": -4.4524,
                 "reason": "ATR_STOP"
               },
               {
@@ -63125,8 +63174,8 @@
               {
                 "entry_date": "2026-10-06 10:00:00+02:00",
                 "exit_date": "2026-10-07 14:00:00+02:00",
-                "gross_pct": -4.5644,
-                "net_pct": -4.8644,
+                "gross_pct": -4.5641,
+                "net_pct": -4.8641,
                 "reason": "ATR_STOP"
               },
               {
@@ -63195,20 +63244,20 @@
               {
                 "entry_date": "2026-12-21 09:00:00+01:00",
                 "exit_date": "2026-12-22 13:00:00+01:00",
-                "gross_pct": -5.8712,
-                "net_pct": -6.1712,
+                "gross_pct": -5.8708,
+                "net_pct": -6.1708,
                 "reason": "ATR_STOP"
               }
             ]
           },
           "COMBO": {
-            "trades": 259,
-            "win_rate_pct": 47.88,
-            "avg_trade_net_pct": -0.261,
-            "profit_factor": 0.805,
-            "total_return_pct": -56.54,
-            "cagr_approx_pct": -25.16,
-            "max_drawdown_pct": -60.3,
+            "trades": 260,
+            "win_rate_pct": 47.69,
+            "avg_trade_net_pct": -0.281,
+            "profit_factor": 0.793,
+            "total_return_pct": -58.9,
+            "cagr_approx_pct": -26.6,
+            "max_drawdown_pct": -62.45,
             "cost_bps_round_trip": 30,
             "trades_detail": [
               {
@@ -64726,8 +64775,8 @@
               {
                 "entry_date": "2026-06-11 14:00:00+02:00",
                 "exit_date": "2026-06-15 10:00:00+02:00",
-                "gross_pct": 15.5164,
-                "net_pct": 15.2164,
+                "gross_pct": 15.4156,
+                "net_pct": 15.1156,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -64781,9 +64830,16 @@
               },
               {
                 "entry_date": "2026-07-10 14:00:00+02:00",
-                "exit_date": "2026-07-16 10:00:00+02:00",
-                "gross_pct": -4.8513,
-                "net_pct": -5.1513,
+                "exit_date": "2026-07-13 10:00:00+02:00",
+                "gross_pct": -8.4497,
+                "net_pct": -8.7497,
+                "reason": "ATR_STOP"
+              },
+              {
+                "entry_date": "2026-07-14 18:00:00+02:00",
+                "exit_date": "2026-07-15 18:00:00+02:00",
+                "gross_pct": -1.3337,
+                "net_pct": -1.6337,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -64845,15 +64901,15 @@
               {
                 "entry_date": "2026-08-17 18:00:00+02:00",
                 "exit_date": "2026-08-18 18:00:00+02:00",
-                "gross_pct": -5.1048,
-                "net_pct": -5.4048,
+                "gross_pct": -5.1004,
+                "net_pct": -5.4004,
                 "reason": "ATR_STOP"
               },
               {
                 "entry_date": "2026-08-21 10:00:00+02:00",
                 "exit_date": "2026-08-24 10:00:00+02:00",
-                "gross_pct": -5.8565,
-                "net_pct": -6.1565,
+                "gross_pct": -5.8544,
+                "net_pct": -6.1544,
                 "reason": "ATR_STOP"
               },
               {
@@ -71645,13 +71701,13 @@
       },
       "3USL.MI": {
         "role": "LEVERAGED",
-        "bars": 2178,
+        "bars": 2186,
         "first_date": "2024-02-07 09:00:00+01:00",
         "last_date": "2026-12-23 17:00:00+01:00",
-        "last_close": 143.0,
-        "cmo5": 9.05,
-        "macd_hist": -0.362874,
-        "willr5": -30.28,
+        "last_close": 142.91,
+        "cmo5": 6.82,
+        "macd_hist": -0.38814,
+        "willr5": -32.57,
         "qqe_trend": 1,
         "fast_score": 2,
         "current_combo_signal": false,
@@ -71659,11 +71715,11 @@
           "CMO": {
             "trades": 341,
             "win_rate_pct": 44.57,
-            "avg_trade_net_pct": -0.293,
-            "profit_factor": 0.71,
-            "total_return_pct": -66.88,
-            "cagr_approx_pct": -31.9,
-            "max_drawdown_pct": -70.93,
+            "avg_trade_net_pct": -0.29,
+            "profit_factor": 0.712,
+            "total_return_pct": -66.57,
+            "cagr_approx_pct": -31.68,
+            "max_drawdown_pct": -70.66,
             "cost_bps_round_trip": 30,
             "trades_detail": [
               {
@@ -73634,13 +73690,6 @@
                 "reason": "MOMENTUM_EXIT"
               },
               {
-                "entry_date": "2026-06-09 18:00:00+02:00",
-                "exit_date": "2026-06-10 18:00:00+02:00",
-                "gross_pct": -0.6044,
-                "net_pct": -0.9044,
-                "reason": "MOMENTUM_EXIT"
-              },
-              {
                 "entry_date": "2026-06-12 10:00:00+02:00",
                 "exit_date": "2026-06-16 10:00:00+02:00",
                 "gross_pct": 5.4103,
@@ -73657,8 +73706,8 @@
               {
                 "entry_date": "2026-06-24 18:00:00+02:00",
                 "exit_date": "2026-06-25 18:00:00+02:00",
-                "gross_pct": -3.0425,
-                "net_pct": -3.3425,
+                "gross_pct": -3.0657,
+                "net_pct": -3.3657,
                 "reason": "ATR_STOP"
               },
               {
@@ -73698,16 +73747,23 @@
               },
               {
                 "entry_date": "2026-07-10 14:00:00+02:00",
-                "exit_date": "2026-07-16 14:00:00+02:00",
-                "gross_pct": 0.0063,
-                "net_pct": -0.2937,
+                "exit_date": "2026-07-13 14:00:00+02:00",
+                "gross_pct": 0.1894,
+                "net_pct": -0.1106,
                 "reason": "MOMENTUM_EXIT"
               },
               {
-                "entry_date": "2026-07-16 18:00:00+02:00",
-                "exit_date": "2026-07-17 18:00:00+02:00",
-                "gross_pct": -0.3848,
-                "net_pct": -0.6848,
+                "entry_date": "2026-07-13 18:00:00+02:00",
+                "exit_date": "2026-07-14 18:00:00+02:00",
+                "gross_pct": -0.1657,
+                "net_pct": -0.4657,
+                "reason": "MOMENTUM_EXIT"
+              },
+              {
+                "entry_date": "2026-07-15 10:00:00+02:00",
+                "exit_date": "2026-07-16 14:00:00+02:00",
+                "gross_pct": -0.1567,
+                "net_pct": -0.4567,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -73727,15 +73783,15 @@
               {
                 "entry_date": "2026-07-22 18:00:00+02:00",
                 "exit_date": "2026-07-23 18:00:00+02:00",
-                "gross_pct": -2.5329,
-                "net_pct": -2.8329,
+                "gross_pct": -2.4709,
+                "net_pct": -2.7709,
                 "reason": "ATR_STOP"
               },
               {
                 "entry_date": "2026-07-27 10:00:00+02:00",
                 "exit_date": "2026-07-27 18:00:00+02:00",
-                "gross_pct": -2.8357,
-                "net_pct": -3.1357,
+                "gross_pct": -2.7988,
+                "net_pct": -3.0988,
                 "reason": "ATR_STOP"
               },
               {
@@ -73790,8 +73846,8 @@
               {
                 "entry_date": "2026-08-19 18:00:00+02:00",
                 "exit_date": "2026-08-20 14:00:00+02:00",
-                "gross_pct": -2.1135,
-                "net_pct": -2.4135,
+                "gross_pct": -2.1128,
+                "net_pct": -2.4128,
                 "reason": "ATR_STOP"
               },
               {
@@ -73951,8 +74007,8 @@
               {
                 "entry_date": "2026-11-04 17:00:00+01:00",
                 "exit_date": "2026-11-05 17:00:00+01:00",
-                "gross_pct": -3.3327,
-                "net_pct": -3.6327,
+                "gross_pct": -3.3326,
+                "net_pct": -3.6326,
                 "reason": "ATR_STOP"
               },
               {
@@ -74057,12 +74113,12 @@
           },
           "MACD": {
             "trades": 258,
-            "win_rate_pct": 39.53,
-            "avg_trade_net_pct": -0.501,
-            "profit_factor": 0.569,
-            "total_return_pct": -75.13,
-            "cagr_approx_pct": -38.36,
-            "max_drawdown_pct": -77.46,
+            "win_rate_pct": 39.92,
+            "avg_trade_net_pct": -0.494,
+            "profit_factor": 0.573,
+            "total_return_pct": -74.69,
+            "cagr_approx_pct": -37.98,
+            "max_drawdown_pct": -77.06,
             "cost_bps_round_trip": 30,
             "trades_detail": [
               {
@@ -75573,8 +75629,8 @@
               {
                 "entry_date": "2026-06-24 18:00:00+02:00",
                 "exit_date": "2026-06-25 18:00:00+02:00",
-                "gross_pct": -3.0425,
-                "net_pct": -3.3425,
+                "gross_pct": -3.0657,
+                "net_pct": -3.3657,
                 "reason": "ATR_STOP"
               },
               {
@@ -75607,16 +75663,16 @@
               },
               {
                 "entry_date": "2026-07-09 18:00:00+02:00",
-                "exit_date": "2026-07-16 10:00:00+02:00",
-                "gross_pct": 1.2912,
-                "net_pct": 0.9912,
+                "exit_date": "2026-07-13 14:00:00+02:00",
+                "gross_pct": 0.9414,
+                "net_pct": 0.6414,
                 "reason": "MOMENTUM_EXIT"
               },
               {
-                "entry_date": "2026-07-16 18:00:00+02:00",
-                "exit_date": "2026-07-17 18:00:00+02:00",
-                "gross_pct": -0.3848,
-                "net_pct": -0.6848,
+                "entry_date": "2026-07-14 14:00:00+02:00",
+                "exit_date": "2026-07-16 10:00:00+02:00",
+                "gross_pct": 1.6273,
+                "net_pct": 1.3273,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -75629,22 +75685,22 @@
               {
                 "entry_date": "2026-07-22 18:00:00+02:00",
                 "exit_date": "2026-07-23 18:00:00+02:00",
-                "gross_pct": -2.5329,
-                "net_pct": -2.8329,
+                "gross_pct": -2.4709,
+                "net_pct": -2.7709,
                 "reason": "ATR_STOP"
               },
               {
                 "entry_date": "2026-07-27 10:00:00+02:00",
                 "exit_date": "2026-07-27 18:00:00+02:00",
-                "gross_pct": -2.8357,
-                "net_pct": -3.1357,
+                "gross_pct": -2.7988,
+                "net_pct": -3.0988,
                 "reason": "ATR_STOP"
               },
               {
                 "entry_date": "2026-07-28 18:00:00+02:00",
                 "exit_date": "2026-07-29 18:00:00+02:00",
-                "gross_pct": -2.8547,
-                "net_pct": -3.1547,
+                "gross_pct": -2.8289,
+                "net_pct": -3.1289,
                 "reason": "ATR_STOP"
               },
               {
@@ -75755,8 +75811,8 @@
               {
                 "entry_date": "2026-10-05 18:00:00+02:00",
                 "exit_date": "2026-10-07 14:00:00+02:00",
-                "gross_pct": 1.5285,
-                "net_pct": 1.2285,
+                "gross_pct": 1.5521,
+                "net_pct": 1.2521,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -75783,8 +75839,8 @@
               {
                 "entry_date": "2026-11-04 13:00:00+01:00",
                 "exit_date": "2026-11-05 17:00:00+01:00",
-                "gross_pct": -3.1372,
-                "net_pct": -3.4372,
+                "gross_pct": -3.1371,
+                "net_pct": -3.4371,
                 "reason": "ATR_STOP"
               },
               {
@@ -75874,13 +75930,13 @@
             ]
           },
           "QQE": {
-            "trades": 355,
-            "win_rate_pct": 43.94,
-            "avg_trade_net_pct": -0.355,
-            "profit_factor": 0.63,
-            "total_return_pct": -73.7,
-            "cagr_approx_pct": -37.15,
-            "max_drawdown_pct": -75.59,
+            "trades": 357,
+            "win_rate_pct": 43.98,
+            "avg_trade_net_pct": -0.356,
+            "profit_factor": 0.629,
+            "total_return_pct": -74.01,
+            "cagr_approx_pct": -37.41,
+            "max_drawdown_pct": -75.88,
             "cost_bps_round_trip": 30,
             "trades_detail": [
               {
@@ -78042,29 +78098,43 @@
               {
                 "entry_date": "2026-07-07 14:00:00+02:00",
                 "exit_date": "2026-07-08 10:00:00+02:00",
-                "gross_pct": -2.2511,
-                "net_pct": -2.5511,
+                "gross_pct": -2.2592,
+                "net_pct": -2.5592,
                 "reason": "ATR_STOP"
               },
               {
                 "entry_date": "2026-07-09 18:00:00+02:00",
+                "exit_date": "2026-07-13 10:00:00+02:00",
+                "gross_pct": 0.6551,
+                "net_pct": 0.3551,
+                "reason": "MOMENTUM_EXIT"
+              },
+              {
+                "entry_date": "2026-07-13 10:00:00+02:00",
+                "exit_date": "2026-07-14 14:00:00+02:00",
+                "gross_pct": -1.3421,
+                "net_pct": -1.6421,
+                "reason": "MOMENTUM_EXIT"
+              },
+              {
+                "entry_date": "2026-07-14 14:00:00+02:00",
                 "exit_date": "2026-07-15 18:00:00+02:00",
-                "gross_pct": 1.2657,
-                "net_pct": 0.9657,
+                "gross_pct": 1.7486,
+                "net_pct": 1.4486,
                 "reason": "MOMENTUM_EXIT"
               },
               {
                 "entry_date": "2026-07-15 18:00:00+02:00",
                 "exit_date": "2026-07-17 10:00:00+02:00",
-                "gross_pct": -3.7237,
-                "net_pct": -4.0237,
+                "gross_pct": -4.1507,
+                "net_pct": -4.4507,
                 "reason": "ATR_STOP"
               },
               {
                 "entry_date": "2026-07-22 18:00:00+02:00",
                 "exit_date": "2026-07-23 18:00:00+02:00",
-                "gross_pct": -2.5329,
-                "net_pct": -2.8329,
+                "gross_pct": -2.4709,
+                "net_pct": -2.7709,
                 "reason": "ATR_STOP"
               },
               {
@@ -78140,8 +78210,8 @@
               {
                 "entry_date": "2026-08-28 14:00:00+02:00",
                 "exit_date": "2026-08-31 14:00:00+02:00",
-                "gross_pct": -1.7346,
-                "net_pct": -2.0346,
+                "gross_pct": -1.7344,
+                "net_pct": -2.0344,
                 "reason": "ATR_STOP"
               },
               {
@@ -78224,8 +78294,8 @@
               {
                 "entry_date": "2026-10-05 18:00:00+02:00",
                 "exit_date": "2026-10-07 10:00:00+02:00",
-                "gross_pct": 1.2263,
-                "net_pct": 0.9263,
+                "gross_pct": 1.2499,
+                "net_pct": 0.9499,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -78266,8 +78336,8 @@
               {
                 "entry_date": "2026-10-21 14:00:00+02:00",
                 "exit_date": "2026-10-22 10:00:00+02:00",
-                "gross_pct": -2.405,
-                "net_pct": -2.705,
+                "gross_pct": -2.4044,
+                "net_pct": -2.7044,
                 "reason": "ATR_STOP"
               },
               {
@@ -78287,8 +78357,8 @@
               {
                 "entry_date": "2026-11-04 17:00:00+01:00",
                 "exit_date": "2026-11-05 17:00:00+01:00",
-                "gross_pct": -3.3327,
-                "net_pct": -3.6327,
+                "gross_pct": -3.3326,
+                "net_pct": -3.6326,
                 "reason": "ATR_STOP"
               },
               {
@@ -78371,12 +78441,12 @@
             ]
           },
           "COMBO": {
-            "trades": 268,
-            "win_rate_pct": 42.16,
-            "avg_trade_net_pct": -0.363,
-            "profit_factor": 0.615,
-            "total_return_pct": -64.43,
-            "cagr_approx_pct": -30.19,
+            "trades": 269,
+            "win_rate_pct": 42.38,
+            "avg_trade_net_pct": -0.358,
+            "profit_factor": 0.618,
+            "total_return_pct": -64.13,
+            "cagr_approx_pct": -29.99,
             "max_drawdown_pct": -69.16,
             "cost_bps_round_trip": 30,
             "trades_detail": [
@@ -79951,8 +80021,8 @@
               {
                 "entry_date": "2026-06-24 18:00:00+02:00",
                 "exit_date": "2026-06-25 18:00:00+02:00",
-                "gross_pct": -3.0425,
-                "net_pct": -3.3425,
+                "gross_pct": -3.0657,
+                "net_pct": -3.3657,
                 "reason": "ATR_STOP"
               },
               {
@@ -79978,16 +80048,23 @@
               },
               {
                 "entry_date": "2026-07-09 18:00:00+02:00",
-                "exit_date": "2026-07-15 18:00:00+02:00",
-                "gross_pct": 1.2657,
-                "net_pct": 0.9657,
+                "exit_date": "2026-07-13 10:00:00+02:00",
+                "gross_pct": 0.6551,
+                "net_pct": 0.3551,
                 "reason": "MOMENTUM_EXIT"
               },
               {
-                "entry_date": "2026-07-16 18:00:00+02:00",
-                "exit_date": "2026-07-17 18:00:00+02:00",
-                "gross_pct": -0.3848,
-                "net_pct": -0.6848,
+                "entry_date": "2026-07-13 18:00:00+02:00",
+                "exit_date": "2026-07-15 10:00:00+02:00",
+                "gross_pct": 1.4144,
+                "net_pct": 1.1144,
+                "reason": "MOMENTUM_EXIT"
+              },
+              {
+                "entry_date": "2026-07-15 10:00:00+02:00",
+                "exit_date": "2026-07-16 10:00:00+02:00",
+                "gross_pct": -0.1505,
+                "net_pct": -0.4505,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -80000,15 +80077,15 @@
               {
                 "entry_date": "2026-07-22 18:00:00+02:00",
                 "exit_date": "2026-07-23 18:00:00+02:00",
-                "gross_pct": -2.5329,
-                "net_pct": -2.8329,
+                "gross_pct": -2.4709,
+                "net_pct": -2.7709,
                 "reason": "ATR_STOP"
               },
               {
                 "entry_date": "2026-07-27 10:00:00+02:00",
                 "exit_date": "2026-07-27 18:00:00+02:00",
-                "gross_pct": -2.8357,
-                "net_pct": -3.1357,
+                "gross_pct": -2.7988,
+                "net_pct": -3.0988,
                 "reason": "ATR_STOP"
               },
               {
@@ -80133,8 +80210,8 @@
               {
                 "entry_date": "2026-10-05 18:00:00+02:00",
                 "exit_date": "2026-10-07 14:00:00+02:00",
-                "gross_pct": 1.5285,
-                "net_pct": 1.2285,
+                "gross_pct": 1.5521,
+                "net_pct": 1.2521,
                 "reason": "MOMENTUM_EXIT"
               },
               {
@@ -80175,8 +80252,8 @@
               {
                 "entry_date": "2026-11-04 17:00:00+01:00",
                 "exit_date": "2026-11-05 17:00:00+01:00",
-                "gross_pct": -3.3327,
-                "net_pct": -3.6327,
+                "gross_pct": -3.3326,
+                "net_pct": -3.6326,
                 "reason": "ATR_STOP"
               },
               {
@@ -80262,7 +80339,7 @@
       },
       "XEON.MI": {
         "role": "CASH_BENCHMARK",
-        "bars": 2177,
+        "bars": 2183,
         "first_date": "2024-02-07 09:00:00+01:00",
         "last_date": "2026-12-23 17:00:00+01:00",
         "buy_hold_return_pct": 7.92
@@ -80304,13 +80381,13 @@
       "timeframe": "4h",
       "symbol": "QQQ3.MI",
       "status": "OK",
-      "bars": 2177
+      "bars": 2183
     },
     {
       "timeframe": "4h",
       "symbol": "3EML.MI",
       "status": "OK",
-      "bars": 2119
+      "bars": 2127
     },
     {
       "timeframe": "4h",
@@ -80322,13 +80399,13 @@
       "timeframe": "4h",
       "symbol": "3USL.MI",
       "status": "OK",
-      "bars": 2178
+      "bars": 2186
     },
     {
       "timeframe": "4h",
       "symbol": "XEON.MI",
       "status": "OK",
-      "bars": 2177
+      "bars": 2183
     }
   ],
   "latest_signals": [
@@ -80391,10 +80468,10 @@
       "timeframe": "4h",
       "symbol": "3EML.MI",
       "date": "2026-12-23 17:00:00+01:00",
-      "score": 0,
-      "cmo5": -9.44,
-      "macd_hist": -0.594519,
-      "willr5": -55.81,
+      "score": 1,
+      "cmo5": 5.06,
+      "macd_hist": -0.434857,
+      "willr5": -37.42,
       "qqe_trend": 1,
       "signal": "CASH/WAIT"
     },
@@ -80414,9 +80491,9 @@
       "symbol": "3USL.MI",
       "date": "2026-12-23 17:00:00+01:00",
       "score": 2,
-      "cmo5": 9.05,
-      "macd_hist": -0.362874,
-      "willr5": -30.28,
+      "cmo5": 6.82,
+      "macd_hist": -0.38814,
+      "willr5": -32.57,
       "qqe_trend": 1,
       "signal": "WATCH"
     }

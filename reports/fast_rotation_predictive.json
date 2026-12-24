@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T17:15:11.404370+00:00",
+  "generated_utc": "2026-12-24T02:40:25.193958+00:00",
   "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
   "cost_bps_round_trip": 30,
   "execution": "signal at close t; entry next session open; exit close t+h",
@@ -24,8 +24,8 @@
         "Two-of-five composite": false,
         "Two-of-five + underlying trend": false
       },
-      "proxy_roc5_pct": 7.5,
-      "proxy_roc20_pct": 11.62,
+      "proxy_roc5_pct": 7.0,
+      "proxy_roc20_pct": 2.97,
       "split_date": "2021-12-30",
       "horizons": {
         "1": {
@@ -4827,8 +4827,8 @@
         "Two-of-five composite": false,
         "Two-of-five + underlying trend": false
       },
-      "proxy_roc5_pct": 3.34,
-      "proxy_roc20_pct": 8.37,
+      "proxy_roc5_pct": 3.47,
+      "proxy_roc20_pct": -0.59,
       "split_date": "2022-08-31",
       "horizons": {
         "1": {
@@ -9350,8 +9350,8 @@
         "Two-of-five composite": false,
         "Two-of-five + underlying trend": false
       },
-      "proxy_roc5_pct": -1.14,
-      "proxy_roc20_pct": -1.02,
+      "proxy_roc5_pct": 2.74,
+      "proxy_roc20_pct": 2.82,
       "split_date": "2021-10-26",
       "horizons": {
         "1": {
@@ -14153,8 +14153,8 @@
         "Two-of-five composite": false,
         "Two-of-five + underlying trend": false
       },
-      "proxy_roc5_pct": 5.22,
-      "proxy_roc20_pct": 6.39,
+      "proxy_roc5_pct": 6.17,
+      "proxy_roc20_pct": 1.22,
       "split_date": "2022-03-10",
       "horizons": {
         "1": {
@@ -18663,37 +18663,37 @@
       "symbol": "QQQ3.MI",
       "target_bars": 3160,
       "proxy": "QQQ",
-      "proxy_bars": 6990,
+      "proxy_bars": 6992,
       "status": "OK",
       "last_target_date": "2026-12-22",
-      "last_proxy_date": "2026-12-21"
+      "last_proxy_date": "2026-12-23"
     },
     {
       "symbol": "3EML.MI",
       "target_bars": 2734,
       "proxy": "EEM",
-      "proxy_bars": 5961,
+      "proxy_bars": 5963,
       "status": "OK",
       "last_target_date": "2026-12-22",
-      "last_proxy_date": "2026-12-21"
+      "last_proxy_date": "2026-12-23"
     },
     {
       "symbol": "3EUL.MI",
       "target_bars": 3268,
       "proxy": "^STOXX50E",
-      "proxy_bars": 4947,
+      "proxy_bars": 4949,
       "status": "OK",
       "last_target_date": "2026-12-22",
-      "last_proxy_date": "2026-12-21"
+      "last_proxy_date": "2026-12-23"
     },
     {
       "symbol": "3USL.MI",
       "target_bars": 3037,
       "proxy": "SPY",
-      "proxy_bars": 8532,
+      "proxy_bars": 8534,
       "status": "OK",
       "last_target_date": "2026-12-22",
-      "last_proxy_date": "2026-12-21"
+      "last_proxy_date": "2026-12-23"
     }
   ],
   "cash_benchmark": {
