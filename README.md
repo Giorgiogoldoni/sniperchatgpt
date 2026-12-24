@@ -113,3 +113,7 @@ La pagina [Fast Rotation — Ricerca anticipatori](fast-rotation-predictive.html
 - Audit dati in \`reports/fast_rotation_predictive_audit.csv\`.
 
 Il report iniziale mostra risultati OOS interessanti ma non uniformi tra strumenti e orizzonti. Gli eventi possono sovrapporsi e i campioni non sono ancora corretti per dipendenza seriale o test multipli: sono risultati esplorativi, non prova di un vantaggio stabile. Nessun segnale anticipatore è collegato al motore PAPER o a ordini reali. Il workflow Fast Rotation esegue test unitari, benchmark originale e event study due volte al giorno nei giorni di mercato.
+
+## KAMA CLOUD ELASTIC 2.0
+
+Protocollo di integrazione e controlli: [docs/KAMA_CLOUD_ELASTIC_2_0.md](docs/KAMA_CLOUD_ELASTIC_2_0.md). PredictorChatGPT resta il repository master. Il modulo è sperimentale, separato dai motori esistenti e non abilita segnali operativi finché dati, parità, backtest e holdout non sono verificati.
