@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T02:36:36.555185+00:00",
+  "generated_utc": "2026-12-25T17:14:28.405652+00:00",
   "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
   "cost_bps_round_trip": 30,
   "method": "Daily and 5-hour bars on common intraday-available period; 5-hour bars aggregate consecutive hourly observations within each session in groups of five. HA color flip and HA-close/T3 bullish cross; signal at bar close, entry next bar open; chronological 60/40 split; non-overlapping OOS events.",
@@ -434,8 +434,8 @@
       "name": "3EUL",
       "daily": {
         "status": "OK",
-        "bars": 520,
-        "first_bar": "2024-04-12 00:00:00",
+        "bars": 519,
+        "first_bar": "2024-04-15 00:00:00",
         "last_bar": "2026-05-08 00:00:00",
         "oos_start": "2025-07-08 00:00:00",
         "results": {
@@ -534,10 +534,10 @@
       },
       "five_hour": {
         "status": "OK",
-        "bars": 1061,
-        "first_bar": "2024-03-12 14:00:00",
+        "bars": 1059,
+        "first_bar": "2024-03-13 13:00:00",
         "last_bar": "2026-05-08 17:00:00",
-        "oos_start": "2025-07-01 17:00:00",
+        "oos_start": "2025-07-02 16:00:00",
         "results": {
           "HA_COLOR_FLIP": {
             "1": {
@@ -556,8 +556,8 @@
               "median_net_pct": -0.649,
               "hit_rate_pct": 43.08,
               "false_rate_pct": 56.92,
-              "baseline_net_pct": -0.318,
-              "excess_pp": -0.249,
+              "baseline_net_pct": -0.163,
+              "excess_pp": -0.404,
               "delay_net_avg_pct": -0.283
             },
             "3": {
@@ -566,8 +566,8 @@
               "median_net_pct": -0.021,
               "hit_rate_pct": 48.54,
               "false_rate_pct": 51.46,
-              "baseline_net_pct": -0.252,
-              "excess_pp": 0.22,
+              "baseline_net_pct": 0.006,
+              "excess_pp": -0.037,
               "delay_net_avg_pct": -0.472
             },
             "5": {
@@ -576,8 +576,8 @@
               "median_net_pct": -0.422,
               "hit_rate_pct": 47.69,
               "false_rate_pct": 52.31,
-              "baseline_net_pct": 0.306,
-              "excess_pp": -0.777,
+              "baseline_net_pct": 0.208,
+              "excess_pp": -0.679,
               "delay_net_avg_pct": -0.112
             }
           },
@@ -598,8 +598,8 @@
               "median_net_pct": -0.49,
               "hit_rate_pct": 45.16,
               "false_rate_pct": 54.84,
-              "baseline_net_pct": -0.318,
-              "excess_pp": 0.007,
+              "baseline_net_pct": -0.163,
+              "excess_pp": -0.148,
               "delay_net_avg_pct": 0.101
             },
             "3": {
@@ -608,8 +608,8 @@
               "median_net_pct": 0.142,
               "hit_rate_pct": 50.0,
               "false_rate_pct": 50.0,
-              "baseline_net_pct": -0.252,
-              "excess_pp": 0.622,
+              "baseline_net_pct": 0.006,
+              "excess_pp": 0.365,
               "delay_net_avg_pct": -0.784
             },
             "5": {
@@ -618,8 +618,8 @@
               "median_net_pct": -0.143,
               "hit_rate_pct": 50.0,
               "false_rate_pct": 50.0,
-              "baseline_net_pct": 0.306,
-              "excess_pp": -0.304,
+              "baseline_net_pct": 0.208,
+              "excess_pp": -0.206,
               "delay_net_avg_pct": 0.192
             }
           }
@@ -633,15 +633,15 @@
         }
       },
       "common_period": {
-        "start": "2024-02-12",
+        "start": "2024-02-13",
         "end": "2026-05-08"
       },
       "intraday_last_bar": "2026-05-08 17:00:00",
       "intraday_age_days": 231,
       "intraday_fresh": false,
       "daily_current_last_bar": "2026-12-23 00:00:00",
-      "hourly_bars": 4499,
-      "five_hour_bars": 1103
+      "hourly_bars": 4490,
+      "five_hour_bars": 1101
     },
     "3USL.MI": {
       "name": "3USL",

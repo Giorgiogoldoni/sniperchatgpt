@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T02:36:38.790581+00:00",
+  "generated_utc": "2026-12-25T17:14:30.832677+00:00",
   "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
   "cost_round_trip_bps": 30,
   "t3": {
@@ -90,7 +90,7 @@
               "events": 17,
               "baseline_events": 96,
               "net_avg_pct": 0.167,
-              "median_net_pct": 0.609,
+              "median_net_pct": 0.61,
               "hit_rate_pct": 58.8,
               "false_rate_pct": 41.2,
               "baseline_net_pct": -0.014,

@@ -1,6 +1,6 @@
 {
   "status": "RESEARCH_ONLY",
-  "generated_utc": "2026-12-25T02:36:47.133368+00:00",
+  "generated_utc": "2026-12-25T17:14:37.640826+00:00",
   "method": "Fixed T3(8,0.7), Wilder ATR(14); early signal requires positive turn in T3 acceleration while slope<=0, green HA and rising HA close. Distance bands fixed in ATR units. Chronological 60/40 split; OOS signal at close, entry next open; non-overlapping events; 30/50 bps round-trip costs. Regime diagnostics use close vs EMA50 and 20-session EMA50 slope; walk-forward diagnostics use fixed six-month OOS blocks without parameter refitting. MFE/MAE are forward intrahorizon excursions, not stop-based returns.",
   "bands": {
     "early_near_t3": {
@@ -9236,7 +9236,7 @@
                 "net_avg_pct": -0.365,
                 "baseline_net_pct": -0.295,
                 "excess_pp": -0.07,
-                "median_net_pct": -0.216,
+                "median_net_pct": -0.217,
                 "hit_rate_pct": 45.5,
                 "false_rate_pct": 54.5,
                 "avg_mfe_pct": 2.001,
@@ -9248,7 +9248,7 @@
                 "net_avg_pct": -0.565,
                 "baseline_net_pct": -0.495,
                 "excess_pp": -0.07,
-                "median_net_pct": -0.416,
+                "median_net_pct": -0.417,
                 "hit_rate_pct": 40.9,
                 "false_rate_pct": 59.1,
                 "avg_mfe_pct": 2.001,
@@ -12442,7 +12442,7 @@
                     "net_avg_pct": 1.851,
                     "baseline_net_pct": -1.217,
                     "excess_pp": 3.068,
-                    "median_net_pct": 3.021,
+                    "median_net_pct": 3.022,
                     "hit_rate_pct": 66.7,
                     "false_rate_pct": 33.3,
                     "avg_mfe_pct": 3.599,
@@ -12454,7 +12454,7 @@
                     "net_avg_pct": 1.651,
                     "baseline_net_pct": -1.417,
                     "excess_pp": 3.068,
-                    "median_net_pct": 2.821,
+                    "median_net_pct": 2.822,
                     "hit_rate_pct": 66.7,
                     "false_rate_pct": 33.3,
                     "avg_mfe_pct": 3.599,
@@ -12659,10 +12659,10 @@
                   "net_avg_pct": 4.004,
                   "baseline_net_pct": -0.038,
                   "excess_pp": 4.041,
-                  "median_net_pct": 2.352,
+                  "median_net_pct": 2.353,
                   "hit_rate_pct": 100.0,
                   "false_rate_pct": 0.0,
-                  "avg_mfe_pct": 5.811,
+                  "avg_mfe_pct": 5.81,
                   "avg_mae_pct": -4.497
                 },
                 "10": {
@@ -12685,10 +12685,10 @@
                   "net_avg_pct": 4.004,
                   "baseline_net_pct": -0.038,
                   "excess_pp": 4.041,
-                  "median_net_pct": 2.352,
+                  "median_net_pct": 2.353,
                   "hit_rate_pct": 100.0,
                   "false_rate_pct": 0.0,
-                  "avg_mfe_pct": 5.811,
+                  "avg_mfe_pct": 5.81,
                   "avg_mae_pct": -4.497
                 },
                 "10": {
