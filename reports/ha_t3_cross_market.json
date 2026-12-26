@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T17:14:30.832677+00:00",
+  "generated_utc": "2026-12-26T02:22:07.581425+00:00",
   "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
   "cost_round_trip_bps": 30,
   "t3": {
@@ -90,7 +90,7 @@
               "events": 17,
               "baseline_events": 96,
               "net_avg_pct": 0.167,
-              "median_net_pct": 0.61,
+              "median_net_pct": 0.609,
               "hit_rate_pct": 58.8,
               "false_rate_pct": 41.2,
               "baseline_net_pct": -0.014,
@@ -147,7 +147,7 @@
               "events": 19,
               "baseline_events": 48,
               "net_avg_pct": -0.322,
-              "median_net_pct": -0.83,
+              "median_net_pct": -0.829,
               "hit_rate_pct": 42.1,
               "false_rate_pct": 57.9,
               "baseline_net_pct": 0.417,
@@ -323,7 +323,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-24 17:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5069
     },
@@ -642,7 +642,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-24 17:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5068
     },
@@ -961,7 +961,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-24 17:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5069
     },
@@ -1280,7 +1280,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-24 17:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5068
     },
@@ -1599,7 +1599,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-23 17:00:00",
-      "four_hour_age_days": 2,
+      "four_hour_age_days": 3,
       "four_hour_fresh": true,
       "hourly_bars": 6554
     },
@@ -1918,7 +1918,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-24 17:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5068
     },
@@ -2237,7 +2237,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-24 17:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5069
     },
@@ -2556,7 +2556,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-24 17:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5069
     },
@@ -2875,7 +2875,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-24 17:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5069
     },
@@ -3194,7 +3194,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-24 17:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5069
     }
