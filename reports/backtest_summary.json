@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T17:48:10.522747+00:00",
+  "generated_utc": "2026-12-29T22:27:16.522602+00:00",
   "method": "Donchian20 breakout + Walking 2/3; entry next open; ATR14x2 stop; exit after 2 Walking-false closes next open; max 10 sessions at close; adjusted OHLC",
   "history_period": "2y",
   "costs_bps_round_trip": [
