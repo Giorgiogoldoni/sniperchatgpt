@@ -15,10 +15,10 @@
   "trades_total": 2363,
   "diagnostics": {
     "valid_bars": 125570,
-    "below_lower": 7025,
-    "rsi2_le_10": 33785,
-    "both_conditions": 4761,
-    "entry_signals": 4761
+    "below_lower": 7024,
+    "rsi2_le_10": 33780,
+    "both_conditions": 4760,
+    "entry_signals": 4760
   },
   "costs": {
     "20": {

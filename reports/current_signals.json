@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-28T20:40:59.774677+00:00",
+  "generated_utc": "2026-12-29T00:49:24.824914+00:00",
   "as_of_timezone": "Europe/Rome",
   "paper_only": true,
-  "signal_count": 13,
+  "signal_count": 11,
   "signals": [
     {
       "engine": "MR",
@@ -41,20 +41,6 @@
       "signal_date": "2026-12-28",
       "reference_close": 3.681,
       "atr14": 0.122364,
-      "entry_timing": "Prossima apertura",
-      "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
-      "allocation": "100% teorico",
-      "reason": "Close sotto Bollinger inferiore e RSI(2) ≤ 10"
-    },
-    {
-      "engine": "MR",
-      "variant": "MR-A",
-      "symbol": "LALU.MI",
-      "name": "WisdomTree Aluminium 2x Daily Leveraged",
-      "category": "MATERIE_PRIME_LEVA",
-      "signal_date": "2026-12-23",
-      "reference_close": 1.958,
-      "atr14": 0.060448,
       "entry_timing": "Prossima apertura",
       "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
       "allocation": "100% teorico",
@@ -125,20 +111,6 @@
       "signal_date": "2026-12-28",
       "reference_close": 3.681,
       "atr14": 0.122364,
-      "entry_timing": "Prossima apertura",
-      "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
-      "allocation": "40% iniziale; solo variante D",
-      "reason": "Close sotto Bollinger inferiore e RSI(2) ≤ 10"
-    },
-    {
-      "engine": "MR",
-      "variant": "MR-D",
-      "symbol": "LALU.MI",
-      "name": "WisdomTree Aluminium 2x Daily Leveraged",
-      "category": "MATERIE_PRIME_LEVA",
-      "signal_date": "2026-12-23",
-      "reference_close": 1.958,
-      "atr14": 0.060448,
       "entry_timing": "Prossima apertura",
       "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
       "allocation": "40% iniziale; solo variante D",
