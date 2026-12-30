@@ -1,6 +1,6 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-29T22:27:54.313399+00:00",
+  "run_at_utc": "2026-12-30T02:38:29.419599+00:00",
   "expected_last_market_date": "2026-12-29",
   "observed_last_market_date": "2026-12-29",
   "market_data_freshness": "OK",
@@ -139,7 +139,7 @@
     {
       "symbol": "3LMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 17 barre",
+      "reason": "storico insufficiente: 16 barre",
       "category": "LEVA_LONG"
     },
     {
@@ -157,7 +157,7 @@
     {
       "symbol": "3OIS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 17 barre",
+      "reason": "storico insufficiente: 16 barre",
       "category": "MATERIE_PRIME_SHORT"
     },
     {
