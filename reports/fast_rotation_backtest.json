@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T17:57:37.039074+00:00",
+  "generated_utc": "2026-12-30T02:43:16.307669+00:00",
   "paper_only": true,
   "universe": {
     "QQQ3.MI": {
@@ -56836,10 +56836,10 @@
         "bars": 2120,
         "first_date": "2024-02-09 09:00:00+01:00",
         "last_date": "2026-12-29 17:00:00+01:00",
-        "last_close": 96.51,
-        "cmo5": 95.56,
-        "macd_hist": 1.374644,
-        "willr5": -2.3,
+        "last_close": 95.61,
+        "cmo5": 71.11,
+        "macd_hist": 1.12197,
+        "willr5": -17.05,
         "qqe_trend": 1,
         "fast_score": 2,
         "current_combo_signal": false,
@@ -56847,10 +56847,10 @@
           "CMO": {
             "trades": 333,
             "win_rate_pct": 46.55,
-            "avg_trade_net_pct": -0.17,
-            "profit_factor": 0.877,
-            "total_return_pct": -54.18,
-            "cagr_approx_pct": -23.69,
+            "avg_trade_net_pct": -0.173,
+            "profit_factor": 0.875,
+            "total_return_pct": -55.03,
+            "cagr_approx_pct": -24.18,
             "max_drawdown_pct": -71.28,
             "cost_bps_round_trip": 30,
             "trades_detail": [
@@ -59181,8 +59181,8 @@
               {
                 "entry_date": "2026-12-29 09:00:00+01:00",
                 "exit_date": "2026-12-29 17:00:00+01:00",
-                "gross_pct": 1.7609,
-                "net_pct": 1.4609,
+                "gross_pct": 0.8119,
+                "net_pct": 0.5119,
                 "reason": "END_OF_DATA"
               }
             ]
@@ -59190,10 +59190,10 @@
           "MACD": {
             "trades": 261,
             "win_rate_pct": 45.98,
-            "avg_trade_net_pct": -0.333,
-            "profit_factor": 0.78,
-            "total_return_pct": -64.94,
-            "cagr_approx_pct": -30.45,
+            "avg_trade_net_pct": -0.337,
+            "profit_factor": 0.777,
+            "total_return_pct": -65.59,
+            "cagr_approx_pct": -30.9,
             "max_drawdown_pct": -72.2,
             "cost_bps_round_trip": 30,
             "trades_detail": [
@@ -61020,8 +61020,8 @@
               {
                 "entry_date": "2026-12-29 09:00:00+01:00",
                 "exit_date": "2026-12-29 17:00:00+01:00",
-                "gross_pct": 1.7609,
-                "net_pct": 1.4609,
+                "gross_pct": 0.8119,
+                "net_pct": 0.5119,
                 "reason": "END_OF_DATA"
               }
             ]
@@ -61029,10 +61029,10 @@
           "QQE": {
             "trades": 320,
             "win_rate_pct": 48.12,
-            "avg_trade_net_pct": -0.311,
-            "profit_factor": 0.781,
-            "total_return_pct": -68.56,
-            "cagr_approx_pct": -33.02,
+            "avg_trade_net_pct": -0.313,
+            "profit_factor": 0.778,
+            "total_return_pct": -69.14,
+            "cagr_approx_pct": -33.46,
             "max_drawdown_pct": -76.8,
             "cost_bps_round_trip": 30,
             "trades_detail": [
@@ -63272,8 +63272,8 @@
               {
                 "entry_date": "2026-12-29 09:00:00+01:00",
                 "exit_date": "2026-12-29 17:00:00+01:00",
-                "gross_pct": 1.7609,
-                "net_pct": 1.4609,
+                "gross_pct": 0.8119,
+                "net_pct": 0.5119,
                 "reason": "END_OF_DATA"
               }
             ]
@@ -63281,10 +63281,10 @@
           "COMBO": {
             "trades": 259,
             "win_rate_pct": 47.88,
-            "avg_trade_net_pct": -0.265,
-            "profit_factor": 0.803,
-            "total_return_pct": -56.19,
-            "cagr_approx_pct": -24.86,
+            "avg_trade_net_pct": -0.269,
+            "profit_factor": 0.8,
+            "total_return_pct": -57.0,
+            "cagr_approx_pct": -25.35,
             "max_drawdown_pct": -60.3,
             "cost_bps_round_trip": 30,
             "trades_detail": [
@@ -65097,8 +65097,8 @@
               {
                 "entry_date": "2026-12-29 09:00:00+01:00",
                 "exit_date": "2026-12-29 17:00:00+01:00",
-                "gross_pct": 1.7609,
-                "net_pct": 1.4609,
+                "gross_pct": 0.8119,
+                "net_pct": 0.5119,
                 "reason": "END_OF_DATA"
               }
             ]
@@ -80469,9 +80469,9 @@
       "symbol": "3EML.MI",
       "date": "2026-12-29 17:00:00+01:00",
       "score": 2,
-      "cmo5": 95.56,
-      "macd_hist": 1.374644,
-      "willr5": -2.3,
+      "cmo5": 71.11,
+      "macd_hist": 1.12197,
+      "willr5": -17.05,
       "qqe_trend": 1,
       "signal": "WATCH"
     },
