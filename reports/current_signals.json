@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-30T22:31:12.608755+00:00",
+  "generated_utc": "2026-12-31T17:46:31.863797+00:00",
   "as_of_timezone": "Europe/Rome",
   "paper_only": true,
-  "signal_count": 18,
+  "signal_count": 21,
   "signals": [
     {
       "engine": "MR",
@@ -55,6 +55,34 @@
       "signal_date": "2026-12-30",
       "reference_close": 24.455,
       "atr14": 0.177606,
+      "entry_timing": "Prossima apertura",
+      "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
+      "allocation": "100% teorico",
+      "reason": "Close sotto Bollinger inferiore e RSI(2) ≤ 10"
+    },
+    {
+      "engine": "MR",
+      "variant": "MR-B",
+      "symbol": "5SIT.MI",
+      "name": "GraniteShares 5x Short Mib Daily Etp",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-12-30",
+      "reference_close": 0.1401,
+      "atr14": 0.007391,
+      "entry_timing": "Prossima apertura",
+      "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
+      "allocation": "100% teorico",
+      "reason": "Close sotto Bollinger inferiore e RSI(2) ≤ 10"
+    },
+    {
+      "engine": "MR",
+      "variant": "MR-B",
+      "symbol": "EALU.MI",
+      "name": "WisdomTree Aluminium - EUR Daily Hedged",
+      "category": "MATERIE_PRIME_1X",
+      "signal_date": "2026-12-30",
+      "reference_close": 6.236,
+      "atr14": 0.078288,
       "entry_timing": "Prossima apertura",
       "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
       "allocation": "100% teorico",
@@ -157,6 +185,19 @@
       "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
       "allocation": "40% iniziale; solo variante D",
       "reason": "Close sotto Bollinger inferiore e RSI(2) ≤ 10"
+    },
+    {
+      "engine": "TF",
+      "variant": "Donchian20 + Walking",
+      "symbol": "2TRV.MI",
+      "name": "WisdomTree STOXX Europe Travel & Leisure 2x Daily Leveraged",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-30",
+      "reference_close": 37.224998,
+      "atr14": 0.235936,
+      "entry_timing": "Prossima apertura",
+      "risk_note": "Stop iniziale = prezzo effettivo di apertura − 2 × ATR(14)",
+      "reason": "Close sopra Donchian 20 e Walking attivo"
     },
     {
       "engine": "TF",
