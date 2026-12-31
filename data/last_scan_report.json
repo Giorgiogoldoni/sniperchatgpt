@@ -1,9 +1,9 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-31T02:30:18.997866+00:00",
-  "expected_last_market_date": "2026-12-30",
-  "observed_last_market_date": "2026-12-29",
-  "market_data_freshness": "STALE_OR_HOLIDAY",
+  "run_at_utc": "2026-12-31T22:17:18.230594+00:00",
+  "expected_last_market_date": "2026-12-31",
+  "observed_last_market_date": "2026-12-31",
+  "market_data_freshness": "OK",
   "universe_total": 311,
   "status_counts": {
     "OK": 284,
@@ -15,17 +15,17 @@
       "ok": 61,
       "skipped": 12,
       "errors": 0,
-      "signals_cumulative": 15,
-      "pending_entries": 3,
-      "open_positions": 5
+      "signals_cumulative": 16,
+      "pending_entries": 4,
+      "open_positions": 4
     },
     "LEVA_SHORT": {
       "universe": 86,
       "ok": 76,
       "skipped": 10,
       "errors": 0,
-      "signals_cumulative": 23,
-      "pending_entries": 2,
+      "signals_cumulative": 24,
+      "pending_entries": 3,
       "open_positions": 3
     },
     "MATERIE_PRIME_1X": {
@@ -62,16 +62,17 @@
     "5MIB.MI",
     "CMOC.MI",
     "EUGB.MI",
-    "EUJP.MI"
+    "EUJP.MI",
+    "2TRV.MI",
+    "SBA3.MI"
   ],
-  "last_completed_market_date": "2026-12-30",
+  "last_completed_market_date": "2026-12-31",
   "open_positions": [
     "EUS3.MI",
     "CRRP.L",
     "EJP3.MI",
     "WCCA.MI",
     "XBJF.DE",
-    "3FB.MI",
     "COFF.MI",
     "ZINC.MI",
     "CO2.MI",
@@ -139,7 +140,7 @@
     {
       "symbol": "3LMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 17 barre",
+      "reason": "storico insufficiente: 18 barre",
       "category": "LEVA_LONG"
     },
     {
@@ -151,13 +152,13 @@
     {
       "symbol": "3LNF.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 17 barre",
+      "reason": "storico insufficiente: 18 barre",
       "category": "LEVA_LONG"
     },
     {
       "symbol": "3OIS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 17 barre",
+      "reason": "storico insufficiente: 18 barre",
       "category": "MATERIE_PRIME_SHORT"
     },
     {
@@ -181,7 +182,7 @@
     {
       "symbol": "3SMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 17 barre",
+      "reason": "storico insufficiente: 18 barre",
       "category": "LEVA_SHORT"
     },
     {
