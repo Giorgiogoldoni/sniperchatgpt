@@ -1,6 +1,6 @@
 {
   "status": "RESEARCH_ONLY",
-  "generated_utc": "2026-12-31T02:44:58.385493+00:00",
+  "generated_utc": "2026-12-31T17:53:16.286842+00:00",
   "method": "Fixed T3(8,0.7), Wilder ATR(14); early signal requires positive turn in T3 acceleration while slope<=0, green HA and rising HA close. Distance bands fixed in ATR units. Chronological 60/40 split; OOS signal at close, entry next open; non-overlapping events; 30/50 bps round-trip costs. Regime diagnostics use close vs EMA50 and 20-session EMA50 slope; walk-forward diagnostics use fixed six-month OOS blocks without parameter refitting. MFE/MAE are forward intrahorizon excursions, not stop-based returns.",
   "bands": {
     "early_near_t3": {
@@ -651,7 +651,7 @@
                     "baseline_events": 9,
                     "net_avg_pct": -0.098,
                     "baseline_net_pct": 0.503,
-                    "excess_pp": -0.601,
+                    "excess_pp": -0.602,
                     "median_net_pct": 1.017,
                     "hit_rate_pct": 57.1,
                     "false_rate_pct": 42.9,
@@ -663,7 +663,7 @@
                     "baseline_events": 9,
                     "net_avg_pct": -0.298,
                     "baseline_net_pct": 0.303,
-                    "excess_pp": -0.601,
+                    "excess_pp": -0.602,
                     "median_net_pct": 0.817,
                     "hit_rate_pct": 57.1,
                     "false_rate_pct": 42.9,
@@ -811,7 +811,7 @@
                     "baseline_events": 9,
                     "net_avg_pct": -0.098,
                     "baseline_net_pct": 0.503,
-                    "excess_pp": -0.601,
+                    "excess_pp": -0.602,
                     "median_net_pct": 1.017,
                     "hit_rate_pct": 57.1,
                     "false_rate_pct": 42.9,
@@ -823,7 +823,7 @@
                     "baseline_events": 9,
                     "net_avg_pct": -0.298,
                     "baseline_net_pct": 0.303,
-                    "excess_pp": -0.601,
+                    "excess_pp": -0.602,
                     "median_net_pct": 0.817,
                     "hit_rate_pct": 57.1,
                     "false_rate_pct": 42.9,
@@ -1476,7 +1476,7 @@
                 "net_avg_pct": 0.141,
                 "baseline_net_pct": 0.099,
                 "excess_pp": 0.042,
-                "median_net_pct": 0.227,
+                "median_net_pct": 0.228,
                 "hit_rate_pct": 58.3,
                 "false_rate_pct": 41.7,
                 "avg_mfe_pct": 1.795,
@@ -1488,7 +1488,7 @@
                 "net_avg_pct": -0.059,
                 "baseline_net_pct": -0.101,
                 "excess_pp": 0.042,
-                "median_net_pct": 0.027,
+                "median_net_pct": 0.028,
                 "hit_rate_pct": 50.0,
                 "false_rate_pct": 50.0,
                 "avg_mfe_pct": 1.795,
@@ -1748,7 +1748,7 @@
                     "hit_rate_pct": 37.5,
                     "false_rate_pct": 62.5,
                     "avg_mfe_pct": 1.703,
-                    "avg_mae_pct": -2.834
+                    "avg_mae_pct": -2.833
                   },
                   "50": {
                     "events": 8,
@@ -1760,7 +1760,7 @@
                     "hit_rate_pct": 37.5,
                     "false_rate_pct": 62.5,
                     "avg_mfe_pct": 1.703,
-                    "avg_mae_pct": -2.834
+                    "avg_mae_pct": -2.833
                   }
                 },
                 "10": {
@@ -2095,7 +2095,7 @@
                     "median_net_pct": 0.401,
                     "hit_rate_pct": 80.0,
                     "false_rate_pct": 20.0,
-                    "avg_mfe_pct": 5.904,
+                    "avg_mfe_pct": 5.903,
                     "avg_mae_pct": -3.829
                   },
                   "50": {
@@ -2107,7 +2107,7 @@
                     "median_net_pct": 0.201,
                     "hit_rate_pct": 60.0,
                     "false_rate_pct": 40.0,
-                    "avg_mfe_pct": 5.904,
+                    "avg_mfe_pct": 5.903,
                     "avg_mae_pct": -3.829
                   }
                 }
@@ -7023,7 +7023,7 @@
                   "30": {
                     "events": 6,
                     "baseline_events": 15,
-                    "net_avg_pct": 0.642,
+                    "net_avg_pct": 0.643,
                     "baseline_net_pct": 0.835,
                     "excess_pp": -0.192,
                     "median_net_pct": 0.222,
@@ -7035,7 +7035,7 @@
                   "50": {
                     "events": 6,
                     "baseline_events": 15,
-                    "net_avg_pct": 0.442,
+                    "net_avg_pct": 0.443,
                     "baseline_net_pct": 0.635,
                     "excess_pp": -0.192,
                     "median_net_pct": 0.022,
@@ -7183,7 +7183,7 @@
                   "30": {
                     "events": 6,
                     "baseline_events": 15,
-                    "net_avg_pct": 0.642,
+                    "net_avg_pct": 0.643,
                     "baseline_net_pct": 0.835,
                     "excess_pp": -0.192,
                     "median_net_pct": 0.222,
@@ -7195,7 +7195,7 @@
                   "50": {
                     "events": 6,
                     "baseline_events": 15,
-                    "net_avg_pct": 0.442,
+                    "net_avg_pct": 0.443,
                     "baseline_net_pct": 0.635,
                     "excess_pp": -0.192,
                     "median_net_pct": 0.022,
@@ -7457,7 +7457,7 @@
                     "median_net_pct": 2.208,
                     "hit_rate_pct": 66.7,
                     "false_rate_pct": 33.3,
-                    "avg_mfe_pct": 4.585,
+                    "avg_mfe_pct": 4.584,
                     "avg_mae_pct": -1.525
                   },
                   "50": {
@@ -7469,7 +7469,7 @@
                     "median_net_pct": 2.008,
                     "hit_rate_pct": 66.7,
                     "false_rate_pct": 33.3,
-                    "avg_mfe_pct": 4.585,
+                    "avg_mfe_pct": 4.584,
                     "avg_mae_pct": -1.525
                   }
                 }
@@ -8776,7 +8776,7 @@
                   "baseline_events": 11,
                   "net_avg_pct": 5.406,
                   "baseline_net_pct": 2.568,
-                  "excess_pp": 2.838,
+                  "excess_pp": 2.837,
                   "median_net_pct": 9.546,
                   "hit_rate_pct": 66.7,
                   "false_rate_pct": 33.3,
@@ -8802,7 +8802,7 @@
                   "baseline_events": 11,
                   "net_avg_pct": 5.406,
                   "baseline_net_pct": 2.568,
-                  "excess_pp": 2.838,
+                  "excess_pp": 2.837,
                   "median_net_pct": 9.546,
                   "hit_rate_pct": 66.7,
                   "false_rate_pct": 33.3,
@@ -12442,7 +12442,7 @@
                     "net_avg_pct": 1.851,
                     "baseline_net_pct": 0.126,
                     "excess_pp": 1.724,
-                    "median_net_pct": 3.021,
+                    "median_net_pct": 3.022,
                     "hit_rate_pct": 66.7,
                     "false_rate_pct": 33.3,
                     "avg_mfe_pct": 3.599,
@@ -12454,7 +12454,7 @@
                     "net_avg_pct": 1.651,
                     "baseline_net_pct": -0.074,
                     "excess_pp": 1.724,
-                    "median_net_pct": 2.821,
+                    "median_net_pct": 2.822,
                     "hit_rate_pct": 66.7,
                     "false_rate_pct": 33.3,
                     "avg_mfe_pct": 3.599,
@@ -12659,10 +12659,10 @@
                   "net_avg_pct": 4.004,
                   "baseline_net_pct": 0.7,
                   "excess_pp": 3.304,
-                  "median_net_pct": 2.352,
+                  "median_net_pct": 2.353,
                   "hit_rate_pct": 100.0,
                   "false_rate_pct": 0.0,
-                  "avg_mfe_pct": 5.81,
+                  "avg_mfe_pct": 5.811,
                   "avg_mae_pct": -4.497
                 },
                 "10": {
@@ -12685,10 +12685,10 @@
                   "net_avg_pct": 4.004,
                   "baseline_net_pct": 0.7,
                   "excess_pp": 3.304,
-                  "median_net_pct": 2.352,
+                  "median_net_pct": 2.353,
                   "hit_rate_pct": 100.0,
                   "false_rate_pct": 0.0,
-                  "avg_mfe_pct": 5.81,
+                  "avg_mfe_pct": 5.811,
                   "avg_mae_pct": -4.497
                 },
                 "10": {
