@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T17:40:20.706788+00:00",
+  "generated_utc": "2026-12-31T02:44:29.460053+00:00",
   "paper_only": true,
   "universe": {
     "QQQ3.MI": {
@@ -56857,10 +56857,10 @@
         "bars": 2121,
         "first_date": "2024-02-12 09:00:00+01:00",
         "last_date": "2026-12-30 17:00:00+01:00",
-        "last_close": 95.26,
-        "cmo5": -33.33,
-        "macd_hist": 0.308273,
-        "willr5": -73.12,
+        "last_close": 92.87,
+        "cmo5": -57.62,
+        "macd_hist": -0.362716,
+        "willr5": -100.0,
         "qqe_trend": -1,
         "fast_score": 0,
         "current_combo_signal": false,
@@ -61036,10 +61036,10 @@
           "QQE": {
             "trades": 321,
             "win_rate_pct": 47.98,
-            "avg_trade_net_pct": -0.322,
-            "profit_factor": 0.772,
-            "total_return_pct": -70.6,
-            "cagr_approx_pct": -34.61,
+            "avg_trade_net_pct": -0.33,
+            "profit_factor": 0.768,
+            "total_return_pct": -72.06,
+            "cagr_approx_pct": -35.76,
             "max_drawdown_pct": -76.8,
             "cost_bps_round_trip": 30,
             "trades_detail": [
@@ -63286,8 +63286,8 @@
               {
                 "entry_date": "2026-12-30 13:00:00+01:00",
                 "exit_date": "2026-12-30 17:00:00+01:00",
-                "gross_pct": -0.9153,
-                "net_pct": -1.2153,
+                "gross_pct": -3.4013,
+                "net_pct": -3.7013,
                 "reason": "END_OF_DATA"
               }
             ]
@@ -80476,9 +80476,9 @@
       "symbol": "3EML.MI",
       "date": "2026-12-30 17:00:00+01:00",
       "score": 0,
-      "cmo5": -33.33,
-      "macd_hist": 0.308273,
-      "willr5": -73.12,
+      "cmo5": -57.62,
+      "macd_hist": -0.362716,
+      "willr5": -100.0,
       "qqe_trend": -1,
       "signal": "CASH/WAIT"
     },
