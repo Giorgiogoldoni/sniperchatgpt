@@ -668,10 +668,10 @@
       "stop_price": 106.7701370262853,
       "holding_sessions": 9,
       "walking_false_streak": 0,
-      "latest_close": 114.19999695,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": 5.1856,
-      "stop_distance_pct": 6.9587,
+      "latest_close": 113.06999969,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": 4.1448,
+      "stop_distance_pct": 5.9004,
       "stop_alert": "OK"
     },
     "CRRP.L": {
@@ -700,10 +700,10 @@
       "stop_price": 4.809819801916342,
       "holding_sessions": 6,
       "walking_false_streak": 2,
-      "latest_close": 5.08699989,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": 3.3838,
-      "stop_distance_pct": 5.7628,
+      "latest_close": 4.99450016,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": 1.5039,
+      "stop_distance_pct": 3.8397,
       "stop_alert": "OK"
     },
     "WCCA.MI": {
@@ -764,10 +764,10 @@
       "stop_price": 58.66342214428484,
       "holding_sessions": 5,
       "walking_false_streak": 1,
-      "latest_close": 61.49000168,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": -0.8226,
-      "stop_distance_pct": 4.8183,
+      "latest_close": 61.47000122,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": -0.8548,
+      "stop_distance_pct": 4.7842,
       "stop_alert": "OK"
     },
     "ZINC.MI": {
@@ -780,10 +780,10 @@
       "stop_price": 11.351122316967805,
       "holding_sessions": 5,
       "walking_false_streak": 0,
-      "latest_close": 12.04599953,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": 3.063,
-      "stop_distance_pct": 6.1217,
+      "latest_close": 12.03999996,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": 3.0116,
+      "stop_distance_pct": 6.0688,
       "stop_alert": "OK"
     },
     "CO2.MI": {
@@ -812,10 +812,10 @@
       "stop_price": 6.588416191321977,
       "holding_sessions": 4,
       "walking_false_streak": 0,
-      "latest_close": 6.89900017,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": 3.0778,
-      "stop_distance_pct": 4.7141,
+      "latest_close": 6.8499999,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": 2.3457,
+      "stop_distance_pct": 3.9704,
       "stop_alert": "OK"
     },
     "3CFL.MI": {
@@ -828,10 +828,10 @@
       "stop_price": 6.71385861683366,
       "holding_sessions": 3,
       "walking_false_streak": 2,
-      "latest_close": 7.21600008,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": -9.1527,
-      "stop_distance_pct": 7.4792,
+      "latest_close": 7.30000019,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": -8.0952,
+      "stop_distance_pct": 8.7303,
       "stop_alert": "OK"
     },
     "3NFL.MI": {
@@ -876,10 +876,10 @@
       "stop_price": 2.5862930702841997,
       "holding_sessions": 3,
       "walking_false_streak": 2,
-      "latest_close": 2.69099998,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": -6.5787,
-      "stop_distance_pct": 4.0485,
+      "latest_close": 2.69449997,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": -6.4572,
+      "stop_distance_pct": 4.1839,
       "stop_alert": "OK"
     },
     "3DEL.MI": {
@@ -892,10 +892,10 @@
       "stop_price": 26.373629447809012,
       "holding_sessions": 2,
       "walking_false_streak": 0,
-      "latest_close": 28.80999947,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": 1.1765,
-      "stop_distance_pct": 9.2379,
+      "latest_close": 28.39999962,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": -0.2634,
+      "stop_distance_pct": 7.6833,
       "stop_alert": "OK"
     },
     "3ITL.MI": {
@@ -908,10 +908,10 @@
       "stop_price": 491.8186612798402,
       "holding_sessions": 2,
       "walking_false_streak": 0,
-      "latest_close": 538.13000488,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": 0.6151,
-      "stop_distance_pct": 9.4163,
+      "latest_close": 535.73999023,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": 0.1683,
+      "stop_distance_pct": 8.9304,
       "stop_alert": "OK"
     },
     "5ITL.MI": {
@@ -924,10 +924,10 @@
       "stop_price": 73.73704661386593,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": 83.34999847,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": 0.048,
-      "stop_distance_pct": 13.0368,
+      "latest_close": 83.01999664,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": -0.3481,
+      "stop_distance_pct": 12.5893,
       "stop_alert": "OK"
     },
     "SBUL.MI": {
@@ -940,10 +940,10 @@
       "stop_price": 8.792143990285506,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": 9.18700027,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": 0.956,
-      "stop_distance_pct": 4.491,
+      "latest_close": 9.07199955,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": -0.3077,
+      "stop_distance_pct": 3.183,
       "stop_alert": "OK"
     },
     "SIMT.MI": {
@@ -972,10 +972,10 @@
       "stop_price": 607.5942942834249,
       "holding_sessions": 1,
       "walking_false_streak": 0,
-      "latest_close": 643.94000244,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": -0.1458,
-      "stop_distance_pct": 5.9819,
+      "latest_close": 636.58001709,
+      "latest_price_date": "2026-12-29",
+      "unrealized_return_pct": -1.2871,
+      "stop_distance_pct": 4.7706,
       "stop_alert": "OK"
     }
   },
@@ -1006,5 +1006,5 @@
     "ATTENZIONE": 2,
     "OK": 16
   },
-  "updated_at_utc": "2026-12-30T22:32:46.988616+00:00"
+  "updated_at_utc": "2026-12-31T02:30:18.997866+00:00"
 }

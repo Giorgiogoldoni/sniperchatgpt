@@ -1,9 +1,9 @@
 {
   "paper_only": true,
-  "run_at_utc": "2026-12-30T22:32:46.988616+00:00",
+  "run_at_utc": "2026-12-31T02:30:18.997866+00:00",
   "expected_last_market_date": "2026-12-30",
-  "observed_last_market_date": "2026-12-30",
-  "market_data_freshness": "OK",
+  "observed_last_market_date": "2026-12-29",
+  "market_data_freshness": "STALE_OR_HOLIDAY",
   "universe_total": 311,
   "status_counts": {
     "OK": 284,
@@ -139,7 +139,7 @@
     {
       "symbol": "3LMS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 18 barre",
+      "reason": "storico insufficiente: 17 barre",
       "category": "LEVA_LONG"
     },
     {
@@ -151,13 +151,13 @@
     {
       "symbol": "3LNF.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 18 barre",
+      "reason": "storico insufficiente: 17 barre",
       "category": "LEVA_LONG"
     },
     {
       "symbol": "3OIS.MI",
       "status": "SKIPPED",
-      "reason": "storico insufficiente: 18 barre",
+      "reason": "storico insufficiente: 17 barre",
       "category": "MATERIE_PRIME_SHORT"
     },
     {
