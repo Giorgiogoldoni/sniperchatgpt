@@ -14,7 +14,7 @@
   },
   "trades_total": 2369,
   "diagnostics": {
-    "valid_bars": 126107,
+    "valid_bars": 126110,
     "below_lower": 7038,
     "rsi2_le_10": 33960,
     "both_conditions": 4769,
