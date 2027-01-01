@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-31T22:15:32.201113+00:00",
-  "generated_rome": "2026-12-31T23:15:32.201125+01:00",
+  "generated_utc": "2027-01-01T22:28:06.459983+00:00",
+  "generated_rome": "2027-01-01T23:28:06.459989+01:00",
   "paper_only": true,
   "interpretation": "Il radar mostra il movimento del riferimento USA; non modifica né genera segnali TF/MR.",
   "quotes_count": 79,
@@ -81,8 +81,8 @@
         {
           "ticker": "CARZ",
           "date": "2026-12-31",
-          "close": 86.223503,
-          "change_pct": -0.469,
+          "close": 86.220001,
+          "change_pct": -0.473,
           "status": "OK"
         }
       ]
@@ -360,8 +360,8 @@
         {
           "ticker": "KC=F",
           "date": "2026-12-31",
-          "close": 281.450012,
-          "change_pct": -0.811,
+          "close": 282.0,
+          "change_pct": -0.617,
           "status": "OK"
         }
       ]
@@ -2155,8 +2155,8 @@
         {
           "ticker": "KRBN",
           "date": "2026-12-31",
-          "close": 27.6854,
-          "change_pct": -0.591,
+          "close": 27.684999,
+          "change_pct": -0.592,
           "status": "OK"
         }
       ]
@@ -2246,8 +2246,8 @@
         {
           "ticker": "KRBN",
           "date": "2026-12-31",
-          "close": 27.6854,
-          "change_pct": -0.591,
+          "close": 27.684999,
+          "change_pct": -0.592,
           "status": "OK"
         }
       ]
@@ -2297,8 +2297,8 @@
         {
           "ticker": "KRBN",
           "date": "2026-12-31",
-          "close": 27.6854,
-          "change_pct": -0.591,
+          "close": 27.684999,
+          "change_pct": -0.592,
           "status": "OK"
         }
       ]
@@ -2314,7 +2314,7 @@
         {
           "ticker": "CC=F",
           "date": "2026-12-31",
-          "close": 5167.0,
+          "close": 5222.0,
           "change_pct": null,
           "status": "OK"
         }
@@ -2331,8 +2331,8 @@
         {
           "ticker": "KC=F",
           "date": "2026-12-31",
-          "close": 281.450012,
-          "change_pct": -0.811,
+          "close": 282.0,
+          "change_pct": -0.617,
           "status": "OK"
         }
       ]
@@ -2685,8 +2685,8 @@
         {
           "ticker": "KC=F",
           "date": "2026-12-31",
-          "close": 281.450012,
-          "change_pct": -0.811,
+          "close": 282.0,
+          "change_pct": -0.617,
           "status": "OK"
         }
       ]
@@ -3437,8 +3437,8 @@
         {
           "ticker": "KRBN",
           "date": "2026-12-31",
-          "close": 27.6854,
-          "change_pct": -0.591,
+          "close": 27.684999,
+          "change_pct": -0.592,
           "status": "OK"
         }
       ]
@@ -3510,8 +3510,8 @@
         {
           "ticker": "KC=F",
           "date": "2026-12-31",
-          "close": 281.450012,
-          "change_pct": -0.811,
+          "close": 282.0,
+          "change_pct": -0.617,
           "status": "OK"
         }
       ]
@@ -3527,7 +3527,7 @@
         {
           "ticker": "CC=F",
           "date": "2026-12-31",
-          "close": 5167.0,
+          "close": 5222.0,
           "change_pct": null,
           "status": "OK"
         }
@@ -4682,8 +4682,8 @@
         {
           "ticker": "KRBN",
           "date": "2026-12-31",
-          "close": 27.6854,
-          "change_pct": -0.591,
+          "close": 27.684999,
+          "change_pct": -0.592,
           "status": "OK"
         }
       ]
