@@ -1,8 +1,8 @@
 {
   "paper_only": true,
-  "run_at_utc": "2027-01-01T02:40:04.286399+00:00",
-  "expected_last_market_date": "2026-12-31",
-  "observed_last_market_date": "2026-12-30",
+  "run_at_utc": "2027-01-01T22:29:32.697447+00:00",
+  "expected_last_market_date": "2027-01-01",
+  "observed_last_market_date": "2026-12-31",
   "market_data_freshness": "STALE_OR_HOLIDAY",
   "universe_total": 311,
   "status_counts": {
@@ -35,7 +35,7 @@
       "errors": 0,
       "signals_cumulative": 24,
       "pending_entries": 1,
-      "open_positions": 6
+      "open_positions": 5
     },
     "MATERIE_PRIME_LEVA": {
       "universe": 26,
@@ -69,7 +69,6 @@
   "last_completed_market_date": "2026-12-31",
   "open_positions": [
     "EUS3.MI",
-    "CRRP.L",
     "EJP3.MI",
     "WCCA.MI",
     "XBJF.DE",

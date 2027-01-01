@@ -1,9 +1,9 @@
 {
   "paper_only": true,
-  "positions_open": 19,
+  "positions_open": 18,
   "pending_entries": 8,
   "pending_exits": 3,
-  "closed_trades": 48,
+  "closed_trades": 49,
   "signals_total": 75,
   "latest_signals": [
     {
@@ -674,22 +674,6 @@
       "stop_distance_pct": 6.9587,
       "stop_alert": "OK"
     },
-    "CRRP.L": {
-      "name": "WisdomTree Enhanced Commodity Carry - GBP Daily Hedged",
-      "category": "MATERIE_PRIME_1X",
-      "signal_date": "2026-12-14",
-      "entry_date": "2026-12-15",
-      "entry_price": 20.25,
-      "initial_atr": 31.581461850304432,
-      "stop_price": -42.912923700608864,
-      "holding_sessions": 9,
-      "walking_false_streak": 0,
-      "latest_close": 20.40250015,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": 0.7531,
-      "stop_distance_pct": -147.544,
-      "stop_alert": "URGENTE"
-    },
     "EJP3.MI": {
       "name": "WisdomTree Long JPY Short EUR 3x Daily",
       "category": "LEVA_SHORT",
@@ -965,7 +949,6 @@
   },
   "last_processed_by_symbol": {
     "EUS3.MI": "2026-12-30",
-    "CRRP.L": "2026-12-30",
     "EJP3.MI": "2026-12-30",
     "WCCA.MI": "2026-12-30",
     "XBJF.DE": "2026-12-30",
@@ -985,9 +968,9 @@
     "SNGA.MI": "2026-12-30"
   },
   "stop_alerts": {
-    "URGENTE": 2,
+    "URGENTE": 1,
     "ATTENZIONE": 2,
     "OK": 15
   },
-  "updated_at_utc": "2027-01-01T02:40:04.286399+00:00"
+  "updated_at_utc": "2027-01-01T22:29:32.697447+00:00"
 }

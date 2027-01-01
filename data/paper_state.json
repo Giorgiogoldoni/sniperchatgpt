@@ -2,8 +2,8 @@
   "schema_version": 1,
   "paper_only": true,
   "last_processed": {
-    "1GIS.L": "2026-12-30",
-    "1MCS.L": "2026-12-30",
+    "1GIS.L": "2026-12-31",
+    "1MCS.L": "2026-12-31",
     "1PAS.MI": "2026-12-30",
     "2CAR.MI": "2026-12-30",
     "2MCL.L": "2026-12-31",
@@ -12,7 +12,7 @@
     "2STR.MI": "2026-12-30",
     "2TRV.MI": "2026-12-30",
     "2UKL.L": "2026-12-31",
-    "2UKS.L": "2026-12-30",
+    "2UKS.L": "2026-12-31",
     "3AAP.MI": "2026-12-30",
     "3AMZ.MI": "2026-12-30",
     "3BAS.MI": "2026-12-30",
@@ -142,7 +142,7 @@
     "COTN.MI": "2026-12-30",
     "CPER.MI": "2026-12-30",
     "CRRE.MI": "2026-12-30",
-    "CRRP.L": "2026-12-30",
+    "CRRP.L": "2026-12-31",
     "CRRY.MI": "2026-12-30",
     "CRUD.MI": "2026-12-30",
     "EALU.MI": "2026-12-30",
@@ -258,7 +258,7 @@
     "SQQQ.MI": "2026-12-30",
     "SSIL.MI": "2026-12-30",
     "SUGA.MI": "2026-12-30",
-    "SUK1.L": "2026-12-30",
+    "SUK1.L": "2026-12-31",
     "TINM.MI": "2026-12-30",
     "TSLQ.MI": "2026-12-30",
     "U3O8.MI": "2026-12-30",
@@ -303,22 +303,6 @@
       "unrealized_return_pct": 5.1856,
       "stop_distance_pct": 6.9587,
       "stop_alert": "OK"
-    },
-    "CRRP.L": {
-      "name": "WisdomTree Enhanced Commodity Carry - GBP Daily Hedged",
-      "category": "MATERIE_PRIME_1X",
-      "signal_date": "2026-12-14",
-      "entry_date": "2026-12-15",
-      "entry_price": 20.25,
-      "initial_atr": 31.581461850304432,
-      "stop_price": -42.912923700608864,
-      "holding_sessions": 9,
-      "walking_false_streak": 0,
-      "latest_close": 20.40250015,
-      "latest_price_date": "2026-12-30",
-      "unrealized_return_pct": 0.7531,
-      "stop_distance_pct": -147.544,
-      "stop_alert": "URGENTE"
     },
     "EJP3.MI": {
       "name": "WisdomTree Long JPY Short EUR 3x Daily",
@@ -1495,6 +1479,24 @@
         "20": -0.5159,
         "30": -0.6159,
         "50": -0.8159
+      }
+    },
+    {
+      "symbol": "CRRP.L",
+      "name": "WisdomTree Enhanced Commodity Carry - GBP Daily Hedged",
+      "category": "MATERIE_PRIME_1X",
+      "signal_date": "2026-12-14",
+      "entry_date": "2026-12-15",
+      "entry_price": 20.25,
+      "exit_date": "2026-12-31",
+      "exit_price": 20.25,
+      "holding_sessions": 10,
+      "exit_reason": "MAX_10_SESSIONS",
+      "gross_return_pct": 0.0,
+      "net_return_pct_by_cost_bps": {
+        "20": -0.2,
+        "30": -0.3,
+        "50": -0.5
       }
     }
   ],
