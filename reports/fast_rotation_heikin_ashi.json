@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T18:11:35.281305+00:00",
+  "generated_utc": "2027-01-02T02:42:57.320900+00:00",
   "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
   "cost_bps_round_trip": 30,
   "method": "Daily and 5-hour bars on common intraday-available period; 5-hour bars aggregate consecutive hourly observations within each session in groups of five. HA color flip and HA-close/T3 bullish cross; signal at bar close, entry next bar open; chronological 60/40 split; non-overlapping OOS events.",
@@ -211,7 +211,7 @@
         "end": "2026-12-30"
       },
       "intraday_last_bar": "2026-12-30 17:00:00",
-      "intraday_age_days": 2,
+      "intraday_age_days": 3,
       "intraday_fresh": true,
       "daily_current_last_bar": "2026-12-30 00:00:00",
       "hourly_bars": 6529,
@@ -424,7 +424,7 @@
         "end": "2026-12-30"
       },
       "intraday_last_bar": "2026-12-30 16:00:00",
-      "intraday_age_days": 2,
+      "intraday_age_days": 3,
       "intraday_fresh": true,
       "daily_current_last_bar": "2026-12-30 00:00:00",
       "hourly_bars": 5250,
@@ -637,7 +637,7 @@
         "end": "2026-05-08"
       },
       "intraday_last_bar": "2026-05-08 17:00:00",
-      "intraday_age_days": 238,
+      "intraday_age_days": 239,
       "intraday_fresh": false,
       "daily_current_last_bar": "2026-12-30 00:00:00",
       "hourly_bars": 4467,
@@ -850,7 +850,7 @@
         "end": "2026-12-30"
       },
       "intraday_last_bar": "2026-12-30 17:00:00",
-      "intraday_age_days": 2,
+      "intraday_age_days": 3,
       "intraday_fresh": true,
       "daily_current_last_bar": "2026-12-30 00:00:00",
       "hourly_bars": 6454,

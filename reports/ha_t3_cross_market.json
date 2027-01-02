@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T18:11:37.095284+00:00",
+  "generated_utc": "2027-01-02T02:42:59.032251+00:00",
   "status": "RESEARCH_ONLY_NOT_A_TRADING_STRATEGY",
   "cost_round_trip_bps": 30,
   "t3": {
@@ -323,7 +323,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-31 21:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5050
     },
@@ -642,7 +642,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-31 21:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5053
     },
@@ -961,7 +961,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-31 21:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5048
     },
@@ -1280,7 +1280,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-31 21:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5050
     },
@@ -1599,7 +1599,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-30 17:00:00",
-      "four_hour_age_days": 2,
+      "four_hour_age_days": 3,
       "four_hour_fresh": true,
       "hourly_bars": 6533
     },
@@ -1918,7 +1918,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-31 21:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5049
     },
@@ -2237,7 +2237,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-31 21:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5050
     },
@@ -2556,7 +2556,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-31 21:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5053
     },
@@ -2875,7 +2875,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-31 21:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5050
     },
@@ -3194,7 +3194,7 @@
         }
       },
       "four_hour_last_bar": "2026-12-31 21:30:00",
-      "four_hour_age_days": 1,
+      "four_hour_age_days": 2,
       "four_hour_fresh": true,
       "hourly_bars": 5050
     }
